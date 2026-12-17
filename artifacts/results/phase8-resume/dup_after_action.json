@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "note": "worker killed right after its idempotent action at step 2, before step-2 progress write; resumed worker re-attempts the action with the same key"
+ },
+ "repeats": [
+  {
+   "rep": 1,
+   "killed_after_action": true,
+   "progress_at_kill": 2,
+   "final_status": "done",
+   "final_progress": 12,
+   "action_count": 1,
+   "w2_action_duplicate_flags": []
+  },
+  {
+   "rep": 2,
+   "killed_after_action": true,
+   "progress_at_kill": 1,
+   "final_status": "done",
+   "final_progress": 12,
+   "action_count": 1,
+   "w2_action_duplicate_flags": [
+    true
+   ]
+  }
+ ]
+}

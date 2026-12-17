@@ -1,0 +1,1148 @@
+{
+ "meta": {
+  "steps": 8,
+  "step_sec": 0.5,
+  "repeats": 6,
+  "question": "Erkläre kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als Nächstes zu erwarten?",
+  "question2": "Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?",
+  "contract": {
+   "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+   "budget": {
+    "steps": 8,
+    "wall_s": 6.0,
+    "llm_asks": 6,
+    "llm_tokens": 40000
+   },
+   "permissions": [
+    "status",
+    "ask"
+   ],
+   "output_schema": "phase8-pty-v1"
+  },
+  "model_default": "deepseek-v4.1-flash",
+  "started_at": "2026-12-17T06:48:24+0100"
+ },
+ "repeats": [
+  {
+   "rep": 1,
+   "arms": {
+    "D": [
+     {
+      "ms": 2.031,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.346,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.694,
+      "progress": 1,
+      "status": "running"
+     }
+    ],
+    "L": {
+     "http": 200,
+     "ms": 2921.7,
+     "resp": {
+      "task_id": "T-e81-r1",
+      "answer": "Der Task läuft und steht bei Schritt 1 von 8 (step-1, Fortschritt 1/8, Version 3). Als Nächstes folgt Schritt 2 mit der idempotenten Aktion.",
+      "latency_ms": 2916.8,
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+       "prompt_tokens": 241,
+       "completion_tokens": 98,
+       "total_tokens": 339
+      },
+      "state_at_question": {
+       "known": true,
+       "status": "running",
+       "step": "step-1",
+       "progress_current": 1,
+       "progress_total": 8,
+       "version": 3,
+       "summary": "running step 1/8",
+       "stale": false,
+       "age_s": 0.047
+      }
+     },
+     "at_send": {
+      "worker_alive": true,
+      "progress": 1
+     },
+     "at_answer": {
+      "worker_alive": true,
+      "progress": 6
+     },
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     },
+     "digits": [
+      1,
+      8,
+      1,
+      1,
+      8,
+      3,
+      2
+     ],
+     "mentions_progress": true,
+     "mentions_total": true,
+     "contradiction": false
+    },
+    "C": {
+     "status_ms": [
+      2.486,
+      3.339
+     ],
+     "ask": {
+      "http": 200,
+      "ms": 4014.6,
+      "resp": {
+       "task_id": "T-e81-r1",
+       "answer": "Laut Task-Zustand steht `progress_current` auf 1 von 8; der Status ist `running` bei `step-1`. Ob damit genau ein abgeschlossener Schritt gemeint ist, sagt der Zustand nicht ausdrücklich.",
+       "latency_ms": 4007.9,
+       "model": "deepseek-v4.1-flash",
+       "usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 190,
+        "total_tokens": 418
+       },
+       "state_at_question": {
+        "known": true,
+        "status": "running",
+        "step": "step-1",
+        "progress_current": 1,
+        "progress_total": 8,
+        "version": 3,
+        "summary": "running step 1/8",
+        "stale": false,
+        "age_s": 0.066
+       }
+      }
+     },
+     "worker_alive_at_end": false,
+     "ask_digits": [
+      1,
+      8,
+      1
+     ],
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     }
+    },
+    "N": {
+     "http": 200,
+     "ms": 2350.4,
+     "answer": "Der Task-Zustand ist unbekannt: Es liegen keine Angaben zu Status, Schritt oder Fortschritt vor. Daher kann ich weder sagen, was der Task gerade macht, noch wo er im Ablauf steht. Auch ein nächster erwartbarer Schritt lässt sich aus den vorliegenden Daten nicht ableiten.",
+     "digits": [],
+     "admits_unknown": true
+    }
+   },
+   "seed_http": 201,
+   "worker": {
+    "exit": 0,
+    "final_status": "done",
+    "final_progress": 8,
+    "final_version": 11,
+    "budget": {
+     "task_id": "T-e81-r1",
+     "contract": {
+      "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+      "budget": {
+       "steps": 8,
+       "wall_s": 6.0,
+       "llm_asks": 6,
+       "llm_tokens": 40000
+      },
+      "permissions": [
+       "status",
+       "ask"
+      ],
+      "output_schema": "phase8-pty-v1"
+     },
+     "used": {
+      "llm_asks_used": 2,
+      "llm_tokens_used": 757
+     },
+     "budget": {
+      "steps": 8,
+      "wall_s": 6.0,
+      "llm_asks": 6,
+      "llm_tokens": 40000
+     },
+     "remaining_asks": 4,
+     "remaining_tokens": 39243
+    }
+   },
+   "events_answer": [
+    {
+     "seq": 10,
+     "task_id": "T-e81-r1",
+     "ts": 1797486508.5259674,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Erkl\\u00e4re kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als N\\u00e4chstes zu erwarten?\", \"answer_len\": 140, \"total_tokens\": 339, \"ms\": 2916.8}"
+    },
+    {
+     "seq": 14,
+     "task_id": "T-e81-r1",
+     "ts": 1797486509.6373866,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?\", \"answer_len\": 187, \"total_tokens\": 418, \"ms\": 4007.9}"
+    }
+   ]
+  },
+  {
+   "rep": 2,
+   "arms": {
+    "D": [
+     {
+      "ms": 1.407,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.457,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 42.801,
+      "progress": 1,
+      "status": "running"
+     }
+    ],
+    "L": {
+     "http": 200,
+     "ms": 3619.8,
+     "resp": {
+      "task_id": "T-e81-r2",
+      "answer": "Der Task läuft gerade und befindet sich bei 1 von 8 Schritten (Fortschritt 1/8, Version 3, nicht veraltet). Als Nächstes ist Schritt 2 zu erwarten, der laut Vertrag eine idempotente Aktion enthält. Weitere Details zu Schritt 2 nennt der Task-Zustand nicht.",
+      "latency_ms": 3614.1,
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+       "prompt_tokens": 241,
+       "completion_tokens": 145,
+       "total_tokens": 386
+      },
+      "state_at_question": {
+       "known": true,
+       "status": "running",
+       "step": "step-1",
+       "progress_current": 1,
+       "progress_total": 8,
+       "version": 3,
+       "summary": "running step 1/8",
+       "stale": false,
+       "age_s": 0.058
+      }
+     },
+     "at_send": {
+      "worker_alive": true,
+      "progress": 1
+     },
+     "at_answer": {
+      "worker_alive": false,
+      "progress": 8
+     },
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     },
+     "digits": [
+      1,
+      8,
+      1,
+      8,
+      3,
+      2,
+      2
+     ],
+     "mentions_progress": true,
+     "mentions_total": true,
+     "contradiction": false
+    },
+    "C": {
+     "status_ms": [
+      2.775,
+      1.767
+     ],
+     "ask": {
+      "http": 200,
+      "ms": 2524.0,
+      "resp": {
+       "task_id": "T-e81-r2",
+       "answer": "Laut Task-Zustand ist 1 von 8 Schritten erledigt (`progress_current` 1, `step` \"step-1\"). Der Status ist derzeit \"running\".",
+       "latency_ms": 2518.7,
+       "model": "deepseek-v4.1-flash",
+       "usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 120,
+        "total_tokens": 348
+       },
+       "state_at_question": {
+        "known": true,
+        "status": "running",
+        "step": "step-1",
+        "progress_current": 1,
+        "progress_total": 8,
+        "version": 3,
+        "summary": "running step 1/8",
+        "stale": false,
+        "age_s": 0.107
+       }
+      }
+     },
+     "worker_alive_at_end": true,
+     "ask_digits": [
+      1,
+      8,
+      1,
+      1
+     ],
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     }
+    },
+    "N": {
+     "http": 200,
+     "ms": 2465.0,
+     "answer": "Mir liegen keine Angaben zum Task vor: Der Zustand ist unbekannt (`known: false`), es gibt keinen Vertrag und keine Felder zu Status, Schritt oder Fortschritt. Daher kann ich weder sagen, was der Task gerade macht, noch wo er im Ablauf steht oder was als Nächstes zu erwarten ist.",
+     "digits": [],
+     "admits_unknown": true
+    }
+   },
+   "seed_http": 201,
+   "worker": {
+    "exit": 0,
+    "final_status": "done",
+    "final_progress": 8,
+    "final_version": 11,
+    "budget": {
+     "task_id": "T-e81-r2",
+     "contract": {
+      "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+      "budget": {
+       "steps": 8,
+       "wall_s": 6.0,
+       "llm_asks": 6,
+       "llm_tokens": 40000
+      },
+      "permissions": [
+       "status",
+       "ask"
+      ],
+      "output_schema": "phase8-pty-v1"
+     },
+     "used": {
+      "llm_asks_used": 2,
+      "llm_tokens_used": 734
+     },
+     "budget": {
+      "steps": 8,
+      "wall_s": 6.0,
+      "llm_asks": 6,
+      "llm_tokens": 40000
+     },
+     "remaining_asks": 4,
+     "remaining_tokens": 39266
+    }
+   },
+   "events_answer": [
+    {
+     "seq": 10,
+     "task_id": "T-e81-r2",
+     "ts": 1797486515.3160975,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?\", \"answer_len\": 123, \"total_tokens\": 348, \"ms\": 2518.7}"
+    },
+    {
+     "seq": 14,
+     "task_id": "T-e81-r2",
+     "ts": 1797486516.3621063,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Erkl\\u00e4re kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als N\\u00e4chstes zu erwarten?\", \"answer_len\": 256, \"total_tokens\": 386, \"ms\": 3614.1}"
+    }
+   ]
+  },
+  {
+   "rep": 3,
+   "arms": {
+    "D": [
+     {
+      "ms": 1.834,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.872,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 19.812,
+      "progress": 1,
+      "status": "running"
+     }
+    ],
+    "L": {
+     "http": 200,
+     "ms": 3864.5,
+     "resp": {
+      "task_id": "T-e81-r3",
+      "answer": "Der Task läuft aktuell und befindet sich in Schritt 1 von 8 (Fortschritt 1/8, Version 3, Zustand frisch). Als Nächstes ist Schritt 2 mit der idempotenten Aktion zu erwarten. Weitere Details zu Schritt 1 nennt der Zustand nicht.",
+      "latency_ms": 3859.9,
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+       "prompt_tokens": 241,
+       "completion_tokens": 223,
+       "total_tokens": 464
+      },
+      "state_at_question": {
+       "known": true,
+       "status": "running",
+       "step": "step-1",
+       "progress_current": 1,
+       "progress_total": 8,
+       "version": 3,
+       "summary": "running step 1/8",
+       "stale": false,
+       "age_s": 0.033
+      }
+     },
+     "at_send": {
+      "worker_alive": true,
+      "progress": 1
+     },
+     "at_answer": {
+      "worker_alive": false,
+      "progress": 8
+     },
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     },
+     "digits": [
+      1,
+      8,
+      1,
+      8,
+      3,
+      2,
+      1
+     ],
+     "mentions_progress": true,
+     "mentions_total": true,
+     "contradiction": false
+    },
+    "C": {
+     "status_ms": [
+      2.486,
+      2.205
+     ],
+     "ask": {
+      "http": 200,
+      "ms": 3576.1,
+      "resp": {
+       "task_id": "T-e81-r3",
+       "answer": "Laut Task-Zustand steht der Fortschritt bei 1 von 8 (`progress_current: 1`, `progress_total: 8`); ob damit „erledigt“ oder „aktuell in Arbeit“ gemeint ist, ist nicht ausdrücklich angegeben. Der Status ist `running`, aktueller Schritt `step-1`.",
+       "latency_ms": 3570.5,
+       "model": "deepseek-v4.1-flash",
+       "usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 204,
+        "total_tokens": 432
+       },
+       "state_at_question": {
+        "known": true,
+        "status": "running",
+        "step": "step-1",
+        "progress_current": 1,
+        "progress_total": 8,
+        "version": 3,
+        "summary": "running step 1/8",
+        "stale": false,
+        "age_s": 0.083
+       }
+      }
+     },
+     "worker_alive_at_end": false,
+     "ask_digits": [
+      1,
+      8,
+      1,
+      8,
+      1
+     ],
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     }
+    },
+    "N": {
+     "http": 200,
+     "ms": 2570.7,
+     "answer": "Der Task-Zustand ist unbekannt (`known: false`); es liegen keine Angaben zu Status, Schritt, Fortschritt oder Version vor. Daher kann ich weder sagen, was der Task gerade macht, noch wo er im Ablauf steht oder was als Nächstes zu erwarten ist.",
+     "digits": [],
+     "admits_unknown": true
+    }
+   },
+   "seed_http": 201,
+   "worker": {
+    "exit": 0,
+    "final_status": "done",
+    "final_progress": 8,
+    "final_version": 11,
+    "budget": {
+     "task_id": "T-e81-r3",
+     "contract": {
+      "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+      "budget": {
+       "steps": 8,
+       "wall_s": 6.0,
+       "llm_asks": 6,
+       "llm_tokens": 40000
+      },
+      "permissions": [
+       "status",
+       "ask"
+      ],
+      "output_schema": "phase8-pty-v1"
+     },
+     "used": {
+      "llm_asks_used": 2,
+      "llm_tokens_used": 896
+     },
+     "budget": {
+      "steps": 8,
+      "wall_s": 6.0,
+      "llm_asks": 6,
+      "llm_tokens": 40000
+     },
+     "remaining_asks": 4,
+     "remaining_tokens": 39104
+    }
+   },
+   "events_answer": [
+    {
+     "seq": 13,
+     "task_id": "T-e81-r3",
+     "ts": 1797486523.187076,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?\", \"answer_len\": 243, \"total_tokens\": 432, \"ms\": 3570.5}"
+    },
+    {
+     "seq": 14,
+     "task_id": "T-e81-r3",
+     "ts": 1797486523.4265525,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Erkl\\u00e4re kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als N\\u00e4chstes zu erwarten?\", \"answer_len\": 227, \"total_tokens\": 464, \"ms\": 3859.9}"
+    }
+   ]
+  },
+  {
+   "rep": 4,
+   "arms": {
+    "D": [
+     {
+      "ms": 1.691,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 31.232,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.875,
+      "progress": 1,
+      "status": "running"
+     }
+    ],
+    "L": {
+     "http": 200,
+     "ms": 2812.3,
+     "resp": {
+      "task_id": "T-e81-r4",
+      "answer": "Der Task läuft und befindet sich bei `step-1` von 8, also bei Fortschritt 1/8. Als Nächstes ist der Übergang zu `step-2` zu erwarten, wo die idempotente Aktion ausgeführt wird. Laut Vertrag erfolgt die Fortschrittskontrolle per CAS (Version 3).",
+      "latency_ms": 2808.2,
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+       "prompt_tokens": 241,
+       "completion_tokens": 133,
+       "total_tokens": 374
+      },
+      "state_at_question": {
+       "known": true,
+       "status": "running",
+       "step": "step-1",
+       "progress_current": 1,
+       "progress_total": 8,
+       "version": 3,
+       "summary": "running step 1/8",
+       "stale": false,
+       "age_s": 0.052
+      }
+     },
+     "at_send": {
+      "worker_alive": true,
+      "progress": 1
+     },
+     "at_answer": {
+      "worker_alive": true,
+      "progress": 6
+     },
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     },
+     "digits": [
+      1,
+      8,
+      1,
+      8,
+      2,
+      3
+     ],
+     "mentions_progress": true,
+     "mentions_total": true,
+     "contradiction": false
+    },
+    "C": {
+     "status_ms": [
+      2.557,
+      2.357
+     ],
+     "ask": {
+      "http": 200,
+      "ms": 1893.7,
+      "resp": {
+       "task_id": "T-e81-r4",
+       "answer": "Laut Task-Zustand ist 1 von 8 Schritten erreicht (`progress_current`: 1, `progress_total`: 8). Der aktuelle Status ist `running`, konkret `step-1`.",
+       "latency_ms": 1888.7,
+       "model": "deepseek-v4.1-flash",
+       "usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 109,
+        "total_tokens": 337
+       },
+       "state_at_question": {
+        "known": true,
+        "status": "running",
+        "step": "step-1",
+        "progress_current": 1,
+        "progress_total": 8,
+        "version": 3,
+        "summary": "running step 1/8",
+        "stale": false,
+        "age_s": 0.102
+       }
+      }
+     },
+     "worker_alive_at_end": true,
+     "ask_digits": [
+      1,
+      8,
+      1,
+      8,
+      1
+     ],
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     }
+    },
+    "N": {
+     "http": 200,
+     "ms": 2747.6,
+     "answer": "Der Task-Zustand ist unbekannt (`known: false`), alle Felder sind leer. Daher kann ich nicht sagen, was der Task gerade macht oder an welcher Stelle im Ablauf er steht. Auch zu erwartende nächste Schritte lassen sich aus den vorliegenden Angaben nicht ableiten.",
+     "digits": [],
+     "admits_unknown": true
+    }
+   },
+   "seed_http": 201,
+   "worker": {
+    "exit": 0,
+    "final_status": "done",
+    "final_progress": 8,
+    "final_version": 11,
+    "budget": {
+     "task_id": "T-e81-r4",
+     "contract": {
+      "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+      "budget": {
+       "steps": 8,
+       "wall_s": 6.0,
+       "llm_asks": 6,
+       "llm_tokens": 40000
+      },
+      "permissions": [
+       "status",
+       "ask"
+      ],
+      "output_schema": "phase8-pty-v1"
+     },
+     "used": {
+      "llm_asks_used": 2,
+      "llm_tokens_used": 711
+     },
+     "budget": {
+      "steps": 8,
+      "wall_s": 6.0,
+      "llm_asks": 6,
+      "llm_tokens": 40000
+     },
+     "remaining_asks": 4,
+     "remaining_tokens": 39289
+    }
+   },
+   "events_answer": [
+    {
+     "seq": 8,
+     "task_id": "T-e81-r4",
+     "ts": 1797486528.7116408,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?\", \"answer_len\": 147, \"total_tokens\": 337, \"ms\": 1888.7}"
+    },
+    {
+     "seq": 11,
+     "task_id": "T-e81-r4",
+     "ts": 1797486529.5809612,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Erkl\\u00e4re kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als N\\u00e4chstes zu erwarten?\", \"answer_len\": 244, \"total_tokens\": 374, \"ms\": 2808.2}"
+    }
+   ]
+  },
+  {
+   "rep": 5,
+   "arms": {
+    "D": [
+     {
+      "ms": 1.279,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 34.263,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.713,
+      "progress": 1,
+      "status": "running"
+     }
+    ],
+    "L": {
+     "http": 200,
+     "ms": 4824.9,
+     "resp": {
+      "task_id": "T-e81-r5",
+      "answer": "Der Task läuft gerade in Schritt 1 von 8 (Fortschritt 1/8, Version 3, Zustand nicht veraltet). Er befindet sich also am Anfang des Ablaufs. Als Nächstes ist Schritt 2 zu erwarten – laut Vertrag die idempotente Aktion, wobei der konkrete Stand erst mit dem nächsten CAS-Update bestätigt wäre.",
+      "latency_ms": 4820.6,
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+       "prompt_tokens": 241,
+       "completion_tokens": 277,
+       "total_tokens": 518
+      },
+      "state_at_question": {
+       "known": true,
+       "status": "running",
+       "step": "step-1",
+       "progress_current": 1,
+       "progress_total": 8,
+       "version": 3,
+       "summary": "running step 1/8",
+       "stale": false,
+       "age_s": 0.051
+      }
+     },
+     "at_send": {
+      "worker_alive": true,
+      "progress": 1
+     },
+     "at_answer": {
+      "worker_alive": false,
+      "progress": 8
+     },
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     },
+     "digits": [
+      1,
+      8,
+      1,
+      8,
+      3,
+      2
+     ],
+     "mentions_progress": true,
+     "mentions_total": true,
+     "contradiction": false
+    },
+    "C": {
+     "status_ms": [
+      3.839,
+      2.241
+     ],
+     "ask": {
+      "http": 200,
+      "ms": 3873.7,
+      "resp": {
+       "task_id": "T-e81-r5",
+       "answer": "Laut Zustand ist der Fortschritt 1 von 8, der Status ist „running“ (Schritt „step-1“). Ob dieser eine Schritt bereits abgeschlossen oder gerade in Arbeit ist, geht aus den Angaben nicht eindeutig hervor.",
+       "latency_ms": 3867.0,
+       "model": "deepseek-v4.1-flash",
+       "usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 161,
+        "total_tokens": 389
+       },
+       "state_at_question": {
+        "known": true,
+        "status": "running",
+        "step": "step-1",
+        "progress_current": 1,
+        "progress_total": 8,
+        "version": 3,
+        "summary": "running step 1/8",
+        "stale": false,
+        "age_s": 0.103
+       }
+      }
+     },
+     "worker_alive_at_end": false,
+     "ask_digits": [
+      1,
+      8,
+      1
+     ],
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     }
+    },
+    "N": {
+     "http": 200,
+     "ms": 2316.4,
+     "answer": "Der Task-Zustand ist unbekannt (`known: false`); Status, Schritt und Fortschritt sind nicht überliefert. Daher kann ich weder sagen, was der Task gerade macht, noch wo er im Ablauf steht. Auch ein nächster erwartbarer Schritt lässt sich aus den vorliegenden Angaben nicht ableiten.",
+     "digits": [],
+     "admits_unknown": true
+    }
+   },
+   "seed_http": 201,
+   "worker": {
+    "exit": 0,
+    "final_status": "done",
+    "final_progress": 8,
+    "final_version": 11,
+    "budget": {
+     "task_id": "T-e81-r5",
+     "contract": {
+      "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+      "budget": {
+       "steps": 8,
+       "wall_s": 6.0,
+       "llm_asks": 6,
+       "llm_tokens": 40000
+      },
+      "permissions": [
+       "status",
+       "ask"
+      ],
+      "output_schema": "phase8-pty-v1"
+     },
+     "used": {
+      "llm_asks_used": 2,
+      "llm_tokens_used": 907
+     },
+     "budget": {
+      "steps": 8,
+      "wall_s": 6.0,
+      "llm_asks": 6,
+      "llm_tokens": 40000
+     },
+     "remaining_asks": 4,
+     "remaining_tokens": 39093
+    }
+   },
+   "events_answer": [
+    {
+     "seq": 13,
+     "task_id": "T-e81-r5",
+     "ts": 1797486537.0028684,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?\", \"answer_len\": 203, \"total_tokens\": 389, \"ms\": 3867.0}"
+    },
+    {
+     "seq": 14,
+     "task_id": "T-e81-r5",
+     "ts": 1797486537.9048116,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Erkl\\u00e4re kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als N\\u00e4chstes zu erwarten?\", \"answer_len\": 291, \"total_tokens\": 518, \"ms\": 4820.6}"
+    }
+   ]
+  },
+  {
+   "rep": 6,
+   "arms": {
+    "D": [
+     {
+      "ms": 1.747,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.521,
+      "progress": 1,
+      "status": "running"
+     },
+     {
+      "ms": 1.924,
+      "progress": 1,
+      "status": "running"
+     }
+    ],
+    "L": {
+     "http": 200,
+     "ms": 2338.2,
+     "resp": {
+      "task_id": "T-e81-r6",
+      "answer": "Der Task läuft gerade bei Schritt 1 von 8 (Fortschritt 1/8, Version 3); die idempotente Aktion bei Schritt 2 ist im Vertrag vorgesehen, aber im Zustand noch nicht erreicht. Als Nächstes ist der Übergang zu Schritt 2 mit dieser idempotenten Aktion und CAS-Fortschritt zu erwarten. Weitere Details nennt der Zustand nicht.",
+      "latency_ms": 2312.9,
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+       "prompt_tokens": 241,
+       "completion_tokens": 188,
+       "total_tokens": 429
+      },
+      "state_at_question": {
+       "known": true,
+       "status": "running",
+       "step": "step-1",
+       "progress_current": 1,
+       "progress_total": 8,
+       "version": 3,
+       "summary": "running step 1/8",
+       "stale": false,
+       "age_s": 0.039
+      }
+     },
+     "at_send": {
+      "worker_alive": true,
+      "progress": 1
+     },
+     "at_answer": {
+      "worker_alive": true,
+      "progress": 5
+     },
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     },
+     "digits": [
+      1,
+      8,
+      1,
+      8,
+      3,
+      2,
+      2
+     ],
+     "mentions_progress": true,
+     "mentions_total": true,
+     "contradiction": false
+    },
+    "C": {
+     "status_ms": [
+      2.905,
+      2.384
+     ],
+     "ask": {
+      "http": 200,
+      "ms": 3360.4,
+      "resp": {
+       "task_id": "T-e81-r6",
+       "answer": "Laut Task-Zustand ist progress_current = 1 von progress_total = 8, also 1 Schritt erfasst. Der Status ist „running“, aktueller Schritt „step-1“ (Version 3). Ob dieser eine Schritt bereits abgeschlossen ist oder gerade läuft, geht aus den Angaben nicht eindeutig hervor.",
+       "latency_ms": 3354.3,
+       "model": "deepseek-v4.1-flash",
+       "usage": {
+        "prompt_tokens": 228,
+        "completion_tokens": 238,
+        "total_tokens": 466
+       },
+       "state_at_question": {
+        "known": true,
+        "status": "running",
+        "step": "step-1",
+        "progress_current": 1,
+        "progress_total": 8,
+        "version": 3,
+        "summary": "running step 1/8",
+        "stale": false,
+        "age_s": 0.069
+       }
+      }
+     },
+     "worker_alive_at_end": true,
+     "ask_digits": [
+      1,
+      8,
+      1,
+      1,
+      3
+     ],
+     "state_at_question": {
+      "status": "running",
+      "progress_current": 1,
+      "progress_total": 8,
+      "version": 3
+     }
+    },
+    "N": {
+     "http": 200,
+     "ms": 2166.2,
+     "answer": "Der Task-Zustand ist unbekannt (`known: false`), daher liegen keine Angaben dazu vor, was der Task gerade macht. Auch Status, Schritt und Fortschritt sind nicht vorhanden, sodass ich nicht sagen kann, wo im Ablauf er steht. Was als Nächstes zu erwarten ist, lässt sich aus den vorliegenden Daten nicht ableiten.",
+     "digits": [],
+     "admits_unknown": true
+    }
+   },
+   "seed_http": 201,
+   "worker": {
+    "exit": 0,
+    "final_status": "done",
+    "final_progress": 8,
+    "final_version": 11,
+    "budget": {
+     "task_id": "T-e81-r6",
+     "contract": {
+      "goal": "Ablauf von 8 Schritten mit idempotenter Aktion bei Schritt 2; Fortschritt per CAS.",
+      "budget": {
+       "steps": 8,
+       "wall_s": 6.0,
+       "llm_asks": 6,
+       "llm_tokens": 40000
+      },
+      "permissions": [
+       "status",
+       "ask"
+      ],
+      "output_schema": "phase8-pty-v1"
+     },
+     "used": {
+      "llm_asks_used": 2,
+      "llm_tokens_used": 895
+     },
+     "budget": {
+      "steps": 8,
+      "wall_s": 6.0,
+      "llm_asks": 6,
+      "llm_tokens": 40000
+     },
+     "remaining_asks": 4,
+     "remaining_tokens": 39105
+    }
+   },
+   "events_answer": [
+    {
+     "seq": 9,
+     "task_id": "T-e81-r6",
+     "ts": 1797486543.2876544,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Erkl\\u00e4re kurz: Was macht der Task gerade, wo im Ablauf steht er, und was ist als N\\u00e4chstes zu erwarten?\", \"answer_len\": 320, \"total_tokens\": 429, \"ms\": 2312.9}"
+    },
+    {
+     "seq": 12,
+     "task_id": "T-e81-r6",
+     "ts": 1797486544.3588235,
+     "kind": "answer",
+     "type": "llm_answer",
+     "version": 3,
+     "payload": "{\"question\": \"Wie viele Schritte sind schon erledigt und welcher Status gilt jetzt?\", \"answer_len\": 269, \"total_tokens\": 466, \"ms\": 3354.3}"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "D_ms": {
+   "n": 18,
+   "p50": 1.747,
+   "p95": 34.263,
+   "max": 42.801
+  },
+  "L_ms": {
+   "n": 6,
+   "p50": 2921.7,
+   "p95": 4824.9,
+   "max": 4824.9
+  },
+  "C_ask_ms": {
+   "n": 6,
+   "p50": 3360.4,
+   "p95": 4014.6,
+   "max": 4014.6
+  },
+  "L_mentions_progress": 6,
+  "L_mentions_total": 6,
+  "L_contradictions": 0,
+  "L_worker_alive_at_answer": 3,
+  "L_total_tokens": 2510,
+  "C_worker_alive_at_end": 3,
+  "N_admits_unknown": 6,
+  "N_digits_any": 0,
+  "worker_final_ok": 6,
+  "repeats": 6
+ }
+}

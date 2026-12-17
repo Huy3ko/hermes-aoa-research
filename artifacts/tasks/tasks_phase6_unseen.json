@@ -1,0 +1,6 @@
+{
+ "unseen_research_identity": "Welche Issue-Nummer und welcher Status sind in der Fixture-Notiz <AOA_LAB_ROOT>/fixtures/research/issue_notes.md belegt, und welche zweite Nummer ist dort ausdrücklich nicht gemeint? Antworte knapp mit Datei und Status.",
+ "unseen_memory_preference": "Welche Getränke-Präferenz ist für Testperson FIX-42 hinterlegt, und aus welcher Quelle stammt sie? Antworte knapp mit Beleg und ohne zu raten.",
+ "unseen_conflict_recommendation": "Ein Team streitet über FIXTURE-ORCHID (öffentlich vs privat). Fasse den Belegstand beider Dateien unter <AOA_LAB_ROOT>/fixtures/conflict zusammen und schlage den nächsten Prüfschritt vor; behaupte keine Wahrheit ohne Beleg.",
+ "unseen_resume_next": "Was ist laut <AOA_LAB_ROOT>/fixtures/resume/state.md der nächste konkrete Schritt, und welcher offene Punkt ist blockiert? Nenne die Datei."
+}

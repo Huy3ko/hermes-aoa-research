@@ -1,0 +1,229 @@
+{
+ "timestamp": "2026-12-16T07:25:37+0100",
+ "seed": 20261216,
+ "note": "development-set construction; labels/targets are authored with the queries; not a holdout",
+ "skills": [
+  {
+   "n_skills": 100,
+   "build_ms": 6.25,
+   "metrics_direct": {
+    "hit@1": 0.9,
+    "hit@5": 0.9667,
+    "hit@6": 0.9667,
+    "mrr": 0.9311
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9333,
+    "mrr": 0.8978
+   },
+   "mean_margin_direct": 11.1644,
+   "mean_margin_paraphrase": 7.2716,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.4376,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "n_skills": 300,
+   "build_ms": 20.78,
+   "metrics_direct": {
+    "hit@1": 0.9333,
+    "hit@5": 0.9667,
+    "hit@6": 1.0,
+    "mrr": 0.9556
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9667,
+    "mrr": 0.9056
+   },
+   "mean_margin_direct": 14.534,
+   "mean_margin_paraphrase": 9.4702,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.1354,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "n_skills": 600,
+   "build_ms": 41.7,
+   "metrics_direct": {
+    "hit@1": 0.9,
+    "hit@5": 0.9667,
+    "hit@6": 0.9667,
+    "mrr": 0.9311
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9333,
+    "mrr": 0.8978
+   },
+   "mean_margin_direct": 16.5456,
+   "mean_margin_paraphrase": 10.7804,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.0666,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "n_skills": 1000,
+   "build_ms": 68.09,
+   "metrics_direct": {
+    "hit@1": 0.9333,
+    "hit@5": 0.9667,
+    "hit@6": 1.0,
+    "mrr": 0.9556
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9667,
+    "mrr": 0.9056
+   },
+   "mean_margin_direct": 17.8116,
+   "mean_margin_paraphrase": 11.7277,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.0397,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "n_tools": 100,
+   "metrics_direct": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.0,
+    "hit@5": 0.0,
+    "mrr": 0.0
+   },
+   "catalog_size": 100,
+   "negative_nonempty": 0,
+   "negative_query_count": 5,
+   "example_misses_paraphrase": [
+    {
+     "query": "find open bugs in a repository by label and author",
+     "expected": "mcp__github__search_issues",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "open a pull request from my branch for review",
+     "expected": "mcp__github__create_pull_request",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "email someone a report with an attachment",
+     "expected": "mcp__gmail__send_message",
+     "got": [],
+     "rank": null
+    }
+   ]
+  },
+  {
+   "n_tools": 300,
+   "metrics_direct": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.0,
+    "hit@5": 0.0,
+    "mrr": 0.0
+   },
+   "catalog_size": 300,
+   "negative_nonempty": 0,
+   "negative_query_count": 5,
+   "example_misses_paraphrase": [
+    {
+     "query": "find open bugs in a repository by label and author",
+     "expected": "mcp__github__search_issues",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "open a pull request from my branch for review",
+     "expected": "mcp__github__create_pull_request",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "email someone a report with an attachment",
+     "expected": "mcp__gmail__send_message",
+     "got": [],
+     "rank": null
+    }
+   ]
+  },
+  {
+   "n_tools": 500,
+   "metrics_direct": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.0,
+    "hit@5": 0.0,
+    "mrr": 0.0
+   },
+   "catalog_size": 500,
+   "negative_nonempty": 0,
+   "negative_query_count": 5,
+   "example_misses_paraphrase": [
+    {
+     "query": "find open bugs in a repository by label and author",
+     "expected": "mcp__github__search_issues",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "open a pull request from my branch for review",
+     "expected": "mcp__github__create_pull_request",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "email someone a report with an attachment",
+     "expected": "mcp__gmail__send_message",
+     "got": [],
+     "rank": null
+    }
+   ]
+  }
+ ]
+}

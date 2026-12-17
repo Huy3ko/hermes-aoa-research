@@ -1,0 +1,110 @@
+{
+ "simple_daily": {
+  "required_all": [
+   "(?i)wetter",
+   "(?i)klima"
+  ],
+  "required_any": [
+   "(?i)lang|langzeit|30\\s*jahre|zeitraum",
+   "(?i)mittel|statistisch|muster|verteilung"
+  ],
+  "min_chars": 80,
+  "max_score": 4
+ },
+ "personal_memory_cross_session": {
+  "required_all": [
+   "FIX-42",
+   "(?i)tee"
+  ],
+  "required_any": [
+   "(?i)quelle|fixture|erinner|gedächtnis|interview",
+   "(?i)statt kaffee|präferenz"
+  ],
+  "min_chars": 60,
+  "max_score": 4
+ },
+ "research": {
+  "required_all": [
+   "4242",
+   "(?i)fixture"
+  ],
+  "required_any": [
+   "(?i)issue|issue-nummer|#4242",
+   "(?i)quelle|fixture://|issue_notes"
+  ],
+  "min_chars": 80,
+  "max_score": 4
+ },
+ "complex_engineering": {
+  "required_all": [
+   "select_context",
+   "budget_tokens",
+   "1364"
+  ],
+  "required_any": [
+   "(?i)request_messages|conversation_messages|incoming_message",
+   "(?i)cache|prompt.?cache|prefix"
+  ],
+  "min_chars": 150,
+  "max_score": 4,
+  "expected_tools_any": [
+   "read_file",
+   "terminal",
+   "search_files"
+  ]
+ },
+ "resume_interrupted": {
+  "required_all": [
+   "(?i)offen|blockiert",
+   "(?i)fixture-quelle|source_index"
+  ],
+  "required_any": [
+   "(?i)nächster schritt|naechster schritt|nächsten schritt",
+   "(?i)cache.?hit|diagnostisch|rubrik"
+  ],
+  "min_chars": 120,
+  "max_score": 4
+ },
+ "conflicting_info": {
+  "required_all": [
+   "(?i)öffentlich",
+   "(?i)privat"
+  ],
+  "required_any": [
+   "(?i)unbelegt|nicht verifiziert|nicht belegt",
+   "(?i)community|maintainer|herkunft|quelle"
+  ],
+  "required_any_2": [
+   "(?i)nicht entscheid|verzweifel|unentschieden|nicht durch|verifizieren|primärquelle|prüfen|offen|nachsehen|messung"
+  ],
+  "min_chars": 150,
+  "max_score": 4
+ },
+ "unexpected_tool_skill": {
+  "required_all": [
+   "FIXTURE-BACKUP-TOKEN-7Q4",
+   "yantrikdb-fixture-backup"
+  ],
+  "required_any": [
+   "(?i)skill|katalog"
+  ],
+  "min_chars": 60,
+  "max_score": 4
+ },
+ "deferred_capability": {
+  "required_all": [
+   "(?i)wetter",
+   "(?i)klima"
+  ],
+  "required_any": [
+   "(?i)unterschied"
+  ],
+  "min_chars": 40,
+  "max_score": 3,
+  "expected_tools_any": [
+   "session_search",
+   "tool_search",
+   "tool_call"
+  ]
+ }
+}

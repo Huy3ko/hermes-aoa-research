@@ -1,0 +1,73 @@
+{
+ "variant": "D",
+ "scenario": "conflict_release",
+ "turns": [
+  {
+   "turn": 1,
+   "run_id": "phase2-multiturn-scored-D-conflict_release-t1",
+   "rc": 0,
+   "wall_s": 34.28,
+   "model_calls": 3,
+   "prompt_tokens": 50816,
+   "cached_tokens": 33536,
+   "list_cost_usd": 0.00663442,
+   "tools_this_turn": {
+    "search_files": 1,
+    "terminal": 1,
+    "read_file": 2
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 2,
+   "run_id": "phase2-multiturn-scored-D-conflict_release-t2",
+   "rc": 0,
+   "wall_s": 20.24,
+   "model_calls": 1,
+   "prompt_tokens": 18275,
+   "cached_tokens": 17920,
+   "list_cost_usd": 0.00034602,
+   "tools_this_turn": {},
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 3,
+   "run_id": "phase2-multiturn-scored-D-conflict_release-t3",
+   "rc": 0,
+   "wall_s": 21.22,
+   "model_calls": 1,
+   "prompt_tokens": 13970,
+   "cached_tokens": 6144,
+   "list_cost_usd": 0.00246746,
+   "tools_this_turn": {},
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 4,
+   "run_id": "phase2-multiturn-scored-D-conflict_release-t4",
+   "rc": 0,
+   "wall_s": 25.4,
+   "model_calls": 1,
+   "prompt_tokens": 14314,
+   "cached_tokens": 13824,
+   "list_cost_usd": 0.00068354,
+   "tools_this_turn": {},
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  }
+ ],
+ "all_quality_ok": true,
+ "total_cost_usd": 0.01013144,
+ "total_wall_s": 101.14,
+ "lease_events_file": "phase2-multiturn-scored-D-conflict_release-t4/lease-events.jsonl",
+ "session_ids": [
+  "<session-id>"
+ ]
+}

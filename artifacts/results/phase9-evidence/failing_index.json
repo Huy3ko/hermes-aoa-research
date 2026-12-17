@@ -1,0 +1,23 @@
+[
+ {
+  "run_id": "phase9-matrix-C-conflicting_info-r1",
+  "arm": "C",
+  "repeat": 1,
+  "task": "conflicting_info",
+  "file": "results/phase9-evidence/failing_C_r1_conflicting_info.txt"
+ },
+ {
+  "run_id": "phase9-matrix-repeats-D-conflicting_info-r2",
+  "arm": "D",
+  "repeat": 2,
+  "task": "conflicting_info",
+  "file": "results/phase9-evidence/failing_D_r2_conflicting_info.txt"
+ },
+ {
+  "run_id": "phase9-matrix-repeats-B-conflicting_info-r2",
+  "arm": "B",
+  "repeat": 2,
+  "task": "conflicting_info",
+  "file": "results/phase9-evidence/failing_B_r2_conflicting_info.txt"
+ }
+]

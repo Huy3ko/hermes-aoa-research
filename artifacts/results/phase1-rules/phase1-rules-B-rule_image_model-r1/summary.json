@@ -1,0 +1,39 @@
+{
+ "run_id": "phase1-rules-B-rule_image_model-r1",
+ "variant": "B",
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 36.57,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "search_files": 1,
+  "skill_view": 1
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "B",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": false
+ },
+ "requests_total": 7,
+ "model_calls": 3,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 127308,
+ "cached_tokens": 80640,
+ "completion_tokens": 927,
+ "reasoning_tokens": 607,
+ "list_cost_usd": 0.00779832,
+ "ttfb_ms_first": 5372.1,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 5372.1,
+ "total_ms_first": 7797.8,
+ "total_ms_all_calls": 16094.9,
+ "request_bytes_first": 158336,
+ "response_bytes_total": 54184
+}

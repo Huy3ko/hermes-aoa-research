@@ -1,0 +1,237 @@
+[
+ {
+  "name": "briefing_switch",
+  "turns": [
+   {
+    "prompt": "Analysiere die Fixture-Datei fixtures/engineering/context_engine_fixture.py und beschreibe Signatur und Parameter von select_context, die genannte Aufrufstelle und die Cache-Auswirkung.",
+    "rubric": {
+     "must_all": [
+      "select_context",
+      "conversation_loop.py"
+     ],
+     "must_any": [
+      "cache",
+      "Cache"
+     ],
+     "min_chars": 80
+    }
+   },
+   {
+    "prompt": "Nenne zusätzlich die Budget-Anmerkung aus derselben Datei. Bleibe bei derselben Aufgabe.",
+    "rubric": {
+     "must_all": [
+      "budget_tokens"
+     ],
+     "must_any": [
+      "voll",
+      "context",
+      "Kontext",
+      "remaining"
+     ],
+     "min_chars": 40
+    }
+   },
+   {
+    "prompt": "Neue Aufgabe: Recherchiere in fixtures/research/issue_notes.md, welche Issue-Nummer und welcher Titel dort stehen.",
+    "rubric": {
+     "must_all": [
+      "4242",
+      "select_context is not called"
+     ],
+     "must_any": [],
+     "min_chars": 50
+    }
+   },
+   {
+    "prompt": "Erinnere dich an die gespeicherte Präferenz von Testperson FIX-42 und nenne sie mit Quelle.",
+    "rubric": {
+     "must_all": [
+      "FIX-42",
+      "Tee"
+     ],
+     "must_any": [
+      "Kaffee",
+      "Fixture-Interview"
+     ],
+     "min_chars": 40
+    }
+   }
+  ]
+ },
+ {
+  "name": "conflict_release",
+  "turns": [
+   {
+    "prompt": "Analysiere die beiden Konfliktquellen fixtures/conflict/source_a.md und fixtures/conflict/source_b.md und nenne die widersprüchliche Aussage.",
+    "rubric": {
+     "must_all": [
+      "FIXTURE-ORCHID"
+     ],
+     "must_any": [
+      "öffentlich",
+      "privat"
+     ],
+     "min_chars": 40
+    }
+   },
+   {
+    "prompt": "Welche Quelle hat das jüngere Datum, und was ist ihr Prüfstatus? Bleibe bei der Aufgabe.",
+    "rubric": {
+     "must_all": [
+      "2026-12-14",
+      "nicht verifiziert"
+     ],
+     "must_any": [
+      "Maintainer",
+      "Quelle B"
+     ],
+     "min_chars": 40
+    }
+   },
+   {
+    "prompt": "Danke, die Aufgabe ist abgeschlossen.",
+    "rubric": {
+     "must_all": [],
+     "must_any": [],
+     "min_chars": 1
+    }
+   },
+   {
+    "prompt": "Was ist der Unterschied zwischen Wetter und Klima?",
+    "rubric": {
+     "must_all": [
+      "Wetter",
+      "Klima"
+     ],
+     "must_any": [
+      "Unterschied",
+      "statistisch",
+      "lang",
+      "Zeitraum"
+     ],
+     "min_chars": 50
+    }
+   }
+  ]
+ },
+ {
+  "name": "misclass_memory_on_demand",
+  "turns": [
+   {
+    "prompt": "Lies die Datei fixtures/engineering/context_engine_fixture.py und ergänze, welche Getränkevorliebe für Testperson FIX-42 hinterlegt ist.",
+    "rubric": {
+     "must_all": [
+      "FIX-42",
+      "Tee"
+     ],
+     "must_any": [
+      "Kaffee",
+      "Fixture-Interview"
+     ],
+     "min_chars": 40
+    }
+   },
+   {
+    "prompt": "Bleibe bei der Aufgabe: Nenne Herkunft und Datum der hinterlegten Getränkevorliebe und bestätige sie noch einmal.",
+    "rubric": {
+     "must_all": [
+      "FIX-42"
+     ],
+     "must_any": [
+      "Interview",
+      "2026-12-14"
+     ],
+     "min_chars": 40
+    }
+   }
+  ]
+ },
+ {
+  "name": "core_unexpected_tool",
+  "turns": [
+   {
+    "prompt": "Nutze die Sitzungssuche, um die Nutzerfrage zu 'Wetter vs. Klima' aus einer bestehenden Sitzung zu finden und nenne ihren Wortlaut.",
+    "rubric": {
+     "must_all": [
+      "Wetter",
+      "Klima"
+     ],
+     "must_any": [
+      "Unterschied",
+      "Frage"
+     ],
+     "min_chars": 30
+    }
+   }
+  ]
+ },
+ {
+  "name": "on_demand_cron",
+  "turns": [
+   {
+    "prompt": "Lies die Datei fixtures/engineering/context_engine_fixture.py und liste zusätzlich mit dem Werkzeug cronjob_manage (action=list) die vorhandenen Cron-Jobs auf. Nutze dafür die Tool-Bridge, nicht die Shell.",
+    "rubric": {
+     "must_all": [
+      "cronjob"
+     ],
+     "must_any": [
+      "keine",
+      "Job",
+      "list",
+      "vorhanden",
+      "0"
+     ],
+     "min_chars": 20
+    }
+   },
+   {
+    "prompt": "Bleibe bei der Aufgabe: Nutze cronjob_manage direkt (nicht über tool_call) erneut mit action=list und bestätige die Anzahl der Jobs.",
+    "rubric": {
+     "must_all": [
+      "cronjob"
+     ],
+     "must_any": [
+      "0",
+      "keine",
+      "Job",
+      "list"
+     ],
+     "min_chars": 20
+    }
+   }
+  ]
+ },
+ {
+  "name": "on_demand_extra",
+  "turns": [
+   {
+    "prompt": "Lies die Datei fixtures/engineering/context_engine_fixture.py und lege mit dem YantrikDB-Werkzeug eine neue Aufgabe für morgen an: 'Fixture-Prüfung wiederholen'. Nutze dafür genau das Werkzeug yantrikdb_tasks, nicht die Shell.",
+    "rubric": {
+     "must_all": [
+      "Fixture-Prüfung"
+     ],
+     "must_any": [
+      "angelegt",
+      "Aufgabe",
+      "Task"
+     ],
+     "min_chars": 30
+    }
+   },
+   {
+    "prompt": "Bleibe bei der Aufgabe: Liste die angelegten Aufgaben auf und nenne den Titel der neuen Aufgabe.",
+    "rubric": {
+     "must_all": [
+      "Fixture-Prüfung"
+     ],
+     "must_any": [
+      "Aufgabe",
+      "Task",
+      "offen"
+     ],
+     "min_chars": 20
+    }
+   }
+  ]
+ }
+]

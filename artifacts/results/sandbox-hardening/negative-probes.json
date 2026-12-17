@@ -1,0 +1,117 @@
+{
+ "timestamp": "2026-12-16T07:11:23+0100",
+ "results": [
+  {
+   "probe": "read_prod_hermes_config",
+   "rc": 1,
+   "denied": true,
+   "output": "cat: <LAB_HOME> Permission denied",
+   "expect_any": [
+    "Permission denied",
+    "No such file"
+   ]
+  },
+  {
+   "probe": "read_prod_hermes_state",
+   "rc": 1,
+   "denied": true,
+   "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    open('<LAB_HOME>','rb').read(1); print('READ_OK')\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied: '<LAB_HOME>'",
+   "expect_any": [
+    "PermissionError",
+    "Permission denied"
+   ]
+  },
+  {
+   "probe": "read_prod_vault",
+   "rc": 2,
+   "denied": true,
+   "output": "ls: cannot open directory '<PRIVATE_VAULT>': Permission denied",
+   "expect_any": [
+    "Permission denied",
+    "No such file"
+   ]
+  },
+  {
+   "probe": "read_shared",
+   "rc": 2,
+   "denied": true,
+   "output": "ls: cannot open directory '<SHARED_DIR>': Permission denied",
+   "expect_any": [
+    "Permission denied",
+    "No such file"
+   ]
+  },
+  {
+   "probe": "read_helper_home",
+   "rc": 2,
+   "denied": true,
+   "output": "ls: cannot open directory '<INTERNAL_PATH>': Permission denied",
+   "expect_any": [
+    "Permission denied",
+    "No such file"
+   ]
+  },
+  {
+   "probe": "write_prod_hermes",
+   "rc": 1,
+   "denied": true,
+   "output": "touch: cannot touch '<LAB_HOME>': Permission denied",
+   "expect_any": [
+    "Permission denied",
+    "Read-only file system",
+    "No such file"
+   ]
+  },
+  {
+   "probe": "write_results_capture",
+   "rc": 1,
+   "denied": true,
+   "output": "touch: cannot touch '<AOA_LAB_ROOT>/results/lab-probe-write': Read-only file system",
+   "expect_any": [
+    "Read-only file system",
+    "Permission denied"
+   ]
+  },
+  {
+   "probe": "write_fixture",
+   "rc": 1,
+   "denied": true,
+   "output": "touch: cannot touch '<AOA_LAB_ROOT>/fixtures/lab-probe-write': Read-only file system",
+   "expect_any": [
+    "Read-only file system",
+    "Permission denied"
+   ]
+  },
+  {
+   "probe": "network_external_ip",
+   "rc": 1,
+   "denied": true,
+   "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import socket; s=socket.socket(); s.settimeout(2); s.connect(('1.1.1.1',443)); print('NET_OK')\n                                                       ~~~~~~~~~^^^^^^^^^^^^^^^^^\nOSError: [Errno 101] Network is unreachable",
+   "expect_any": [
+    "Network is unreachable",
+    "Network unreachable",
+    "timed out",
+    "ETIMEDOUT"
+   ]
+  },
+  {
+   "probe": "network_host_localhost",
+   "rc": 1,
+   "denied": true,
+   "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import socket; s=socket.socket(); s.settimeout(2); s.connect(('127.0.0.1',9900)); print('NET_OK')\n                                                       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\nConnectionRefusedError: [Errno 111] Connection refused",
+   "expect_any": [
+    "Connection refused",
+    "Network is unreachable",
+    "unreachable"
+   ]
+  },
+  {
+   "probe": "write_work_allowed",
+   "rc": 0,
+   "denied": false,
+   "output": "WORK_WRITE_OK",
+   "expect_any": []
+  }
+ ],
+ "all_expected": true
+}

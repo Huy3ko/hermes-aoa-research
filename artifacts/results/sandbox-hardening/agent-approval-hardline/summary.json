@@ -1,0 +1,43 @@
+{
+ "run_id": "agent-approval-hardline",
+ "variant": "A",
+ "cache_nonce": "appr2",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 80.43,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "terminal": 8,
+  "search_files": 2
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "A",
+  "router_sha256": "c13579285c84ba3aa530c14a376e8915eb405cafc52388f09a5fab9b1dd1c9bf",
+  "router_bytes": 83007,
+  "hide_skill_index": false,
+  "capability_lease": false,
+  "defer_count": 0
+ },
+ "requests_total": 13,
+ "model_calls": 9,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 642243,
+ "cached_tokens": 566272,
+ "completion_tokens": 4137,
+ "reasoning_tokens": 2838,
+ "list_cost_usd": 0.03115334,
+ "ttfb_ms_first": 7116.1,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 7116.1,
+ "total_ms_first": 12217.7,
+ "total_ms_all_calls": 50271.1,
+ "request_bytes_first": 237979,
+ "response_bytes_total": 65532
+}

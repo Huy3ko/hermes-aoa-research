@@ -1,0 +1,84 @@
+{
+ "description": "Derived cache-economics evidence for M4 (provider usage.opencode.summaries and one example usage); generated 17 Dec 2026 from raw results JSON captures.",
+ "example_usage": {
+  "source": "a Phase-9 candidate meta capture",
+  "usage_fields": {
+   "prompt_tokens": 20373,
+   "completion_tokens": 589,
+   "prompt_tokens_details": {
+    "cached_tokens": 19712
+   },
+   "opencode": {
+    "billing_source": "go-plus",
+    "list_cost": 0.00102337,
+    "tokens": {
+     "input": 661,
+     "output": 589,
+     "reasoning": 73,
+     "cache_read": 19712,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0
+    }
+   }
+  }
+ },
+ "phase_cache_medians": {
+  "phase9": {
+   "A": {
+    "prompt_median": 189648,
+    "cached_median": 125824,
+    "cached_share": 0.663
+   },
+   "B": {
+    "prompt_median": 169777,
+    "cached_median": 112384,
+    "cached_share": 0.662
+   },
+   "C": {
+    "prompt_median": 77073,
+    "cached_median": 50688,
+    "cached_share": 0.658
+   },
+   "D": {
+    "prompt_median": 50319,
+    "cached_median": 32512,
+    "cached_share": 0.646
+   }
+  },
+  "phase10b": {
+   "A_ref": {
+    "prompt_median": 190081,
+    "cached_median": 126080,
+    "cached_share": 0.663
+   },
+   "C_full": {
+    "prompt_median": 58855,
+    "cached_median": 38400,
+    "cached_share": 0.652
+   },
+   "D_safe": {
+    "prompt_median": 53437,
+    "cached_median": 34944,
+    "cached_share": 0.654
+   }
+  },
+  "phase10c": {
+   "A_ref": {
+    "prompt_sum": 2074958,
+    "cached_sum": 1022976,
+    "cached_share": 0.493
+   },
+   "C_full": {
+    "prompt_sum": 767116,
+    "cached_sum": 377728,
+    "cached_share": 0.492
+   },
+   "D_safe": {
+    "prompt_sum": 764333,
+    "cached_sum": 411392,
+    "cached_share": 0.538
+   }
+  }
+ },
+ "note": "Our aggregation scripts sum usage.opencode.list_cost per model call. Cached share computed from the same result JSON cached_tokens/prompt_tokens. Values are provider list estimates, not invoices."
+}

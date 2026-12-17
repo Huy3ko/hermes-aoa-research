@@ -1,0 +1,43 @@
+{
+ "run_id": "agent-approval-singlequery-chmod",
+ "variant": "A",
+ "cache_nonce": "appr5",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 42.56,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "skill_view": 1,
+  "terminal": 2
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "A",
+  "router_sha256": "c13579285c84ba3aa530c14a376e8915eb405cafc52388f09a5fab9b1dd1c9bf",
+  "router_bytes": 83007,
+  "hide_skill_index": false,
+  "capability_lease": false,
+  "defer_count": 0
+ },
+ "requests_total": 8,
+ "model_calls": 4,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 312151,
+ "cached_tokens": 229248,
+ "completion_tokens": 959,
+ "reasoning_tokens": 638,
+ "list_cost_usd": 0.02739718,
+ "ttfb_ms_first": 6697.9,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 6697.9,
+ "total_ms_first": 11128.3,
+ "total_ms_all_calls": 21292.0,
+ "request_bytes_first": 238644,
+ "response_bytes_total": 62326
+}

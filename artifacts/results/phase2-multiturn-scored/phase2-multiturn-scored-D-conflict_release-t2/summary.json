@@ -1,0 +1,44 @@
+{
+ "run_id": "phase2-multiturn-scored-D-conflict_release-t2",
+ "variant": "D",
+ "cache_nonce": "D-conflict_release",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 20.24,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "search_files": 1,
+  "terminal": 1,
+  "read_file": 2
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "D",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": true,
+  "defer_count": 47
+ },
+ "requests_total": 6,
+ "model_calls": 1,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 18275,
+ "cached_tokens": 17920,
+ "completion_tokens": 110,
+ "reasoning_tokens": 29,
+ "list_cost_usd": 0.00034602,
+ "ttfb_ms_first": 2001.4,
+ "ttfct_ms_first": 2001.4,
+ "tt_reasoning_ms_first": 2001.4,
+ "total_ms_first": 2001.8,
+ "total_ms_all_calls": 2001.8,
+ "request_bytes_first": 75876,
+ "response_bytes_total": 3153
+}

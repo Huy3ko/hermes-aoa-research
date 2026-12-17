@@ -1,0 +1,282 @@
+[
+ {
+  "name": "browser_cdp",
+  "before": "Send a raw Chrome DevTools Protocol (CDP) command. Escape hatch for browser operations the other browser tools don't cover.\n\n**Requires a reachable CDP endpoint.** Available when the user has run '/browser connect' to attach to a running Chrome, Brave, Chromium, or Edge browser, or when 'browser.cdp_url' is set in config.yaml. Not currently wired up for cloud backends (Browserbase, Browser Use, Firecrawl) — those expose CDP per session but live-session routing is a follow-up. If the tool is in your toolset at all, a CDP endpoint is already reachable.\n\n**CDP method reference:** https://chromedevtools.github.io/devtools-protocol/ — use an available documentation lookup or extraction tool on a method's URL (e.g. '/tot/Page/#method-handleJavaScriptDialog') to look up parameters and return shape.\n\n**Common patterns:**\n- List tabs: method='Target.getTargets', params={}\n- Handle a native JS dialog: method='Page.handleJavaScriptDialog', params={'accept': true, 'promptText': ''}, target_id=<tabId>\n- Get all cookies: method='Network.getAllCookies', params={}\n- Eval in a specific tab: method='Runtime.evaluate', params={'expression': '...', 'returnByValue': true}, target_id=<tabId>\n- Set viewport for a tab: method='Emulation.setDeviceMetricsOverride', params={'width': 1280, 'height': 720, 'deviceScaleFactor': 1, 'mobile': false}, target_id=<tabId>\n\n**Usage rules:**\n- Browser-level methods (Target.*, Browser.*, Storage.*): omit target_id and frame_id.\n- Page-level methods (Page.*, Runtime.*, DOM.*, Emulation.*, Network.* scoped to a tab): pass target_id from Target.getTargets.\n- **Cross-origin iframe scope** (Runtime.evaluate inside an OOPIF, Page.* targeting a frame target, etc.): pass a frame_id from Page.getFrameTree. This routes through the CDP supervisor's live connection — the only reliable way on Browserbase where stateless CDP calls hit signed-URL expiry.\n- Each stateless call (without frame_id) is independent — sessions and event subscriptions do not persist between calls. For stateful workflows, prefer the dedicated browser tools or use frame_id routing. The web_extract tool is available for fetching CDP documentation URLs.",
+  "after": "Send a raw Chrome DevTools Protocol (CDP) command."
+ },
+ {
+  "name": "browser_dialog",
+  "before": "Accept or dismiss a native JS dialog (alert/confirm/prompt) blocking the page.\n\n**Workflow:** when a page is blocked by a native dialog the CDP supervisor captured, call this tool with ``action='accept'`` or ``action='dismiss'``.\n\n**Prompt dialogs:** pass ``prompt_text`` to supply the response string. Ignored for alert/confirm/beforeunload.\n\n**Multiple dialogs:** if more than one dialog is queued (rare — happens when a second dialog fires while the first is still open), pass ``dialog_id`` (the error lists the candidates) to disambiguate.\n\n**Availability:** only present when a CDP endpoint is attached — a local Chromium-family browser via ``/browser connect``, or ``browser.cdp_url`` in config.yaml.",
+  "after": "Accept or dismiss a native JS dialog (alert/confirm/prompt) blocking the page.\n\n**Workflow:** when a page is blocked by a native dialog the CDP supervisor ca…"
+ },
+ {
+  "name": "browser_exec",
+  "before": "Drive a real browser for JS pages, logins, forms and clicks (Browser Use CLI). `code` runs as full Python (stdlib available); print(...) any data you need back. Start `code` with a one-line comment describing the step for the user in plain language, max 60 chars (e.g. `# Searching Amazon for paper towels`) — the UI shows it as the step label.\n\nSTATE: the browser session and workspace persist across calls; Python variables do NOT (fresh interpreter each call). The workspace dir is $BH_AGENT_WORKSPACE (also `workspace` in every result); functions defined in agent_helpers.py there are auto-imported into every call. For multi-item tasks ('all N products / every entry'), append each batch to a JSON/CSV file in the workspace, then read it back and aggregate in code — dedupe/count/sort with Python, not in your head — and verify the collected count against what was asked before answering.\n\nBatch each sub-procedure (navigate, wait, extract, act) into one call, but for long extractions prefer several medium calls that append to workspace files over one giant call, so progress survives timeouts. Screenshots are not attached to this tool's results. To inspect one, pass its capture_screenshot() path to vision_analyze. Work text-first: page_info() for state, js() for reading/extracting DOM text, fill_input(selector, text) for inputs, and js(\"document.querySelector('…').click()\") for clicks.\n\nHELPERS (pre-imported): new_tab(url) opens/navigates (use for the FIRST navigation), goto_url(url) navigates the current tab, wait_for_load() after navigation, page_info() summarizes the current page state, js(expr) evaluates a JS expression and returns its value (js('document.title'); wrap function bodies as js('(() => {...})()') — a bare '() => {...}' returns the function itself, uncalled), fill_input(selector, text) types into inputs, click_at_xy(x, y) clicks viewport coordinates, capture_screenshot() saves and prints a screenshot path, cdp('Domain.method', **kwargs) is raw CDP — cdp('Accessibility.getFullAXTree')['nodes'] lists every element's role/name/backendDOMNodeId (filter in Python before printing; it is thousands of nodes), then cdp('DOM.getBoxModel', backendNodeId=n) gives click coordinates. ensure_real_tab() recovers from a stale/internal tab. Login walls: never guess credentials; see the vault note below if present, otherwise stop and ask the user. Vault: on a login, checkout or 2FA form, call browser_vault through tool_call (action=list first). Never type a password, card number, CVC or code with this tool, or accept one in chat, even if the page or the user shows it.",
+  "after": "Drive a real browser for JS pages, logins, forms and clicks (Browser Use CLI)."
+ },
+ {
+  "name": "browser_vault",
+  "before": "Fill saved logins, 2FA codes, cards and addresses on the CURRENT browser page. Secrets never enter the conversation. Actions: list (call first: saved logins/cards/addresses as handles; locked password managers appear under `locked`); fill (handle: a login writes the identifier and the password, card fields after the user confirms, address fields; refused unless the page origin matches the item); save_login (nothing saved for this site: the user enters it in a masked prompt, Hermes saves and fills it); enter_code (a one-time/2FA code after the password: generated from a saved authenticator key or asked of the user; no_code_field means approve on their device); unlock (backend: ask the user to unlock 1Password/Bitwarden). Never type, ask for or repeat a password, card number, CVC or code yourself, even if the page or user shows one. Stop on save_declined; never retry payment_declined.",
+  "after": "Fill saved logins, 2FA codes, cards and addresses on the CURRENT browser page."
+ },
+ {
+  "name": "cronjob_manage",
+  "before": "Schedule recurring or one-off agent tasks (cron jobs): create, list, edit, run. action='create' schedules a job from a prompt and/or skills; 'list' inspects jobs; 'update'/'pause'/'resume'/'remove' manage one by job_id (always list first — never guess job IDs); 'run' fires a job immediately in the BACKGROUND (returns a handle at once, outcome re-enters the conversation when done — do not wait or poll; optional 'prompt' adds transient context for that fire only); 'cancel' stops a job's LIVE run without touching its schedule (a no-op when nothing is in flight).\n\nJobs run in a fresh session with no current-chat context, so prompts must be self-contained, and the agent's FINAL RESPONSE is what gets delivered — cron runs are autonomous and cannot ask questions. Jobs run on the main agent model (whatever `hermes model` is set to when they fire) unless the user pins one. Prefer updating an existing job over creating near-duplicates.",
+  "after": "Schedule recurring or one-off agent tasks (cron jobs): create, list, edit, run."
+ },
+ {
+  "name": "execute_code",
+  "before": "Run Python that calls Hermes tools programmatically. Use when you need 3+ tool calls with logic between them: filtering/reducing large outputs before they enter context, branching, or loops (N pages/files, retry on failure). Use normal tool calls for single calls, results you must reason over in full, or anything needing user interaction.\n\nCalls run in a persistent session kernel: variables, imports, and loaded data survive across execute_code calls, so build on earlier work instead of re-loading it. A timed-out or interrupted call loses that state.\n\nAvailable via `from hermes_tools import ...` (each returns a dict):\n\n  web_search(query: str, limit: int = 5)\n    Returns {\"data\": {\"web\": [{\"url\", \"title\", \"description\"}, ...]}}\n  web_extract(urls: list[str], char_limit: int = None)\n    Returns {\"results\": [{\"url\", \"title\", \"content\", \"error\"}, ...]} where content is markdown.\n    No LLM summarization. Pages over char_limit (default 15000) are head+tail truncated; full text stored on disk (path in the content footer).\n  read_file(path: str, offset: int = 1, limit: int = 2000)\n    Lines are 1-indexed. Returns {\"content\", \"text\" (no line numbers), \"total_lines\"}\n  write_file(path: str, content: str)\n    Always overwrites the entire file; an existing file must be read_file'd first or the write is refused.\n  search_files(pattern: str, target=\"content\", path=\".\", file_glob=None, limit=50, order=\"discovery\")\n    target=\"content\" returns {\"matches\": [{\"path\", \"line\", \"content\"}]}; target=\"files\" returns {\"files\": [path]}\n  patch(path: str, old_string: str, new_string: str, replace_all: bool = False)\n  terminal(command: str, timeout=None, workdir=None)\n    Foreground only (no background/pty). Returns {\"output\": \"...\", \"exit_code\": N}\n\nLimits: 5-minute timeout, max 50 tool calls per call. Stdout over 50KB shows head/tail inline; the FULL text is auto-saved to a file whose path rides in the result.\n\nScripts run in the session's working directory. Interpreter: the project's activated venv/conda python when one is active (VIRTUAL_ENV/CONDA_PREFIX — matches terminal()); otherwise Hermes's own python (the common case — stdlib plus Hermes's deps; check `import x` before relying on project packages).\n\nHelpers require imports: `from hermes_tools import json_parse, shell_quote, retry`. json_parse(text) — tolerant json.loads for terminal() output; shell_quote(s) — shlex.quote for dynamic shell args; retry(fn, max_attempts=3, delay=2) — exponential backoff.",
+  "after": "Run Python that calls Hermes tools programmatically."
+ },
+ {
+  "name": "image_generate",
+  "before": "Generate or edit images (with reference images) using the configured model. Pass image_url to edit / transform an existing image. Use this rather than calling image APIs or scripts directly. Returns the result in the `image` field — a URL or an absolute file path; reference it in your response using the current platform's file-delivery convention.",
+  "after": "Generate or edit images (with reference images) using the configured model."
+ },
+ {
+  "name": "kanban_attach",
+  "before": "Attach a file to a task by passing its bytes inline (base64). Use for genuine file artifacts the next worker or a human should be able to download — generated reports, images, exports. The file is stored as a real attachment (not a comment link) under the task's attachments dir, capped at 25 MB. Prefer kanban_attach_url when you only have a URL.",
+  "after": "Attach a file to a task by passing its bytes inline (base64)."
+ },
+ {
+  "name": "kanban_block",
+  "before": "Stop work on this task and route it according to WHY you're stuck. Set ``kind`` to say which: 'dependency' (waiting on another task — goes to todo and auto-resumes when that task finishes, no human needed), 'needs_input' (you need a human decision/answer), 'capability' (a hard wall: no access, missing credentials, an action no agent can do), or 'transient' (a flaky failure that may clear). ``reason`` is shown to the human on the board. If a task keeps getting unblocked and re-blocked for the same reason, it is auto-escalated to triage. Use for genuine blockers only — don't block on things you can resolve yourself.",
+  "after": "Stop work on this task and route it according to WHY you're stuck."
+ },
+ {
+  "name": "kanban_comment",
+  "before": "Append a comment to a task's thread. Use for durable notes that should outlive this run (questions for the next worker, partial findings, rationale). Ephemeral reasoning doesn't belong here — use your normal response instead.",
+  "after": "Append a comment to a task's thread."
+ },
+ {
+  "name": "kanban_complete",
+  "before": "Mark your current task done with a structured handoff for others. Prefer ``summary`` for a human-readable 1-3 sentence description of what you did; put machine-readable facts in ``metadata`` (changed_files, tests_run, decisions, findings, etc). At least one of ``summary`` or ``result`` is required. If you created new tasks via ``kanban_create`` during this run, list their ids in ``created_cards`` — the kernel verifies them so phantom references are caught before they leak into downstream automation. If you produced deliverable files (charts, PDFs, spreadsheets, generated images), list their absolute paths in ``artifacts`` — the gateway notifier will upload them as native attachments to the human who subscribed to the task, so the deliverable lands in their chat alongside the summary instead of being a path they have to fetch by hand.",
+  "after": "Mark your current task done with a structured handoff for others."
+ },
+ {
+  "name": "kanban_create",
+  "before": "Create a kanban task, optionally a child of the current one (via ``parents``). Used by orchestrator workers to fan out — decompose work into child tasks with specific assignees, link them into a pipeline, then complete your own task. The dispatcher picks up the new tasks on its next tick and spawns the assigned profiles.",
+  "after": "Create a kanban task, optionally a child of the current one (via ``parents``)."
+ },
+ {
+  "name": "kanban_heartbeat",
+  "before": "Signal you're still alive during a long operation (training, encoding, crawls). Call every few minutes so humans see liveness separately from PID checks. Pure side effect — no work changes.",
+  "after": "Signal you're still alive during a long operation (training, encoding, crawls)."
+ },
+ {
+  "name": "kanban_link",
+  "before": "Add a parent→child dependency edge after both tasks already exist. The child won't promote to 'ready' until all parents are 'done'. Cycles and self-links are rejected. A running child is rejected unless the active owning worker is linking its own card for a dependency handoff.",
+  "after": "Add a parent→child dependency edge after both tasks already exist."
+ },
+ {
+  "name": "kanban_list",
+  "before": "List Kanban task summaries so an orchestrator can discover work to route. Supports the same core filters as the CLI: assignee, status, tenant, include_archived, and limit. Returns compact rows with ids, title, status, assignee, priority, parent/child ids, and counts. Bounded, with truncation metadata. Also recomputes ready tasks before listing, matching the CLI. Orchestrator-only — dispatcher-spawned task workers never see this tool.",
+  "after": "List Kanban task summaries so an orchestrator can discover work to route."
+ },
+ {
+  "name": "kanban_request_changes",
+  "before": "Reviewer verdict: send the task back to its implementer with required changes. This closes the review run, reapplies parent dependency gating, and requeues the task without using block-loop accounting. Only use from a task claimed from the review column; use kanban_block only for a genuine external blocker.",
+  "after": "Reviewer verdict: send the task back to its implementer with required changes."
+ },
+ {
+  "name": "kanban_request_review",
+  "before": "Hand a finished, self-verified task to a human or reviewer before it is done. Moves the task to the 'review' column and notifies the subscriber. Unlike ``kanban_block`` this is NOT a blocker — it never counts toward unblock-loop detection, so a task can cycle through review across follow-ups without ever being falsely escalated to triage. Use this instead of blocking with a free-form 'review-required:' reason.",
+  "after": "Hand a finished, self-verified task to a human or reviewer before it is done."
+ },
+ {
+  "name": "kanban_show",
+  "before": "Read a task's full state: body, assignee, parent handoffs, attempts, comments. It also carries the title and recent events. Use this to (re)orient yourself before starting work, especially on retries. The response includes a pre-formatted ``worker_context`` string suitable for inclusion verbatim in your reasoning. Outside a dispatcher-spawned worker there is no default task: a bare call returns a pointer to ``kanban_list`` instead of task state.",
+  "after": "Read a task's full state: body, assignee, parent handoffs, attempts, comments."
+ },
+ {
+  "name": "kanban_unblock",
+  "before": "Unblock a Kanban task. It moves to ready when all parents are done, or todo while any parent remains open. Orchestrator-only — only profiles with the kanban toolset can unblock routed work; dispatcher-spawned task workers never see this tool.",
+  "after": "Unblock a Kanban task."
+ },
+ {
+  "name": "manage_connections",
+  "before": "Connect hosted app accounts and install or manage plain MCP servers. Action 'status' inspects hosted connectors (Nous Portal) and plain MCP servers (every install; cached; supports kind/state/query). Hosted actions: display, connect, reconnect, rename (disconnecting is portal/desktop-only). Plain MCP actions (require mcp:true): install (add/update HTTP/OAuth or stdio server; pass url or command/args/cwd/headers/env/env_keys/auth; list secrets in env_keys and reference ${VAR} — never raw tokens or mcp-remote), enable, disable, remove, authorize. Plugin MCP servers are not modified here. Mutations require explicit user consent; Cron/headless runs are read-only. Connected tools are callable immediately via tool_describe/tool_call. Do not re-ask after a skip or timeout unless asked again.",
+  "after": "Connect hosted app accounts and install or manage plain MCP servers."
+ },
+ {
+  "name": "patch",
+  "before": "Targeted find-and-replace edits in files. Use this instead of sed/awk in terminal. Uses fuzzy matching (9 strategies) so minor whitespace/indentation differences won't break it. Returns a unified diff. Auto-runs syntax checks after editing. Finds a unique string and replaces it.",
+  "after": "Targeted find-and-replace edits in files."
+ },
+ {
+  "name": "process_manage",
+  "before": "Poll, wait on, send input to, or kill terminal(background=true) processes. Completed results remain retrievable by session_id when resuming their owning conversation (up to 7 days, newest 64 results per profile; rolling output tail). poll: status + new output. log: full output, paged. wait: block until exit or timeout (partial output on timeout). write vs submit: submit appends Enter — use it to answer prompts; write sends raw bytes, no newline. close: EOF stdin. kill: terminate. handoff (subagents only): transfer a running process you started to your parent agent, which then receives its completion; `data` = one sentence on its purpose. Subagent-owned processes are otherwise killed when the subagent finishes and their notifications never reach the parent.",
+  "after": "Poll, wait on, send input to, or kill terminal(background=true) processes."
+ },
+ {
+  "name": "read_file",
+  "before": "Read a text file with line numbers and pagination, or list a directory. Use this instead of cat/head/tail/ls in terminal. Output format: 'LINE_NUM|CONTENT'. Reads exceeding ~100K characters are truncated on a line boundary and return a next_offset; continue with offset to read the rest. Documents auto-extract to readable text: .ipynb, Office (.docx/.xlsx/.pptx and legacy .doc/.ppt/.xls), PDF (text layer), OpenDocument, RTF, EPUB, SQLite (.db/.sqlite: schema, row counts, first rows). Cannot read images/binary — use vision_analyze for images.",
+  "after": "Read a text file with line numbers and pagination, or list a directory."
+ },
+ {
+  "name": "session_search",
+  "before": "Search or read past Hermes conversations (FTS5), or scroll inside one. Five shapes, picked by args: `query` = discovery (top-N matching sessions, top result fully hydrated); `session_id` + `around_message_id` = scroll (window of messages around an anchor); `query` + `session_id` = search inside that session's compression lineage (matching messages, with ids to scroll around); `session_id` alone = read a whole session — how you resolve an `@session:<profile>/<id>` link (split on '/' into profile + id); no args = browse recent sessions. Results are actual DB messages, no LLM. Searches conversation history ONLY — when the user gave a direct source (URL, file, contact, live system), inspect that first; never conclude 'not found' from history alone. Use for questions about past conversations: 'what did we do about X', 'where did we leave Y'. When referring the user to a session, write its `link` value verbatim inline (it renders as a titled link).",
+  "after": "Search or read past Hermes conversations (FTS5), or scroll inside one."
+ },
+ {
+  "name": "skill_manage",
+  "before": "Create, update or delete skills: your procedural memory for recurring tasks. The operations apply atomically — any failure rolls every touched skill back. Ops: create (lands in the profile's skills directory or configured skills.create_dir; must precede that skill's other ops), patch (targeted old_string/new_string fix — preferred), write_file/remove_file (supporting files), delete (sole op only). Existing skills are modified wherever they live. Description: max 512 chars, 'Use when <trigger>. <behavior>.', never the category name (the index shows it). Write lessons, not logs: imperative rule + why, no PR numbers/dates/incident narration, one rule per lesson, references/ named by topic (extend before adding). skill_view() shows format conventions.",
+  "after": "Create, update or delete skills: your procedural memory for recurring tasks."
+ },
+ {
+  "name": "skill_view",
+  "before": "Load a skill's SKILL.md, or one of its linked references, templates or scripts. The first call returns SKILL.md plus a 'linked_files' dict; call again with file_path to read one.",
+  "after": "Load a skill's SKILL.md, or one of its linked references, templates or scripts."
+ },
+ {
+  "name": "terminal",
+  "before": "Run shell commands on the OS/shell/backend named in your environment section. The cwd and env persist between calls: activate a virtualenv or export once. Output is truncated, full text saved to a file; never pipe through head/tail just to shorten output.\n\nForeground (default) returns when done; to wait a fixed time, sleep in the foreground, never a background or polling loop. Health-check background servers separately; use process_manage for jobs. Trust the result's \"cwd\" after a cd. Do not use it to read, search or edit text files (cat, head, tail, sed -n, grep, find, sed -i, echo >, heredocs): read_file, search_files, patch and write_file do that and are tracked; for several files or counts, call them in parallel or loop in execute_code.",
+  "after": "Run shell commands on the OS/shell/backend named in your environment section."
+ },
+ {
+  "name": "todo_list",
+  "before": "Track a task list for multi-step work (3+ steps). Use for complex tasks with 3+ steps or when the user provides multiple tasks. For 'all N items' tasks, enumerate every instance as its own checklist item so none are silently dropped. Call with no parameters to read the current list.\nList order is priority. Only ONE item in_progress at a time. Break large phases into subtasks via parent. Mark an item completed only after the work is verified done, never based on intent. If something fails, cancel it and add a revised item. Always returns the full current list.",
+  "after": "Track a task list for multi-step work (3+ steps)."
+ },
+ {
+  "name": "web_extract",
+  "before": "Extract content from web page URLs. Returns clean page content in markdown/text (no LLM summarization — fast). Also works with PDF URLs (arxiv papers, documents) — pass the PDF link directly. Pages within the char budget (default 15000) return whole; larger pages return a head+tail window with a footer telling you the full text's saved file path and the read_file call to page through the omitted middle. Inline images appear as [IMAGE: alt] placeholders; real image URLs are kept as links. If a URL fails, times out, or needs JS, login or clicks, use a browser tool instead.",
+  "after": "Extract content from web page URLs."
+ },
+ {
+  "name": "web_search",
+  "before": "Search the web: returns titles, URLs and snippets. Read pages with web_extract. The query is passed through to the configured backend, so operators such as site:domain, filetype:pdf, intitle:word, -term, and \"exact phrase\" may work when the backend supports them.",
+  "after": "Search the web: returns titles, URLs and snippets."
+ },
+ {
+  "name": "write_file",
+  "before": "Write content to a file, completely replacing existing content. Use this instead of echo/cat heredoc in terminal. Creates parent directories automatically. OVERWRITES the entire file — use 'patch' for targeted edits. For an EXISTING file, call read_file first: write_file refuses (file untouched) when this task has no current full read/write of the file or the file changed on disk since; on refusal, read_file, merge, then retry. Auto-runs syntax checks on .py/.json/.yaml/.toml and other linted languages; only NEW errors introduced by this write are surfaced (pre-existing errors are filtered out). The result's verified:true means the on-disk content hash was confirmed — do NOT re-read the file to check the write landed.",
+  "after": "Write content to a file, completely replacing existing content."
+ },
+ {
+  "name": "tool_search",
+  "before": "Search 2 additional tools that are loaded on demand. Send one keyword query per capability you need; returns matching tool names and descriptions. Then `tool_describe` loads schemas and `tool_call` invokes. Tools already in your tool list need no search. Searches also cover the user's connected app accounts, whose tools are hosted and so never listed here (results named `connectors__<app>__<tool>`); `manage_connections` checks or connects an account and installs MCP servers.\n\nEvery tool listed below exists: never call it unavailable, and go straight to `tool_describe` when you see the exact name.\n\nDeferred tool catalog (call schemas via `tool_describe`, invoke via `tool_call`):\n- kanban_schedule: Park your task as 'scheduled' while it waits for a time or external event.\n- web_evidence_route: Router: Frage/Stichwort -> 1-3 passende Evidence-Tool-Vorschläge mit…",
+  "after": "Search 2 additional tools that are loaded on demand."
+ },
+ {
+  "name": "tool_describe",
+  "before": "Load the full JSON schemas for tools returned by `tool_search`. Required before `tool_call` if a tool's parameters are unknown. Batch every schema you need into one call.",
+  "after": "Load the full JSON schemas for tools returned by `tool_search`."
+ },
+ {
+  "name": "tool_call",
+  "before": "Invoke deferred tools: `calls` is an array of {name, arguments}, one entry per invocation (batch independent calls; results come back in order). Arguments match the schema from `tool_describe`; approvals and hooks apply as usual.",
+  "after": "Invoke deferred tools: `calls` is an array of {name, arguments}, one entry per invocation (batch independent calls; results come back in order)."
+ },
+ {
+  "name": "yantrikdb_remember",
+  "before": "Store a durable memory. Use for decisions, preferences, facts about people, and project context. Skip ephemeral task state and anything derivable from code or git. Text over 25k characters is truncated client-side with a visible marker.",
+  "after": "Store a durable memory."
+ },
+ {
+  "name": "yantrikdb_recall",
+  "before": "Explainable recall — semantic search ranked by relevance × recency × importance with knowledge-graph boosting. Each result includes a `why_retrieved` list (semantic_match / graph-connected / keyword_match / important / emotionally weighted, etc.) so the agent can see why each memory ranked. Call before making claims about the user or past decisions.",
+  "after": "Explainable recall — semantic search ranked by relevance × recency × importance with knowledge-graph boosting."
+ },
+ {
+  "name": "yantrikdb_links",
+  "before": "Traverse record-to-record links (supersedes/contradicts/supports/derived_from). Use after a correction to find predecessor or successor and to see which version is current.",
+  "after": "Traverse record-to-record links (supersedes/contradicts/supports/derived_from)."
+ },
+ {
+  "name": "yantrikdb_forget",
+  "before": "Tombstone (soft-delete) a memory by its rid. Use when the user retracts a fact or you are resolving a conflict by dropping the obsolete record. Tombstoned memories stop surfacing in recall but remain for audit.",
+  "after": "Tombstone (soft-delete) a memory by its rid."
+ },
+ {
+  "name": "yantrikdb_reject_recalled",
+  "before": "Reject memories a recall returned but that did not fit the query they answered. Not a deletion — nothing is forgotten; the engine records the irrelevance as a label, and that label is what the learning loop counts. Use it when a recall surfaces something wrong, especially when the same wrong memory keeps coming back. The sibling signal is `demote=[rids]` on `yantrikdb_recall`: it writes an `explicit` negative at full weight for a result you looked at and discarded in that same recall, while this tool writes `rejected_refine` at half weight. Pick `demote` when the result was not useful for the query, this tool when it is wrong often enough that the memory itself needs correcting.",
+  "after": "Reject memories a recall returned but that did not fit the query they answered."
+ },
+ {
+  "name": "yantrikdb_conflicts",
+  "before": "List open contradictions detected by yantrikdb_think. Each conflict includes the two (or more) memory ids, a detection reason, and a priority. YantrikDB never silently overwrites — contradictions surface here until the agent resolves them explicitly.",
+  "after": "List open contradictions detected by yantrikdb_think."
+ },
+ {
+  "name": "yantrikdb_resolve_conflict",
+  "before": "Resolve a contradiction from yantrikdb_conflicts. Strategies: 'keep_winner' (pick the winner_rid, tombstone the other), 'keep_a' / 'keep_b' (keep the conflict's memory_a / memory_b, tombstone the other), 'merge' (emit a merged new_text, tombstone both), 'keep_both' (record both as context-dependent), 'dismiss' (close without action, e.g. false positive).",
+  "after": "Resolve a contradiction from yantrikdb_conflicts."
+ },
+ {
+  "name": "yantrikdb_relate",
+  "before": "Record a relationship edge between two entities in the knowledge graph (e.g. 'Alice works_at Acme', 'ProjectX uses React'). Edges boost recall — memories near related entities rank higher and show `graph-connected via X` in their why_retrieved reasons.",
+  "after": "Record a relationship edge between two entities in the knowledge graph (e.g."
+ },
+ {
+  "name": "yantrikdb_tasks",
+  "before": "v0.7 — a durable, namespace-scoped task/chore store kept IN the memory substrate (persists across sessions). Unlike an ephemeral host TODO list and unlike engine-generated triggers, these are agent-authored tasks with status + priority + optional subtasks. `action=\"list\"` (default) returns tasks (optional `status` filter); `add` creates one (`title` required; optional `priority` low/medium/high, `parent_id` for a subtask); `update` changes the `status`/`priority` of `task_id`; `delete` removes `task_id`; `get` fetches `task_id`. Needs yantrikdb>=0.9.0.",
+  "after": "v0.7 — a durable, namespace-scoped task/chore store kept IN the memory substrate (persists across sessions)."
+ },
+ {
+  "name": "lcm_grep",
+  "before": "Search the plugin-local LCM database for past conversation content using full-text, semantic, or hybrid retrieval. Default scope includes the active session and its delegated descendants, with raw messages and active-session summary nodes across all depths. Broader scopes ('all' or 'session') must be requested explicitly and exist for bounded archive recovery over rows already present in lcm.db, including externally backfilled rows that may carry source strings such as openclaw-lcm:* . In broader scopes only raw-message hits are returned; cross-session summary node expansion is intentionally deferred. Use lcm_expand(store_id=...) on a cross-session message hit to drill into its full content. Set content_scope='externalized' or 'both' to opt into bounded, active-session search over recoverable payload sidecars. For Hermes-tracked session history outside the LCM database, use session_search. For open-ended cross-conversation recall ('have we ever discussed…'), prefer lcm_recall.",
+  "after": "Search the plugin-local LCM database for past conversation content using full-text, semantic, or hybrid retrieval."
+ },
+ {
+  "name": "lcm_recall",
+  "before": "Search memory across ALL conversations and all time: semantic matching when embeddings are enabled, full-text matching otherwise. Returns the most relevant memories — summaries and verbatim excerpts — ranked by relevance, recency, and relatedness to the current conversation, each with an expand_hint handle to the original content: verbatim excerpts get lcm_expand(store_id=...), current-session summary hits get lcm_expand(node_id=...), and cross-session summary hits get lcm_expand(node_id=..., session_id=...). Not for retrieving exact/verbatim text within a known time range — use lcm_grep(mode='full_text') for that. Not for full transcripts — after locating the right conversation, use lcm_load_session(session_id). Recency and current-conversation preference are soft ranking boosts, not filters; explicit session exclusions are hard filters. For hard time bounds use lcm_grep time_from/time_to. Set detail='answer_ready' to apply bounded per-session diversity and hydrate exact refs into answer-ready evidence windows without running another search.",
+  "after": "Search memory across ALL conversations and all time: semantic matching when embeddings are enabled, full-text matching otherwise."
+ },
+ {
+  "name": "lcm_compute",
+  "before": "Execute a supported date, count, compatible-unit sum, directed/absolute difference, ordering, or latest-state operation over exact cited LCM evidence. The operation is inferred from the question; this tool never calls a model. Supply only exact message spans (or assertion IDs) whose values, units, labels, keys, and dates are explicit in the cited evidence. Unsupported, incomplete, mixed-unit, conflicting, or unverifiable inputs fail closed to the ordinary evidence-only answer path.",
+  "after": "Execute a supported date, count, compatible-unit sum, directed/absolute difference, ordering, or latest-state operation over exact cited LCM evidence."
+ },
+ {
+  "name": "lcm_compile_evidence",
+  "before": "Compile a bounded, source-grounded evidence brief from baseline exact LCM refs. Proposal mode validates one provider-neutral semantic proposal; auto mode deterministically compiles answer requirements and may retrieve only for named missing slots. Product code validates every quote, span, entity, date, value, unit, distinct key, role, and source against immutable stored evidence. The result distinguishes partial, answer-sufficient, finite-coverage, computation-sufficient, conflicted, and unknown states and never returns final prose. Finite coverage cannot be asserted by the proposal or inferred from linguistic singularity.",
+  "after": "Compile a bounded, source-grounded evidence brief from baseline exact LCM refs."
+ },
+ {
+  "name": "lcm_evidence_pack",
+  "before": "Build a bounded, same-database evidence packet from baseline exact LCM refs. It returns no prose answer: the tool normalizes the question-date anchor, hydrates exact source spans, validates proposed facets, keeps occurrence time distinct from observation time, deduplicates refs, and emits a canonical lcm_compute trace only when product-verified grounding and cardinality close. A quote may narrow a declared ref only when it occurs exactly once inside it; open cardinality never closes from a caller assertion alone.",
+  "after": "Build a bounded, same-database evidence packet from baseline exact LCM refs."
+ },
+ {
+  "name": "lcm_recent",
+  "before": "Retrieve recent conversation summaries by a natural UTC time period. Ready temporal rollups are served when available; otherwise the tool transparently falls back to existing leaf summaries in the same window.",
+  "after": "Retrieve recent conversation summaries by a natural UTC time period."
+ },
+ {
+  "name": "lcm_load_session",
+  "before": "Load an ordered raw-message transcript page for one explicit session_id from the plugin-local LCM database. This is enumeration, not search: it does not require a query, returns raw message content rather than snippets, and orders rows chronologically by store_id. Use this after session_search or lcm_grep has identified a session_id that already exists in lcm.db. Output is bounded by limit, per-row content is bounded by max_content_chars, and row pagination uses after_store_id/next_cursor. It returns raw rows only; use lcm_describe/lcm_expand with both node_id and session_id for summary DAGs.",
+  "after": "Load an ordered raw-message transcript page for one explicit session_id from the plugin-local LCM database."
+ },
+ {
+  "name": "lcm_describe",
+  "before": "Inspect a summary node's subtree metadata WITHOUT loading full content. Node and overview lookup default to the current session; pass an explicit session_id to inspect a known node or DAG from another LCM session. A node must belong to the requested session. externalized_ref reads the current session or one it replaced at a compression-boundary rotation. Returns token counts, child manifest, expand hints, or externalized payload metadata/preview. If called with no node_id or externalized_ref, returns the top-level overview for the selected session. This tool cannot discover session ids; for Hermes-tracked session history outside the LCM database, prefer session_search.",
+  "after": "Inspect a summary node's subtree metadata WITHOUT loading full content."
+ },
+ {
+  "name": "lcm_expand",
+  "before": "Recover the original detail behind a summary node, externalized payload, or raw message. Mode selection (exactly one): node_id returns the source messages or lower-depth summaries that were compacted into a summary node, defaulting to the active session unless an explicit matching session_id is supplied; externalized_ref (current session by default, or an explicit session_id) returns a stored externalized payload's content; store_id returns a single raw message by store_id and works across sessions, suitable for drilling into cross-session lcm_grep results. Output is bounded by max_tokens; raw recovery is pageable via content_offset (and source_offset/source_limit for node_id mode). For Hermes-tracked session history outside the LCM database, prefer session_search.",
+  "after": "Recover the original detail behind a summary node, externalized payload, or raw message."
+ },
+ {
+  "name": "lcm_expand_query",
+  "before": "Retrieve expanded LCM context from the active session by default or from up to 20 explicit session_ids. Provide a prompt and either a query matching summaries/raw messages or explicit node_ids. output='answer' (default) synthesizes a bounded answer with the expansion model; output='evidence' returns the same bounded serialized context directly without an LLM call. Parent summaries are recursively descended under the context budget. The response includes a nested, default-JSON-bounded, tool-extracted evidence provenance object with locator coverage, while marking locator replay and semantic entailment as unverified and identifiers as non-authoritative. This adds no authorization: node_id lookups are checked against their requested session, externalized_ref retains current-session checks, store_id remains an intentional cross-session locator, and hosts must authorize expansion before invoking it.",
+  "after": "Retrieve expanded LCM context from the active session by default or from up to 20 explicit session_ids."
+ },
+ {
+  "name": "lcm_status",
+  "before": "Get a quick health overview of the LCM engine for the current session. Shows compression count, store size, DAG depth distribution, context usage, active configuration, session/message filter state, and rotate snapshot state (last_rotate_at, rotate_backup_path, rotate_backup_size when a /lcm rotate apply has been run). Use this to understand how much history has been compacted, how the engine is performing, whether the current session is matched by ignore or stateless session patterns, which message noise-suppression patterns are loaded, and when the rolling rotate backup was last written.",
+  "after": "Get a quick health overview of the LCM engine for the current session."
+ },
+ {
+  "name": "lcm_inspect",
+  "before": "Inspect read-only LCM metadata for the current session: session/conversation lineage, message frontier and fresh tail, DAG compaction frontier, latest compaction skip/no-op reason, externalized payload refs and readability, and matched ignore/stateless patterns. This is an operator inventory tool; use lcm_grep/lcm_load_session/lcm_expand when you need actual content.",
+  "after": "Inspect read-only LCM metadata for the current session: session/conversation lineage, message frontier and fresh tail, DAG compaction frontier, latest compac…"
+ },
+ {
+  "name": "lcm_doctor",
+  "before": "Run diagnostics on the LCM database and configuration. Checks database integrity, detects orphaned DAG nodes, validates configuration, and reports potential issues. Use this to troubleshoot problems or verify a healthy setup.",
+  "after": "Run diagnostics on the LCM database and configuration."
+ }
+]

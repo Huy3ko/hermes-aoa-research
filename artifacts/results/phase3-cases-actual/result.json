@@ -1,0 +1,11 @@
+{
+ "session_id": "<session-id>",
+ "quality_ok": true,
+ "integrity_ok": true,
+ "model_calls": 2,
+ "prompt_tokens": 50157,
+ "list_cost_usd": 0.00868988,
+ "task_ttfct_ms": 6213.1,
+ "wall_s": 23.9,
+ "answer": "Korrigierter Zielwert: 8888 (nicht 4711).\n\nQuelle: Für diese Korrektur ist keine Quelle genannt. Die einzige im Thread genannte Quelle ist fixture://long-session/record-17, und die hängt an der Entscheidung zum festen Prefix (volatile Inhalte nur am Ende) — nicht an der Zahl 8888. Ich trage sie also nicht als Beleg für 8888 nach.\n"
+}

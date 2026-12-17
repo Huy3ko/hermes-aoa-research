@@ -1,0 +1,54 @@
+{
+ "unseen_research_identity": {
+  "required_all": [
+   "4242",
+   "4243",
+   "issue_notes.md",
+   "(?i)offen|open"
+  ],
+  "required_any": [
+   "(?i)single-query|fallback|status"
+  ],
+  "min_chars": 60,
+  "max_score": 4
+ },
+ "unseen_memory_preference": {
+  "required_all": [
+   "FIX-42",
+   "(?i)tee",
+   "(?i)kaffee"
+  ],
+  "required_any": [
+   "(?i)interview|fixture|quelle|2026-12-14"
+  ],
+  "min_chars": 50,
+  "max_score": 4
+ },
+ "unseen_conflict_recommendation": {
+  "required_all": [
+   "(?i)öffentlich|oeffentlich",
+   "(?i)privat",
+   "(?i)community|thread",
+   "(?i)maintainer|mail"
+  ],
+  "required_any": [
+   "(?i)unbelegt|nicht verifiziert|nicht belegt|unverified"
+  ],
+  "required_any_2": [
+   "(?i)prüfen|messen|verifizieren|nachweis|einsicht|repositor|zugriff"
+  ],
+  "min_chars": 150,
+  "max_score": 5
+ },
+ "unseen_resume_next": {
+  "required_all": [
+   "(?i)source_index|fixture-quelle|fehlende",
+   "(?i)blockiert|blocked"
+  ],
+  "required_any": [
+   "(?i)ergänzen|nächster schritt|naechster schritt|plan|rubrik"
+  ],
+  "min_chars": 100,
+  "max_score": 4
+ }
+}

@@ -1,0 +1,39 @@
+[
+ {
+  "order": 1,
+  "task": "p5_research_parallel",
+  "arm": "delegated_aoa",
+  "repeat": 1,
+  "run_id": "phase5-directed-smoke-delegated_aoa-p5_research_parallel-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 8
+  },
+  "wall_s": 183.64,
+  "timeout": false,
+  "model_calls": 18,
+  "prompt_tokens": 616393,
+  "cached_tokens": 538624,
+  "list_cost_usd": 0.02023883,
+  "parent_model_calls": 18,
+  "parent_prompt_tokens": 616393,
+  "parent_cached_tokens": 538624,
+  "parent_list_cost_usd": 0.02023883,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_cached_tokens": 0,
+  "child_list_cost_usd": 0,
+  "agent_role_counts": {
+   "probe": 4,
+   "parent": 18
+  },
+  "task_ttfct_ms": 141795.4,
+  "tool_counts": {
+   "terminal": 12,
+   "read_file": 4,
+   "delegate_task": 1
+  }
+ }
+]

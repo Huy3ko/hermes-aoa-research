@@ -1,0 +1,306 @@
+{
+ "tools": [
+  {
+   "name": "browser_cdp",
+   "orig_chars": 2158,
+   "n3b_chars": 677,
+   "dropped": [
+    "Not currently wired up for cloud backends (Browserbase, Browser Use, Firecrawl) — those expose CDP per session but live-session routing is a follow-up.",
+    "If the tool is in your toolset at all, a CDP endpoint is already reachable.",
+    "**CDP method reference:** https://chromedevtools.github.io/devtools-protocol/ — use an available documentation lookup or extraction tool on a method's URL (e.g.",
+    "'/tot/Page/#method-handleJavaScriptDialog') to look up parameters and return shape.",
+    "**Common patterns:**\n- List tabs: method='Target.getTargets', params={}\n- Handle a native JS dialog: method='Page.handleJavaScriptDialog', params={'accept': true, 'promptText': ''}, target_id=<tabId>\n- Get all cookies: method='Network.getAllCookies', params={}\n- Eval in a specific tab: method='Runtime.evaluate', params={'expression': '...', 'returnByValue': true}, target_id=<tabId>\n- Set viewport for a tab: method='Emulation.setDeviceMetricsOverride', params={'width': 1280, 'height': 720, 'deviceScaleFactor': 1, 'mobile': false}, target_id=<tabId>\n\n**Usage rules:**\n- Browser-level methods (Target.*, Browser.*, Storage.*): omit target_id and frame_id.",
+    "- Page-level methods (Page.*, Runtime.*, DOM.*, Emulation.*, Network.* scoped to a tab): pass target_id from Target.getTargets.",
+    "- **Cross-origin iframe scope** (Runtime.evaluate inside an OOPIF, Page.* targeting a frame target, etc.): pass a frame_id from Page.getFrameTree.",
+    "The web_extract tool is available for fetching CDP documentation URLs."
+   ]
+  },
+  {
+   "name": "browser_dialog",
+   "orig_chars": 706,
+   "n3b_chars": 590,
+   "dropped": [
+    "**Prompt dialogs:** pass ``prompt_text`` to supply the response string.",
+    "Ignored for alert/confirm/beforeunload."
+   ]
+  },
+  {
+   "name": "browser_exec",
+   "orig_chars": 2602,
+   "n3b_chars": 2000,
+   "dropped": [
+    "`code` runs as full Python (stdlib available); print(...) any data you need back.",
+    "Start `code` with a one-line comment describing the step for the user in plain language, max 60 chars (e.g.",
+    "`# Searching Amazon for paper towels`) — the UI shows it as the step label.",
+    "The workspace dir is $BH_AGENT_WORKSPACE (also `workspace` in every result); functions defined in agent_helpers.py there are auto-imported into every call.",
+    "Screenshots are not attached to this tool's results.",
+    "To inspect one, pass its capture_screenshot() path to vision_analyze.",
+    "ensure_real_tab() recovers from a stale/internal tab."
+   ]
+  },
+  {
+   "name": "cronjob_manage",
+   "orig_chars": 939,
+   "n3b_chars": 828,
+   "dropped": [
+    "Jobs run on the main agent model (whatever `hermes model` is set to when they fire) unless the user pins one."
+   ]
+  },
+  {
+   "name": "execute_code",
+   "orig_chars": 2479,
+   "n3b_chars": 1553,
+   "dropped": [
+    "A timed-out or interrupted call loses that state.",
+    "Available via `from hermes_tools import ...` (each returns a dict):\n\n  web_search(query: str, limit: int = 5)\n    Returns {\"data\": {\"web\": [{\"url\", \"title\", \"description\"}, ...]}}\n  web_extract(urls: list[str], char_limit: int = None)\n    Returns {\"results\": [{\"url\", \"title\", \"content\", \"error\"}, ...]} where content is markdown.",
+    "No LLM summarization.",
+    "read_file(path: str, offset: int = 1, limit: int = 2000)\n    Lines are 1-indexed.",
+    "Returns {\"output\": \"...\", \"exit_code\": N}\n\nLimits: 5-minute timeout, max 50 tool calls per call.",
+    "Stdout over 50KB shows head/tail inline; the FULL text is auto-saved to a file whose path rides in the result.",
+    "Scripts run in the session's working directory.",
+    "json_parse(text) — tolerant json.loads for terminal() output; shell_quote(s) — shlex.quote for dynamic shell args; retry(fn, max_attempts=3, delay=2) — exponential backoff."
+   ]
+  },
+  {
+   "name": "kanban_attach",
+   "orig_chars": 347,
+   "n3b_chars": 224,
+   "dropped": [
+    "Use for genuine file artifacts the next worker or a human should be able to download — generated reports, images, exports."
+   ]
+  },
+  {
+   "name": "kanban_block",
+   "orig_chars": 621,
+   "n3b_chars": 248,
+   "dropped": [
+    "Set ``kind`` to say which: 'dependency' (waiting on another task — goes to todo and auto-resumes when that task finishes, no human needed), 'needs_input' (you need a human decision/answer), 'capability' (a hard wall: no access, missing credentials, an action no agent can do), or 'transient' (a flaky failure that may clear).",
+    "``reason`` is shown to the human on the board."
+   ]
+  },
+  {
+   "name": "kanban_complete",
+   "orig_chars": 845,
+   "n3b_chars": 790,
+   "dropped": [
+    "At least one of ``summary`` or ``result`` is required."
+   ]
+  },
+  {
+   "name": "kanban_list",
+   "orig_chars": 437,
+   "n3b_chars": 243,
+   "dropped": [
+    "Supports the same core filters as the CLI: assignee, status, tenant, include_archived, and limit.",
+    "Returns compact rows with ids, title, status, assignee, priority, parent/child ids, and counts."
+   ]
+  },
+  {
+   "name": "kanban_request_changes",
+   "orig_chars": 308,
+   "n3b_chars": 185,
+   "dropped": [
+    "This closes the review run, reapplies parent dependency gating, and requeues the task without using block-loop accounting."
+   ]
+  },
+  {
+   "name": "kanban_request_review",
+   "orig_chars": 413,
+   "n3b_chars": 346,
+   "dropped": [
+    "Moves the task to the 'review' column and notifies the subscriber."
+   ]
+  },
+  {
+   "name": "kanban_show",
+   "orig_chars": 449,
+   "n3b_chars": 289,
+   "dropped": [
+    "It also carries the title and recent events.",
+    "The response includes a pre-formatted ``worker_context`` string suitable for inclusion verbatim in your reasoning."
+   ]
+  },
+  {
+   "name": "manage_connections",
+   "orig_chars": 795,
+   "n3b_chars": 552,
+   "dropped": [
+    "Action 'status' inspects hosted connectors (Nous Portal) and plain MCP servers (every install; cached; supports kind/state/query).",
+    "Plugin MCP servers are not modified here.",
+    "Connected tools are callable immediately via tool_describe/tool_call."
+   ]
+  },
+  {
+   "name": "process_manage",
+   "orig_chars": 766,
+   "n3b_chars": 356,
+   "dropped": [
+    "Completed results remain retrievable by session_id when resuming their owning conversation (up to 7 days, newest 64 results per profile; rolling output tail).",
+    "poll: status + new output.",
+    "log: full output, paged.",
+    "wait: block until exit or timeout (partial output on timeout).",
+    "write vs submit: submit appends Enter — use it to answer prompts; write sends raw bytes, no newline.",
+    "close: EOF stdin.",
+    "kill: terminate."
+   ]
+  },
+  {
+   "name": "read_file",
+   "orig_chars": 546,
+   "n3b_chars": 452,
+   "dropped": [
+    "Output format: 'LINE_NUM|CONTENT'.",
+    "Cannot read images/binary — use vision_analyze for images."
+   ]
+  },
+  {
+   "name": "session_search",
+   "orig_chars": 956,
+   "n3b_chars": 244,
+   "dropped": [
+    "Five shapes, picked by args: `query` = discovery (top-N matching sessions, top result fully hydrated); `session_id` + `around_message_id` = scroll (window of messages around an anchor); `query` + `session_id` = search inside that session's compression lineage (matching messages, with ids to scroll around); `session_id` alone = read a whole session — how you resolve an `@session:<profile>/<id>` link (split on '/' into profile + id); no args = browse recent sessions.",
+    "Results are actual DB messages, no LLM.",
+    "Use for questions about past conversations: 'what did we do about X', 'where did we leave Y'.",
+    "When referring the user to a session, write its `link` value verbatim inline (it renders as a titled link)."
+   ]
+  },
+  {
+   "name": "skill_manage",
+   "orig_chars": 757,
+   "n3b_chars": 542,
+   "dropped": [
+    "The operations apply atomically — any failure rolls every touched skill back.",
+    "Existing skills are modified wherever they live.",
+    "Description: max 512 chars, 'Use when <trigger>.",
+    "skill_view() shows format conventions."
+   ]
+  },
+  {
+   "name": "terminal",
+   "orig_chars": 750,
+   "n3b_chars": 639,
+   "dropped": [
+    "Health-check background servers separately; use process_manage for jobs.",
+    "Trust the result's \"cwd\" after a cd."
+   ]
+  },
+  {
+   "name": "todo_list",
+   "orig_chars": 565,
+   "n3b_chars": 170,
+   "dropped": [
+    "Use for complex tasks with 3+ steps or when the user provides multiple tasks.",
+    "For 'all N items' tasks, enumerate every instance as its own checklist item so none are silently dropped.",
+    "Call with no parameters to read the current list.",
+    "List order is priority.",
+    "Break large phases into subtasks via parent.",
+    "If something fails, cancel it and add a revised item.",
+    "Always returns the full current list."
+   ]
+  },
+  {
+   "name": "write_file",
+   "orig_chars": 727,
+   "n3b_chars": 685,
+   "dropped": [
+    "Creates parent directories automatically."
+   ]
+  },
+  {
+   "name": "tool_search",
+   "orig_chars": 872,
+   "n3b_chars": 400,
+   "dropped": [
+    "Send one keyword query per capability you need; returns matching tool names and descriptions.",
+    "Then `tool_describe` loads schemas and `tool_call` invokes.",
+    "Tools already in your tool list need no search.",
+    "Deferred tool catalog (call schemas via `tool_describe`, invoke via `tool_call`):\n- kanban_schedule: Park your task as 'scheduled' while it waits for a time or external event.",
+    "- web_evidence_route: Router: Frage/Stichwort -> 1-3 passende Evidence-Tool-Vorschläge mit…"
+   ]
+  },
+  {
+   "name": "yantrikdb_recall",
+   "orig_chars": 351,
+   "n3b_chars": 170,
+   "dropped": [
+    "Each result includes a `why_retrieved` list (semantic_match / graph-connected / keyword_match / important / emotionally weighted, etc.) so the agent can see why each memory ranked."
+   ]
+  },
+  {
+   "name": "yantrikdb_conflicts",
+   "orig_chars": 250,
+   "n3b_chars": 161,
+   "dropped": [
+    "Each conflict includes the two (or more) memory ids, a detection reason, and a priority."
+   ]
+  },
+  {
+   "name": "lcm_grep",
+   "orig_chars": 991,
+   "n3b_chars": 554,
+   "dropped": [
+    "Default scope includes the active session and its delegated descendants, with raw messages and active-session summary nodes across all depths.",
+    "Use lcm_expand(store_id=...) on a cross-session message hit to drill into its full content.",
+    "Set content_scope='externalized' or 'both' to opt into bounded, active-session search over recoverable payload sidecars.",
+    "For Hermes-tracked session history outside the LCM database, use session_search."
+   ]
+  },
+  {
+   "name": "lcm_compile_evidence",
+   "orig_chars": 630,
+   "n3b_chars": 403,
+   "dropped": [
+    "Product code validates every quote, span, entity, date, value, unit, distinct key, role, and source against immutable stored evidence.",
+    "Finite coverage cannot be asserted by the proposal or inferred from linguistic singularity."
+   ]
+  },
+  {
+   "name": "lcm_load_session",
+   "orig_chars": 599,
+   "n3b_chars": 369,
+   "dropped": [
+    "Use this after session_search or lcm_grep has identified a session_id that already exists in lcm.db.",
+    "Output is bounded by limit, per-row content is bounded by max_content_chars, and row pagination uses after_store_id/next_cursor."
+   ]
+  },
+  {
+   "name": "lcm_describe",
+   "orig_chars": 677,
+   "n3b_chars": 239,
+   "dropped": [
+    "Node and overview lookup default to the current session; pass an explicit session_id to inspect a known node or DAG from another LCM session.",
+    "externalized_ref reads the current session or one it replaced at a compression-boundary rotation.",
+    "Returns token counts, child manifest, expand hints, or externalized payload metadata/preview.",
+    "If called with no node_id or externalized_ref, returns the top-level overview for the selected session."
+   ]
+  },
+  {
+   "name": "lcm_expand",
+   "orig_chars": 775,
+   "n3b_chars": 172,
+   "dropped": [
+    "Mode selection (exactly one): node_id returns the source messages or lower-depth summaries that were compacted into a summary node, defaulting to the active session unless an explicit matching session_id is supplied; externalized_ref (current session by default, or an explicit session_id) returns a stored externalized payload's content; store_id returns a single raw message by store_id and works across sessions, suitable for drilling into cross-session lcm_grep results.",
+    "Output is bounded by max_tokens; raw recovery is pageable via content_offset (and source_offset/source_limit for node_id mode)."
+   ]
+  },
+  {
+   "name": "lcm_expand_query",
+   "orig_chars": 907,
+   "n3b_chars": 351,
+   "dropped": [
+    "Provide a prompt and either a query matching summaries/raw messages or explicit node_ids.",
+    "output='answer' (default) synthesizes a bounded answer with the expansion model; output='evidence' returns the same bounded serialized context directly without an LLM call.",
+    "Parent summaries are recursively descended under the context budget.",
+    "The response includes a nested, default-JSON-bounded, tool-extracted evidence provenance object with locator coverage, while marking locator replay and semantic entailment as unverified and identifiers as non-authoritative."
+   ]
+  },
+  {
+   "name": "lcm_inspect",
+   "orig_chars": 369,
+   "n3b_chars": 262,
+   "dropped": [
+    "This is an operator inventory tool; use lcm_grep/lcm_load_session/lcm_expand when you need actual content."
+   ]
+  }
+ ]
+}

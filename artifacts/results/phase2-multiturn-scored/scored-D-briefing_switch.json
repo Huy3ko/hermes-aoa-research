@@ -1,0 +1,80 @@
+{
+ "variant": "D",
+ "scenario": "briefing_switch",
+ "turns": [
+  {
+   "turn": 1,
+   "run_id": "phase2-multiturn-scored-D-briefing_switch-t1",
+   "rc": 0,
+   "wall_s": 68.4,
+   "model_calls": 5,
+   "prompt_tokens": 120211,
+   "cached_tokens": 91776,
+   "list_cost_usd": 0.01270035,
+   "tools_this_turn": {
+    "search_files": 5,
+    "read_file": 3,
+    "terminal": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 2,
+   "run_id": "phase2-multiturn-scored-D-briefing_switch-t2",
+   "rc": 0,
+   "wall_s": 21.01,
+   "model_calls": 1,
+   "prompt_tokens": 30647,
+   "cached_tokens": 30336,
+   "list_cost_usd": 0.00058372,
+   "tools_this_turn": {},
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 3,
+   "run_id": "phase2-multiturn-scored-D-briefing_switch-t3",
+   "rc": 0,
+   "wall_s": 26.87,
+   "model_calls": 2,
+   "prompt_tokens": 62002,
+   "cached_tokens": 36992,
+   "list_cost_usd": 0.00839215,
+   "tools_this_turn": {
+    "read_file": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 4,
+   "run_id": "phase2-multiturn-scored-D-briefing_switch-t4",
+   "rc": 0,
+   "wall_s": 64.9,
+   "model_calls": 5,
+   "prompt_tokens": 214478,
+   "cached_tokens": 174464,
+   "list_cost_usd": 0.01669178,
+   "tools_this_turn": {
+    "search_files": 1,
+    "read_file": 1,
+    "terminal": 2,
+    "yantrikdb_recall": 3
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  }
+ ],
+ "all_quality_ok": true,
+ "total_cost_usd": 0.038368,
+ "total_wall_s": 181.18,
+ "lease_events_file": "phase2-multiturn-scored-D-briefing_switch-t4/lease-events.jsonl",
+ "session_ids": [
+  "<session-id>"
+ ]
+}

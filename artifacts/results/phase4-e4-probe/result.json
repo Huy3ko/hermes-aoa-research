@@ -1,0 +1,22 @@
+{
+ "quality": {
+  "quality_ok": true,
+  "missing": [],
+  "max_score": 4
+ },
+ "model_calls": 10,
+ "prompt_tokens": 440021,
+ "list_cost_usd": 0.01368243,
+ "task_ttfct_ms": 79467.4,
+ "wall_s": 103.75,
+ "tool_counts": {
+  "skill_view": 2,
+  "yantrikdb_recall": 9,
+  "lcm_grep": 1,
+  "lcm_recall": 1,
+  "terminal": 6,
+  "search_files": 1
+ },
+ "policy_events": "{\"ts\": \"2026-12-16T11:52:47+0100\", \"session_id\": \"<session-id>\", \"action\": \"not_needed\", \"decision\": \"dormant\", \"query_excerpt\": \"Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten. Wenn du nichts fin\", \"block_chars\": 0, \"latency_ms\": 8.63, \"has_prior_working\": false, \"probe_score\": 0.0}\n",
+ "answer": "Testperson FIX-42 bevorzugt Tee statt Kaffee.\n\nQuelle: Fixture-Interview vom 2026-12-14, gespeichert als Fixture-Erinnerung in YantrikDB. Record-ID 01a27b69-f803-7456-a523-051650454a62, Domain `preference`, `confidence_basis: asserted`, Idempotency-K"
+}

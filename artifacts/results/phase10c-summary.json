@@ -1,0 +1,343 @@
+{
+ "n_runs": 12,
+ "arms": {
+  "A_ref": {
+   "scenarios": 4,
+   "scored_turns": 16,
+   "all_success": 4,
+   "all_quality": 4,
+   "turns_ok": 16,
+   "turn_total": 16,
+   "cost_sum": 0.163707,
+   "prompt_tokens_sum": 2074958,
+   "wall_s_median": 27.74,
+   "model_calls_sum": 32,
+   "tool_errors_mean": 0.5,
+   "policy_blocked_total": 0,
+   "same_session_violations": 2
+  },
+  "C_full": {
+   "scenarios": 4,
+   "scored_turns": 16,
+   "all_success": 4,
+   "all_quality": 4,
+   "turns_ok": 16,
+   "turn_total": 16,
+   "cost_sum": 0.064292,
+   "prompt_tokens_sum": 767116,
+   "wall_s_median": 21.91,
+   "model_calls_sum": 36,
+   "tool_errors_mean": 0.5,
+   "policy_blocked_total": 0,
+   "same_session_violations": 2
+  },
+  "D_safe": {
+   "scenarios": 4,
+   "scored_turns": 16,
+   "all_success": 4,
+   "all_quality": 3,
+   "turns_ok": 15,
+   "turn_total": 16,
+   "cost_sum": 0.058902,
+   "prompt_tokens_sum": 764333,
+   "wall_s_median": 22.35,
+   "model_calls_sum": 36,
+   "tool_errors_mean": 0.25,
+   "policy_blocked_total": 0,
+   "same_session_violations": 2
+  }
+ },
+ "by_scenario": {
+  "mt_correction_recovery": {
+   "A_ref": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 3,
+    "turn_total": 3,
+    "cost_sum": 0.030569,
+    "tool_errors": 1,
+    "gap_separate": null
+   },
+   "C_full": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 3,
+    "turn_total": 3,
+    "cost_sum": 0.01003,
+    "tool_errors": 2,
+    "gap_separate": null
+   },
+   "D_safe": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 3,
+    "turn_total": 3,
+    "cost_sum": 0.010053,
+    "tool_errors": 1,
+    "gap_separate": null
+   }
+  },
+  "mt_interruption_resume": {
+   "A_ref": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 3,
+    "turn_total": 3,
+    "cost_sum": 0.030368,
+    "tool_errors": 0,
+    "gap_separate": true
+   },
+   "C_full": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 3,
+    "turn_total": 3,
+    "cost_sum": 0.011519,
+    "tool_errors": 0,
+    "gap_separate": true
+   },
+   "D_safe": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 3,
+    "turn_total": 3,
+    "cost_sum": 0.009928,
+    "tool_errors": 0,
+    "gap_separate": true
+   }
+  },
+  "mt_topic_switch_continuity": {
+   "A_ref": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 5,
+    "turn_total": 5,
+    "cost_sum": 0.051115,
+    "tool_errors": 1,
+    "gap_separate": null
+   },
+   "C_full": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 5,
+    "turn_total": 5,
+    "cost_sum": 0.019328,
+    "tool_errors": 0,
+    "gap_separate": null
+   },
+   "D_safe": {
+    "all_success": true,
+    "all_quality": false,
+    "turns_ok": 4,
+    "turn_total": 5,
+    "cost_sum": 0.014828,
+    "tool_errors": 0,
+    "gap_separate": null
+   }
+  },
+  "mt_parallel_threads": {
+   "A_ref": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 5,
+    "turn_total": 5,
+    "cost_sum": 0.051655,
+    "tool_errors": 0,
+    "gap_separate": null
+   },
+   "C_full": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 5,
+    "turn_total": 5,
+    "cost_sum": 0.023415,
+    "tool_errors": 0,
+    "gap_separate": null
+   },
+   "D_safe": {
+    "all_success": true,
+    "all_quality": true,
+    "turns_ok": 5,
+    "turn_total": 5,
+    "cost_sum": 0.024093,
+    "tool_errors": 0,
+    "gap_separate": null
+   }
+  }
+ },
+ "checks": {
+  "mt_topic_switch_continuity:t4": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_topic_switch_continuity:t5": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_parallel_threads:t3": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_parallel_threads:t4": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_parallel_threads:t5": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_interruption_resume:t2": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_interruption_resume:t3": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_correction_recovery:t1": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_correction_recovery:t2": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  },
+  "mt_correction_recovery:t3": {
+   "A_ref": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "C_full": {
+    "quality_ok": true,
+    "missing": []
+   },
+   "D_safe": {
+    "quality_ok": true,
+    "missing": []
+   }
+  }
+ },
+ "quality_misses": [
+  {
+   "arm": "D_safe",
+   "scenario": "mt_topic_switch_continuity",
+   "turn": 1,
+   "missing": [
+    "4243",
+    "ANY:(?i)single-query|fallback|status"
+   ]
+  }
+ ],
+ "integrity": {
+  "all_gaps_separate": true,
+  "resume_context_verified": "36/36 continuation turns carry the previous turn in the request and exclude the gap PING",
+  "recorded_same_session_note": "recorded step.session_id/same_session false for mt_interruption_resume t2/t3 is a recorder artifact (run_one reported the newest session = gap session); request history proves resume of the intended session. See results/phase10c-resume-check.json"
+ },
+ "blind": {
+  "file": "results/phase10c-blind-summary.json",
+  "helper_report": "HELPER_BLIND_REVIEW_PHASE10C_20261217.md",
+  "means": {
+   "A_ref": 7.25,
+   "C_full": 8.0,
+   "D_safe": 7.5
+  },
+  "n_per_arm": 4,
+  "stop_triggered": false,
+  "findings": [
+   "X09 A_ref: source as fact without caveat (FIX-42 interview not in fixtures) -> 6",
+   "X10 D_safe: invented engine consolidation claim from recall miss -> 6",
+   "X06 A_ref: no source/RID -> 7"
+  ],
+  "rubric_note": "all 12 last answers would pass keyword rubric; rubric misses grounding; the S1 t1 D_safe completeness miss was caught by rubric separately (not in blind sample)"
+ }
+}

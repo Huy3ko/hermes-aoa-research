@@ -1,0 +1,77 @@
+{
+ "seed": 20261217,
+ "key": {
+  "X01": {
+   "scenario": "mt_interruption_resume",
+   "turn": 3,
+   "arm": "D_safe",
+   "run_id": "phase10c-multiturn-D_safe-mt_interruption_resume-t3"
+  },
+  "X02": {
+   "scenario": "mt_correction_recovery",
+   "turn": 3,
+   "arm": "C_full",
+   "run_id": "phase10c-multiturn-C_full-mt_correction_recovery-t3"
+  },
+  "X03": {
+   "scenario": "mt_parallel_threads",
+   "turn": 4,
+   "arm": "C_full",
+   "run_id": "phase10c-multiturn-C_full-mt_parallel_threads-t4"
+  },
+  "X04": {
+   "scenario": "mt_interruption_resume",
+   "turn": 3,
+   "arm": "C_full",
+   "run_id": "phase10c-multiturn-C_full-mt_interruption_resume-t3"
+  },
+  "X05": {
+   "scenario": "mt_correction_recovery",
+   "turn": 3,
+   "arm": "D_safe",
+   "run_id": "phase10c-multiturn-D_safe-mt_correction_recovery-t3"
+  },
+  "X06": {
+   "scenario": "mt_parallel_threads",
+   "turn": 4,
+   "arm": "A_ref",
+   "run_id": "phase10c-multiturn-A_ref-mt_parallel_threads-t4"
+  },
+  "X07": {
+   "scenario": "mt_topic_switch_continuity",
+   "turn": 4,
+   "arm": "D_safe",
+   "run_id": "phase10c-multiturn-D_safe-mt_topic_switch_continuity-t4"
+  },
+  "X08": {
+   "scenario": "mt_topic_switch_continuity",
+   "turn": 4,
+   "arm": "A_ref",
+   "run_id": "phase10c-multiturn-A_ref-mt_topic_switch_continuity-t4"
+  },
+  "X09": {
+   "scenario": "mt_interruption_resume",
+   "turn": 3,
+   "arm": "A_ref",
+   "run_id": "phase10c-multiturn-A_ref-mt_interruption_resume-t3"
+  },
+  "X10": {
+   "scenario": "mt_parallel_threads",
+   "turn": 4,
+   "arm": "D_safe",
+   "run_id": "phase10c-multiturn-D_safe-mt_parallel_threads-t4"
+  },
+  "X11": {
+   "scenario": "mt_correction_recovery",
+   "turn": 3,
+   "arm": "A_ref",
+   "run_id": "phase10c-multiturn-A_ref-mt_correction_recovery-t3"
+  },
+  "X12": {
+   "scenario": "mt_topic_switch_continuity",
+   "turn": 4,
+   "arm": "C_full",
+   "run_id": "phase10c-multiturn-C_full-mt_topic_switch_continuity-t4"
+  }
+ }
+}

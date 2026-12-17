@@ -1,0 +1,73 @@
+[
+ {
+  "order": 1,
+  "task": "unseen_conflict_recommendation",
+  "arm": "C_full",
+  "repeat": 2,
+  "run_id": "phase10b-c-recheck-C_full-unseen_conflict_recommendation-r2",
+  "nano": false,
+  "variant": "D",
+  "success": true,
+  "rc": 0,
+  "timeout": false,
+  "quality_ok": true,
+  "quality_missing": [],
+  "wall_s": 38.15,
+  "task_ttfct_ms": 13795.6,
+  "model_calls": 5,
+  "prompt_tokens": 102784,
+  "cached_tokens": 78336,
+  "completion_tokens": 2714,
+  "list_cost_usd": 0.00553062,
+  "tool_counts": {
+   "read_file": 4,
+   "search_files": 1,
+   "skill_view": 1
+  },
+  "tool_profile": {
+   "tool_msgs": 6,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "max_consecutive_same_tool": 2,
+   "policy_blocked": 0,
+   "assistant_turns": 5
+  }
+ },
+ {
+  "order": 2,
+  "task": "unseen_conflict_recommendation",
+  "arm": "C_full",
+  "repeat": 1,
+  "run_id": "phase10b-c-recheck-C_full-unseen_conflict_recommendation-r1",
+  "nano": false,
+  "variant": "D",
+  "success": true,
+  "rc": 0,
+  "timeout": false,
+  "quality_ok": true,
+  "quality_missing": [],
+  "wall_s": 75.79,
+  "task_ttfct_ms": 47728.4,
+  "model_calls": 6,
+  "prompt_tokens": 142627,
+  "cached_tokens": 109952,
+  "completion_tokens": 3874,
+  "list_cost_usd": 0.0075555,
+  "tool_counts": {
+   "execute_code": 1,
+   "read_file": 3,
+   "skills_list": 1,
+   "skill_view": 1
+  },
+  "tool_profile": {
+   "tool_msgs": 6,
+   "tool_errors": 1,
+   "tool_error_names": {
+    "execute_code": 1
+   },
+   "max_consecutive_same_tool": 3,
+   "policy_blocked": 0,
+   "assistant_turns": 6
+  }
+ }
+]

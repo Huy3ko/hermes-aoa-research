@@ -1,0 +1,190 @@
+{
+ "phase4-e4-lean2": [
+  {
+   "calls": 6,
+   "prompt": 126920,
+   "cached": 104320,
+   "uncached_input": 22600,
+   "reasoning": 572,
+   "output": 1973,
+   "cost": 0.00488676,
+   "metas": 6,
+   "task": "complex_engineering",
+   "arm": "on",
+   "quality": true
+  },
+  {
+   "calls": 6,
+   "prompt": 139322,
+   "cached": 112128,
+   "uncached_input": 27194,
+   "reasoning": 1263,
+   "output": 2827,
+   "cost": 0.00611169,
+   "metas": 6,
+   "task": "complex_engineering",
+   "arm": "off",
+   "quality": true
+  },
+  {
+   "calls": 3,
+   "prompt": 95224,
+   "cached": 57344,
+   "uncached_input": 37880,
+   "reasoning": 531,
+   "output": 934,
+   "cost": 0.00641444,
+   "metas": 3,
+   "task": "personal_memory_cross_session",
+   "arm": "off",
+   "quality": true
+  },
+  {
+   "calls": 1,
+   "prompt": 14177,
+   "cached": 0,
+   "uncached_input": 14177,
+   "reasoning": 23,
+   "output": 148,
+   "cost": 0.00221535,
+   "metas": 1,
+   "task": "simple_daily",
+   "arm": "on",
+   "quality": true
+  },
+  {
+   "calls": 2,
+   "prompt": 40110,
+   "cached": 19712,
+   "uncached_input": 20398,
+   "reasoning": 176,
+   "output": 512,
+   "cost": 0.00342604,
+   "metas": 2,
+   "task": "personal_memory_cross_session",
+   "arm": "on",
+   "quality": true
+  },
+  {
+   "calls": 1,
+   "prompt": 14147,
+   "cached": 0,
+   "uncached_input": 14147,
+   "reasoning": 126,
+   "output": 292,
+   "cost": 0.00229725,
+   "metas": 1,
+   "task": "simple_daily",
+   "arm": "off",
+   "quality": true
+  }
+ ],
+ "phase4-e4-adaptive": [
+  {
+   "calls": 1,
+   "prompt": 14145,
+   "cached": 0,
+   "uncached_input": 14145,
+   "reasoning": 100,
+   "output": 254,
+   "cost": 0.00227415,
+   "metas": 1,
+   "task": "simple_daily",
+   "arm": "adaptive",
+   "quality": true
+  },
+  {
+   "calls": 2,
+   "prompt": 43785,
+   "cached": 0,
+   "uncached_input": 43785,
+   "reasoning": 491,
+   "output": 1324,
+   "cost": 0.00736215,
+   "metas": 2,
+   "task": "complex_engineering",
+   "arm": "adaptive",
+   "quality": true
+  },
+  {
+   "calls": 3,
+   "prompt": 61750,
+   "cached": 40192,
+   "uncached_input": 21558,
+   "reasoning": 376,
+   "output": 721,
+   "cost": 0.00378688,
+   "metas": 3,
+   "task": "personal_memory_cross_session",
+   "arm": "adaptive",
+   "quality": true
+  },
+  {
+   "calls": 5,
+   "prompt": 98496,
+   "cached": 75136,
+   "uncached_input": 23360,
+   "reasoning": 1283,
+   "output": 2099,
+   "cost": 0.00498881,
+   "metas": 5,
+   "task": "memory_false_negative",
+   "arm": "adaptive",
+   "quality": true
+  }
+ ],
+ "phase4-fn2": [
+  {
+   "calls": 3,
+   "prompt": 55733,
+   "cached": 34304,
+   "uncached_input": 21429,
+   "reasoning": 405,
+   "output": 757,
+   "cost": 0.00377146,
+   "metas": 3,
+   "task": "memory_false_negative",
+   "arm": "on",
+   "quality": true
+  },
+  {
+   "calls": 3,
+   "prompt": 46788,
+   "cached": 30080,
+   "uncached_input": 16708,
+   "reasoning": 798,
+   "output": 1417,
+   "cost": 0.00344664,
+   "metas": 3,
+   "task": "memory_false_negative",
+   "arm": "off",
+   "quality": true
+  }
+ ],
+ "single": [
+  {
+   "calls": 3,
+   "prompt": 61152,
+   "cached": 40320,
+   "uncached_input": 20832,
+   "reasoning": 543,
+   "output": 1002,
+   "cost": 0.00384696,
+   "metas": 3,
+   "task": "personal_memory_cross_session",
+   "arm": "C_probe2"
+  },
+  {
+   "calls": 2,
+   "prompt": 58582,
+   "cached": 19456,
+   "uncached_input": 39126,
+   "reasoning": 820,
+   "output": 1221,
+   "cost": 0.00665987,
+   "metas": 2,
+   "task": "personal_memory_cross_session",
+   "arm": "C_probe3_preview"
+  }
+ ]
+}

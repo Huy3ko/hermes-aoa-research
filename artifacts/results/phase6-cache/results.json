@@ -1,0 +1,126 @@
+[
+ {
+  "order": 1,
+  "task": "research",
+  "arm": "candidate",
+  "repeat": 1,
+  "run_id": "phase6-cache-candidate-research-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 42.29,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 58512,
+  "cached_tokens": 38400,
+  "list_cost_usd": 0.003516,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 58512,
+  "parent_list_cost_usd": 0.003516,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 21607.6,
+  "tool_counts": {
+   "search_files": 2,
+   "read_file": 2
+  }
+ },
+ {
+  "order": 2,
+  "task": "research",
+  "arm": "candidate",
+  "repeat": 2,
+  "run_id": "phase6-cache-candidate-research-r2",
+  "cache_mode": "warm_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 48.57,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 58438,
+  "cached_tokens": 19072,
+  "list_cost_usd": 0.00635092,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 58438,
+  "parent_list_cost_usd": 0.00635092,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 28668.0,
+  "tool_counts": {
+   "terminal": 1,
+   "search_files": 1,
+   "read_file": 2
+  }
+ },
+ {
+  "order": 3,
+  "task": "research",
+  "arm": "control",
+  "repeat": 2,
+  "run_id": "phase6-cache-control-research-r2",
+  "cache_mode": "warm_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 24.67,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 190278,
+  "cached_tokens": 125952,
+  "list_cost_usd": 0.01037356,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 190278,
+  "parent_list_cost_usd": 0.01037356,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 5463.0,
+  "tool_counts": {
+   "search_files": 2,
+   "read_file": 2
+  }
+ },
+ {
+  "order": 4,
+  "task": "research",
+  "arm": "control",
+  "repeat": 1,
+  "run_id": "phase6-cache-control-research-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 49.98,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 189786,
+  "cached_tokens": 126208,
+  "list_cost_usd": 0.01022193,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 189786,
+  "parent_list_cost_usd": 0.01022193,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 30610.2,
+  "tool_counts": {
+   "read_file": 3
+  }
+ }
+]

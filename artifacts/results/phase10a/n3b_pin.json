@@ -1,0 +1,191 @@
+{
+ "pin": {
+  "count": 30,
+  "names": [
+   "browser_cdp",
+   "browser_dialog",
+   "browser_exec",
+   "cronjob_manage",
+   "execute_code",
+   "kanban_attach",
+   "kanban_block",
+   "kanban_complete",
+   "kanban_list",
+   "kanban_request_changes",
+   "kanban_request_review",
+   "kanban_show",
+   "manage_connections",
+   "process_manage",
+   "read_file",
+   "session_search",
+   "skill_manage",
+   "terminal",
+   "todo_list",
+   "write_file",
+   "tool_search",
+   "yantrikdb_recall",
+   "yantrikdb_conflicts",
+   "lcm_grep",
+   "lcm_compile_evidence",
+   "lcm_load_session",
+   "lcm_describe",
+   "lcm_expand",
+   "lcm_expand_query",
+   "lcm_inspect"
+  ],
+  "canonical_sha256": "b030306b83f79861b1de78b94684cb462ca7d1608753e24949224ae9f62acb94",
+  "note": "canonical JSON of sorted [{name,n3b_chars,n3b_sha256}]"
+ },
+ "entries": [
+  {
+   "name": "browser_cdp",
+   "n3b_chars": 677,
+   "n3b_sha256": "da55546f4630b8b34bc938888ad39a0a319cfa5c58dd789e5c721831a8c11caa"
+  },
+  {
+   "name": "browser_dialog",
+   "n3b_chars": 590,
+   "n3b_sha256": "337852c05b9b74d97efdc2923a6e014a1c32e8bba4983c3dcf1f87d343e34330"
+  },
+  {
+   "name": "browser_exec",
+   "n3b_chars": 2000,
+   "n3b_sha256": "f4b5c59c68532cb48d95eca9d98637a5c38ce90bc48aef3d9a1b8e9f8a3be822"
+  },
+  {
+   "name": "cronjob_manage",
+   "n3b_chars": 828,
+   "n3b_sha256": "3e4501d6d280072e6a8c475cc76d645cd264e81f888aae2837969dee7cbd841e"
+  },
+  {
+   "name": "execute_code",
+   "n3b_chars": 1553,
+   "n3b_sha256": "fa7beedc5585f6555fd8967a3244182d33d80deeb190eb325518da0bff7a4488"
+  },
+  {
+   "name": "kanban_attach",
+   "n3b_chars": 224,
+   "n3b_sha256": "34c3dea7ef3ec6be6d328943c6dd60374741ea3da8d96ef5fd3e75ca5df3f8e2"
+  },
+  {
+   "name": "kanban_block",
+   "n3b_chars": 248,
+   "n3b_sha256": "8951c01257aa8567df2ea5fcf03d1b1aef9dd5574665241155a74140487c7ec1"
+  },
+  {
+   "name": "kanban_complete",
+   "n3b_chars": 790,
+   "n3b_sha256": "1fab3e640edfe22fd91a868eea0780bbea877535848dc686912311c2c87acdf2"
+  },
+  {
+   "name": "kanban_list",
+   "n3b_chars": 243,
+   "n3b_sha256": "8d6c684f974c57acea5a52c46d623bc01e083432c0f8ec26658399466d1c9b9a"
+  },
+  {
+   "name": "kanban_request_changes",
+   "n3b_chars": 185,
+   "n3b_sha256": "3ee77412f8de6ba7fa07e0b9abdc04c6d6eccf9b91b8772a3e2d35c7fc6dae38"
+  },
+  {
+   "name": "kanban_request_review",
+   "n3b_chars": 346,
+   "n3b_sha256": "d4032072d3609ec6bbbd26b7c5e5c3a6a30ddc229ba0652ed38f567d00d4ae3c"
+  },
+  {
+   "name": "kanban_show",
+   "n3b_chars": 289,
+   "n3b_sha256": "4fe58098f3f9c0ec6354d461e4be3efc1811087ea908e95199aba1a21d4cdbf3"
+  },
+  {
+   "name": "manage_connections",
+   "n3b_chars": 552,
+   "n3b_sha256": "8c51c618221c02d8f0bf45b1a025c669463cbc16d40387b7d031412014e7a8d4"
+  },
+  {
+   "name": "process_manage",
+   "n3b_chars": 356,
+   "n3b_sha256": "e673d95f7816172191a482d6f19d1312925cbfbbb874c9313a786f89401288f0"
+  },
+  {
+   "name": "read_file",
+   "n3b_chars": 452,
+   "n3b_sha256": "c7f985fa063f1d551ddc00efe856cac6f321cef466bb29d88efbaa4812bff2b6"
+  },
+  {
+   "name": "session_search",
+   "n3b_chars": 244,
+   "n3b_sha256": "a3a31450b10570d9356e05c0e5dc7f448959cdc7ae6cfd8f263eff5fcb78df06"
+  },
+  {
+   "name": "skill_manage",
+   "n3b_chars": 542,
+   "n3b_sha256": "0e5bb18a1637c8b96df607aaf13a1bb33b764537f31fc065dd896f3ab4eb258f"
+  },
+  {
+   "name": "terminal",
+   "n3b_chars": 639,
+   "n3b_sha256": "8566ed01c740dc7060a8d2cae6fbe5ae540bb3dcf66bcc2cc8a08faf2bd4ffbd"
+  },
+  {
+   "name": "todo_list",
+   "n3b_chars": 170,
+   "n3b_sha256": "f5924dcbfa0c583c839366fe14f5435d330dc0510745c792a7e6be4932061194"
+  },
+  {
+   "name": "write_file",
+   "n3b_chars": 685,
+   "n3b_sha256": "af2e27479d018f52cef9c913362212d352c26242243a237dd39f77d1014caa66"
+  },
+  {
+   "name": "tool_search",
+   "n3b_chars": 400,
+   "n3b_sha256": "4e7247ba648a96ffbdd4f4ca12d43d41efa4adc08857a407b3dbdb814f5b6b5a"
+  },
+  {
+   "name": "yantrikdb_recall",
+   "n3b_chars": 170,
+   "n3b_sha256": "dd76b67ebc2381f59db3585769b72e4d61a5c3f20f35407070b0c0ce2677d0ec"
+  },
+  {
+   "name": "yantrikdb_conflicts",
+   "n3b_chars": 161,
+   "n3b_sha256": "f00e5c8e5e7d78cbb088b0521c538949bea2b42e037e6dbfa8160e344d30545b"
+  },
+  {
+   "name": "lcm_grep",
+   "n3b_chars": 554,
+   "n3b_sha256": "370d9e47ad6d8cfe45b084b002bee7f6e033eec09449429fe0e070d22445b16e"
+  },
+  {
+   "name": "lcm_compile_evidence",
+   "n3b_chars": 403,
+   "n3b_sha256": "0826f3b7d85ca4a0152533c1f2194d6fe5a54152d740899d5eefb26e56520cdf"
+  },
+  {
+   "name": "lcm_load_session",
+   "n3b_chars": 369,
+   "n3b_sha256": "7bcebb4879b449ce82ca471dbf844a5ed5c0025659b8ba60b1d49ce4a2a258cf"
+  },
+  {
+   "name": "lcm_describe",
+   "n3b_chars": 239,
+   "n3b_sha256": "32c01cb3e194b75257255056dfb1a0437a7d9206d9b84273ac97aca2d7673d4c"
+  },
+  {
+   "name": "lcm_expand",
+   "n3b_chars": 172,
+   "n3b_sha256": "44793bdb47b79f4efb2c3c2e828f104a0e0ff6b779b9b99d020fd508b6ab0073"
+  },
+  {
+   "name": "lcm_expand_query",
+   "n3b_chars": 351,
+   "n3b_sha256": "7273f159e67ece88446800ef2856747a2f740e22d51dc509bc8c410dfa97cc47"
+  },
+  {
+   "name": "lcm_inspect",
+   "n3b_chars": 262,
+   "n3b_sha256": "df525d788e2a41e620eabb42425b7204d241b732a836615ec93c74c885e3a98f"
+  }
+ ]
+}

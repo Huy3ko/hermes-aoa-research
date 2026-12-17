@@ -1,0 +1,80 @@
+{
+ "scenario": "mt_topic_switch_continuity",
+ "turn": 5,
+ "note": "first model request of turn 5; full message history retained (no pruning) in all arms",
+ "A_ref": {
+  "file": "request-0006.json",
+  "messages": 17,
+  "roles": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "assistant",
+   "user",
+   "assistant",
+   "tool",
+   "assistant",
+   "tool",
+   "tool",
+   "assistant",
+   "user",
+   "assistant",
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tools": 61,
+  "tools_json_chars": 120556
+ },
+ "C_full": {
+  "file": "request-0006.json",
+  "messages": 17,
+  "roles": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "assistant",
+   "user",
+   "assistant",
+   "tool",
+   "assistant",
+   "tool",
+   "tool",
+   "assistant",
+   "user",
+   "assistant",
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tools": 25,
+  "tools_json_chars": 43721
+ },
+ "D_safe": {
+  "file": "request-0006.json",
+  "messages": 17,
+  "roles": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "assistant",
+   "user",
+   "assistant",
+   "tool",
+   "assistant",
+   "tool",
+   "tool",
+   "assistant",
+   "user",
+   "assistant",
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tools": 25,
+  "tools_json_chars": 40206
+ }
+}

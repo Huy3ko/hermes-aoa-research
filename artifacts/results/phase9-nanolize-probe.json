@@ -1,0 +1,43 @@
+{
+ "noop_when_off": true,
+ "control": {
+  "name": "control_phase6_complex_r1",
+  "changed": true,
+  "sys_chars_before": 110556,
+  "sys_chars_after": 110556,
+  "sys_delta": 0,
+  "tools_json_before": 120556,
+  "tools_json_after": 90080,
+  "tools_json_delta": -30476,
+  "params_hash_same": true,
+  "descs_changed": 56,
+  "max_desc_after": 159,
+  "compact_marker_in": false,
+  "pflicht_before": 11,
+  "pflicht_after": 11,
+  "volltext_in_after": false,
+  "preamble_in_after": true,
+  "skill_discovery_in_after": false,
+  "available_skills_in_after": true
+ },
+ "candidate": {
+  "name": "candidate_phase6_complex_r1",
+  "changed": true,
+  "sys_chars_before": 25095,
+  "sys_chars_after": 23552,
+  "sys_delta": -1543,
+  "tools_json_before": 42675,
+  "tools_json_after": 30584,
+  "tools_json_delta": -12091,
+  "params_hash_same": true,
+  "descs_changed": 19,
+  "max_desc_after": 144,
+  "compact_marker_in": true,
+  "pflicht_before": 17,
+  "pflicht_after": 10,
+  "volltext_in_after": false,
+  "preamble_in_after": false,
+  "skill_discovery_in_after": true,
+  "available_skills_in_after": false
+ }
+}

@@ -1,0 +1,125 @@
+[
+ {
+  "order": 1,
+  "task": "personal_memory_cross_session",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-dense-ablation-rest-lease_context-personal_memory_cross_session-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 33.78,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 56336,
+  "cached_tokens": 19072,
+  "list_cost_usd": 0.00609442,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 56336,
+  "parent_list_cost_usd": 0.00609442,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 12830.7,
+  "tool_counts": {
+   "yantrikdb_recall": 1,
+   "skill_view": 1
+  }
+ },
+ {
+  "order": 2,
+  "task": "personal_memory_cross_session",
+  "arm": "lease_context",
+  "repeat": 2,
+  "run_id": "phase6-dense-ablation-rest-lease_context-personal_memory_cross_session-r2",
+  "cache_mode": "warm_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 27.27,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 38822,
+  "cached_tokens": 19200,
+  "list_cost_usd": 0.0034185,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 38822,
+  "parent_list_cost_usd": 0.0034185,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 9406.5,
+  "tool_counts": {
+   "yantrikdb_recall": 2
+  }
+ },
+ {
+  "order": 3,
+  "task": "personal_memory_cross_session",
+  "arm": "lease",
+  "repeat": 2,
+  "run_id": "phase6-dense-ablation-rest-lease-personal_memory_cross_session-r2",
+  "cache_mode": "warm_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 34.08,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 56279,
+  "cached_tokens": 19072,
+  "list_cost_usd": 0.00592927,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 56279,
+  "parent_list_cost_usd": 0.00592927,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 13732.7,
+  "tool_counts": {
+   "skill_view": 1,
+   "yantrikdb_recall": 1
+  }
+ },
+ {
+  "order": 4,
+  "task": "personal_memory_cross_session",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-dense-ablation-rest-lease-personal_memory_cross_session-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 41.1,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 60536,
+  "cached_tokens": 39424,
+  "list_cost_usd": 0.00389228,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 60536,
+  "parent_list_cost_usd": 0.00389228,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 20374.8,
+  "tool_counts": {
+   "yantrikdb_recall": 2,
+   "search_files": 1
+  }
+ }
+]

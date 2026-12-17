@@ -1,0 +1,98 @@
+[
+ {
+  "size": 50000,
+  "default": {
+   "before_tokens_est": 50262,
+   "after_tokens_est": 31854,
+   "before_messages": 152,
+   "after_messages": 100
+  },
+  "complete": {
+   "before_tokens_est": 50262,
+   "after_tokens_est": 15924,
+   "before_messages": 152,
+   "after_messages": 55
+  },
+  "expand": {
+   "before_tokens_est": 50262,
+   "after_tokens_est": 50262,
+   "before_messages": 152,
+   "after_messages": 152
+  },
+  "select_ms": 71.5,
+  "default_reduction": 0.366,
+  "complete_reduction": 0.683
+ },
+ {
+  "size": 100000,
+  "default": {
+   "before_tokens_est": 100176,
+   "after_tokens_est": 31854,
+   "before_messages": 293,
+   "after_messages": 100
+  },
+  "complete": {
+   "before_tokens_est": 100176,
+   "after_tokens_est": 15924,
+   "before_messages": 293,
+   "after_messages": 55
+  },
+  "expand": {
+   "before_tokens_est": 100176,
+   "after_tokens_est": 79998,
+   "before_messages": 293,
+   "after_messages": 236
+  },
+  "select_ms": 136.3,
+  "default_reduction": 0.682,
+  "complete_reduction": 0.841
+ },
+ {
+  "size": 250000,
+  "default": {
+   "before_tokens_est": 250272,
+   "after_tokens_est": 31854,
+   "before_messages": 717,
+   "after_messages": 100
+  },
+  "complete": {
+   "before_tokens_est": 250272,
+   "after_tokens_est": 15924,
+   "before_messages": 717,
+   "after_messages": 55
+  },
+  "expand": {
+   "before_tokens_est": 250272,
+   "after_tokens_est": 79998,
+   "before_messages": 717,
+   "after_messages": 236
+  },
+  "select_ms": 377.4,
+  "default_reduction": 0.873,
+  "complete_reduction": 0.936
+ },
+ {
+  "size": 500000,
+  "default": {
+   "before_tokens_est": 500196,
+   "after_tokens_est": 31854,
+   "before_messages": 1423,
+   "after_messages": 100
+  },
+  "complete": {
+   "before_tokens_est": 500196,
+   "after_tokens_est": 15924,
+   "before_messages": 1423,
+   "after_messages": 55
+  },
+  "expand": {
+   "before_tokens_est": 500196,
+   "after_tokens_est": 79998,
+   "before_messages": 1423,
+   "after_messages": 236
+  },
+  "select_ms": 700.7,
+  "default_reduction": 0.936,
+  "complete_reduction": 0.968
+ }
+]

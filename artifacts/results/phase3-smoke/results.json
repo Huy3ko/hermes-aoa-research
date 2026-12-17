@@ -1,0 +1,22 @@
+[
+ {
+  "size": 50000,
+  "arm": "selection",
+  "session_id": "<session-id>",
+  "seeded_messages": 172,
+  "seeded_active": 174,
+  "seeded_inserted": 172,
+  "active_after": 178,
+  "quality_ok": true,
+  "rc": 0,
+  "wall_s": 23.95,
+  "model_calls": 2,
+  "prompt_tokens": 49840,
+  "cached_tokens": 24064,
+  "list_cost_usd": 0.00838838,
+  "ttfb_ms_first": 4496.6,
+  "ttfct_ms_first": null,
+  "task_ttfct_ms": null,
+  "success_proc": true
+ }
+]

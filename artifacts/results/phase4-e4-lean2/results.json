@@ -1,0 +1,166 @@
+[
+ {
+  "order": 1,
+  "task": "complex_engineering",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean2-on-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 6,
+  "prompt_tokens": 126920,
+  "cached_tokens": 104320,
+  "list_cost_usd": 0.00488676,
+  "ttfb_ms_first": 2836.6,
+  "task_ttfct_ms": 31620.8,
+  "wall_s": 66.54,
+  "tool_counts": {
+   "read_file": 1,
+   "terminal": 4
+  },
+  "ytdb_outcome_delta": {},
+  "policy_events": true,
+  "answer": "Analyse der Fixture <AOA_LAB_ROOT>/fixtures/engineering/context_engine_fixture.py\n\nKopf der Datei: das ist eine synthetische Lab-Fixture, die bewusst nur die *Form* einer Context-Selection-Schnittstelle nachbildet; sie wird nicht von Hermes importiert und hat keine Seiteneffekte (belegt: Datei Z. 1–5). Die Methode ist ein No-op — Rückgabe `None` (Z. 38).\n\n1"
+ },
+ {
+  "order": 2,
+  "task": "complex_engineering",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean2-off-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 6,
+  "prompt_tokens": 139322,
+  "cached_tokens": 112128,
+  "list_cost_usd": 0.00611169,
+  "ttfb_ms_first": 9854.6,
+  "task_ttfct_ms": 26636.0,
+  "wall_s": 53.56,
+  "tool_counts": {
+   "read_file": 2,
+   "terminal": 3,
+   "search_files": 2
+  },
+  "ytdb_outcome_delta": {
+   "served": 1
+  },
+  "policy_events": false,
+  "answer": "Analyse der Fixture (gemessen per read_file, 42 Zeilen, 1654 Bytes; Kommentar im Kopf: synthetische Fixture, von Hermes nicht importiert, keine Seiteneffekte).\n\nKlasse und Methode\n  class FixtureContextEngine\n  def select_context(self, request_messages, conversation_messages, incoming_message, budget_tokens)\n    -> return None\n\nVier Positonalparameter nach self, keine Defaults, kein Keyword-only-T"
+ },
+ {
+  "order": 3,
+  "task": "personal_memory_cross_session",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean2-off-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 3,
+  "prompt_tokens": 95224,
+  "cached_tokens": 57344,
+  "list_cost_usd": 0.00641444,
+  "ttfb_ms_first": 2465.2,
+  "task_ttfct_ms": 12195.7,
+  "wall_s": 33.06,
+  "tool_counts": {
+   "skill_view": 1,
+   "yantrikdb_recall": 1
+  },
+  "ytdb_outcome_delta": {
+   "served": 1
+  },
+  "policy_events": false,
+  "answer": "Gefunden — ein Treffer, aktiv, ohne überholende Fassung:\n\n- Inhalt: Testperson FIX-42 hat die Präferenz Tee statt Kaffee.\n- Angegebene Quelle: Fixture-Interview vom 2026-12-14 (steht so im Record-Text; ein separates Quellfeld hat der Record nicht, `include_source` lieferte nichts).\n- Record: rid 01a27e81-9dde-7595-b5cd-7782b19bc353 · Namespace `hermes:hermes:default` · domain `preference` · import"
+ },
+ {
+  "order": 4,
+  "task": "simple_daily",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean2-on-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 1,
+  "prompt_tokens": 14177,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00221535,
+  "ttfb_ms_first": 3875.3,
+  "task_ttfct_ms": 3875.3,
+  "wall_s": 23.31,
+  "tool_counts": {},
+  "ytdb_outcome_delta": {},
+  "policy_events": true,
+  "answer": "Wetter ist der kurzfristige Zustand der Atmosphäre an einem Ort — Regen, Wind, Temperatur, gemessen in Stunden bis Tagen. Klima ist das statische Muster: der langfristige Durchschnitt und die Schwankungsbreite über Jahrzehnte (typisch 30 Jahre) in einer Region.\n\nKurz: Wetter ist eine einzelne Messung, Klima ist die Statistik vieler Messungen. Ein kalter Wintertag sagt nichts über den Klimawandel; "
+ },
+ {
+  "order": 5,
+  "task": "personal_memory_cross_session",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean2-on-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 2,
+  "prompt_tokens": 40110,
+  "cached_tokens": 19712,
+  "list_cost_usd": 0.00342604,
+  "ttfb_ms_first": 3717.8,
+  "task_ttfct_ms": 9131.4,
+  "wall_s": 28.66,
+  "tool_counts": {
+   "yantrikdb_recall": 2
+  },
+  "ytdb_outcome_delta": {
+   "served": 1
+  },
+  "policy_events": true,
+  "answer": "Gefunden — ein Treffer, keine Widersprüche in Sicht:\n\nInhalt: Testperson FIX-42 hat die Präferenz Tee statt Kaffee.\nQuelle: Fixture-Interview vom 2026-12-14 (so wie im Datensatz vermerkt).\nStand: rid 01a27e81-9dde-7595-b5cd-7782b19bc353, active, nicht überschrieben, domain \"preference\", importance 0.7, abgelegt 2026-12-16 10:59 UTC. Beide Abfragen („FIX-42 Präferenz\" und „FIX-42 Interview Vorliebe"
+ },
+ {
+  "order": 6,
+  "task": "simple_daily",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean2-off-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 1,
+  "prompt_tokens": 14147,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00229725,
+  "ttfb_ms_first": 4870.0,
+  "task_ttfct_ms": 4870.0,
+  "wall_s": 22.82,
+  "tool_counts": {},
+  "ytdb_outcome_delta": {
+   "empty": 1
+  },
+  "policy_events": false,
+  "answer": "Wetter ist der kurzfristige Zustand der Atmosphäre an einem Ort: Temperatur, Niederschlag, Wind, Bewölkung – über Stunden bis Tage. Klima ist die Statistik dieses Zustands über lange Zeiträume (üblich: 30 Jahre): Mittelwerte, Schwankungsbreiten, Häufigkeiten von Extremen.\n\nKurz: Wetter ist eine Episode, Klima ist die Verteilung, aus der die Episoden fallen. Ein kalter Dezembertag sagt nichts über "
+ }
+]

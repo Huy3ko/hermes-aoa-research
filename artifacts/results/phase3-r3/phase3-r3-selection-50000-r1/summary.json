@@ -1,0 +1,42 @@
+{
+ "run_id": "phase3-r3-selection-50000-r1",
+ "variant": "D",
+ "cache_nonce": "phase3-r3-50000-selection-1",
+ "sandbox": true,
+ "rc": 124,
+ "timeout": true,
+ "wall_s": 301.1,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "read_file": 1
+ },
+ "success_proc": false,
+ "variant_state": {
+  "variant": "D",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": true,
+  "defer_count": 51
+ },
+ "requests_total": 5,
+ "model_calls": 0,
+ "statuses": [
+  405
+ ],
+ "errors": [],
+ "model": null,
+ "prompt_tokens": 0,
+ "cached_tokens": 0,
+ "completion_tokens": 0,
+ "reasoning_tokens": 0,
+ "list_cost_usd": 0.0,
+ "ttfb_ms_first": null,
+ "ttfct_ms_first": null,
+ "task_ttfct_ms": null,
+ "tt_reasoning_ms_first": null,
+ "total_ms_first": 55.1,
+ "total_ms_all_calls": 0,
+ "request_bytes_first": 30,
+ "response_bytes_total": 0
+}

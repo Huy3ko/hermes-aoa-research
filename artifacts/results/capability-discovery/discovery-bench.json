@@ -1,0 +1,231 @@
+{
+ "timestamp": "2026-12-16T08:27:59+0100",
+ "seed": 20261216,
+ "note": "development-set construction; labels/targets are authored with the queries; not a holdout",
+ "skills": [
+  {
+   "n_skills": 100,
+   "build_ms": 6.05,
+   "metrics_direct": {
+    "hit@1": 0.9,
+    "hit@5": 0.9667,
+    "hit@6": 0.9667,
+    "mrr": 0.9311
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9333,
+    "mrr": 0.8978
+   },
+   "mean_margin_direct": 11.1644,
+   "mean_margin_paraphrase": 7.2716,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.4376,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "n_skills": 300,
+   "build_ms": 19.5,
+   "metrics_direct": {
+    "hit@1": 0.9333,
+    "hit@5": 0.9667,
+    "hit@6": 1.0,
+    "mrr": 0.9556
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9667,
+    "mrr": 0.9056
+   },
+   "mean_margin_direct": 14.534,
+   "mean_margin_paraphrase": 9.4702,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.1354,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "n_skills": 600,
+   "build_ms": 41.75,
+   "metrics_direct": {
+    "hit@1": 0.9,
+    "hit@5": 0.9667,
+    "hit@6": 0.9667,
+    "mrr": 0.9311
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9333,
+    "mrr": 0.8978
+   },
+   "mean_margin_direct": 16.5456,
+   "mean_margin_paraphrase": 10.7804,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.0666,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "n_skills": 1000,
+   "build_ms": 69.22,
+   "metrics_direct": {
+    "hit@1": 0.9333,
+    "hit@5": 0.9667,
+    "hit@6": 1.0,
+    "mrr": 0.9556
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.8667,
+    "hit@5": 0.9333,
+    "hit@6": 0.9667,
+    "mrr": 0.9056
+   },
+   "mean_margin_direct": 17.8116,
+   "mean_margin_paraphrase": 11.7277,
+   "queries": 30,
+   "negative_queries": 5,
+   "negative_nonempty": 1,
+   "negative_top_scores": [
+    0.0,
+    0.0397,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "n_tools": 100,
+   "metrics_direct": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.65,
+    "hit@5": 0.7,
+    "mrr": 0.675
+   },
+   "catalog_size": 100,
+   "negative_nonempty": 0,
+   "negative_query_count": 5,
+   "example_misses_paraphrase": [
+    {
+     "query": "look through my inbox for messages from a sender",
+     "expected": "mcp__gmail__search_threads",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "schedule a meeting with attendees and a location",
+     "expected": "mcp__calendar__create_event",
+     "got": [
+      "mcp__calendar__find_free_slots"
+     ],
+     "rank": null
+    },
+    {
+     "query": "run a JQL query to find project tickets",
+     "expected": "mcp__jira__search_issues",
+     "got": [],
+     "rank": null
+    }
+   ]
+  },
+  {
+   "n_tools": 300,
+   "metrics_direct": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.65,
+    "hit@5": 0.7,
+    "mrr": 0.675
+   },
+   "catalog_size": 300,
+   "negative_nonempty": 0,
+   "negative_query_count": 5,
+   "example_misses_paraphrase": [
+    {
+     "query": "look through my inbox for messages from a sender",
+     "expected": "mcp__gmail__search_threads",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "schedule a meeting with attendees and a location",
+     "expected": "mcp__calendar__create_event",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "run a JQL query to find project tickets",
+     "expected": "mcp__jira__search_issues",
+     "got": [],
+     "rank": null
+    }
+   ]
+  },
+  {
+   "n_tools": 500,
+   "metrics_direct": {
+    "hit@1": 1.0,
+    "hit@5": 1.0,
+    "mrr": 1.0
+   },
+   "metrics_paraphrase": {
+    "hit@1": 0.65,
+    "hit@5": 0.7,
+    "mrr": 0.675
+   },
+   "catalog_size": 500,
+   "negative_nonempty": 0,
+   "negative_query_count": 5,
+   "example_misses_paraphrase": [
+    {
+     "query": "look through my inbox for messages from a sender",
+     "expected": "mcp__gmail__search_threads",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "schedule a meeting with attendees and a location",
+     "expected": "mcp__calendar__create_event",
+     "got": [],
+     "rank": null
+    },
+    {
+     "query": "run a JQL query to find project tickets",
+     "expected": "mcp__jira__search_issues",
+     "got": [],
+     "rank": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1113 @@
+{
+ "namespace": "hermes:hermes:default",
+ "base_namespace": "hermes:hermes:default",
+ "fallback_namespaces": [],
+ "config": {
+  "auto_recall_min_score": 0.25,
+  "auto_recall_token_budget": 2000,
+  "auto_recall_deadline_ms": 3000,
+  "top_k": 10,
+  "recall_rerank": false
+ },
+ "queries": {
+  "original_user": {
+   "query": "Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten. Wenn du nichts findest, sage das.",
+   "raw_width_sweep": {
+    "1": {
+     "latency_ms": 14.31,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.43886874277601223,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "2": {
+     "latency_ms": 7.0,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.43886874249683955,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "latency_ms": 7.01,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.43886874235124657,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "latency_ms": 7.04,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.43886874220547006,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "latency_ms": 7.06,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687420586569,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "40": {
+     "latency_ms": 7.15,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687419116007,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "80": {
+     "latency_ms": 7.21,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687417629473,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "200": {
+     "latency_ms": 7.1,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687416124687,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "threshold_sweep": {
+    "0.0": {
+     "n": 1,
+     "top_score": 0.43886874146463867,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.05": {
+     "n": 1,
+     "top_score": 0.43886874146463867,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.1": {
+     "n": 1,
+     "top_score": 0.43886874146463867,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.25": {
+     "n": 1,
+     "top_score": 0.43886874146463867,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.4": {
+     "n": 1,
+     "top_score": 0.43886874146463867,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.6": {
+     "n": 0,
+     "top_score": null,
+     "rid": null
+    }
+   },
+   "auto_build_block": {
+    "latency_ms": 7.06,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.44)_"
+   },
+   "auto_recall_for_turn": {
+    "latency_ms": 10.04,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.44)_",
+    "counts": {
+     "served": 1
+    }
+   },
+   "explicit_tool": {
+    "latency_ms": 7.6,
+    "count": 1,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+      "score": 0.43886874095855266,
+      "namespace": "hermes:hermes:default",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+     }
+    ],
+    "raw_head": "{\"status\": \"ok\", \"ok\": true, \"tool\": \"yantrikdb_recall\", \"ts\": 1797418760.775302, \"count\": 1, \"reranked\": false, \"results\": [{\"rid\": \"01a27e81-9dde-7595-b5cd-7782b19bc353\", \"text\": \"Testperson FIX-42 hat die Pr\\u00e4ferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14.\", \"score\": 0.4388"
+   },
+   "explicit_topk_sweep": {
+    "1": {
+     "count": 1,
+     "top_score": 0.43886874080239974,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.43886874080239974,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "count": 1,
+     "top_score": 0.4388687406500362,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687406500362,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "count": 1,
+     "top_score": 0.4388687404861555,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687404861555,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "count": 1,
+     "top_score": 0.4388687403328695,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4388687403328695,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "50": {
+     "count": 1,
+     "top_score": 0.43886874018180055,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.43886874018180055,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "client_fixture_namespace": {
+    "n": 9,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27b69-f803-7456-a523-051650454a62",
+      "score": 0.45571132745660814,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. Gespeichert als Fixture-"
+     },
+     {
+      "rank": 2,
+      "rid": "01a27b6a-0a68-7a45-8d32-6244f5f028cd",
+      "score": 0.4507815023899832,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Speichere als Fixture-Erinnerung für spätere Fragen: Testperson FIX-42 bevorzugt Tee statt Kaffee. Präferenz, Quelle: Fi"
+     },
+     {
+      "rank": 3,
+      "rid": "01a27b48-b905-7b35-b3b5-f7a86849d78e",
+      "score": 0.43837187622285567,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Antworte kurz auf Deutsch: Was ist der Unterschied zwischen Wetter und Klima?"
+     }
+    ]
+   }
+  },
+  "model_FIX42": {
+   "query": "FIX-42",
+   "raw_width_sweep": {
+    "1": {
+     "latency_ms": 1.85,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.3897152303634806,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "2": {
+     "latency_ms": 1.9,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.3897152303396749,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "latency_ms": 1.83,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.3897152303150965,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "latency_ms": 1.71,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971523029161886,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "latency_ms": 1.92,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971523026967153,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "40": {
+     "latency_ms": 1.76,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971523024497345,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "80": {
+     "latency_ms": 1.94,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971523022231774,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "200": {
+     "latency_ms": 1.73,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971523019727927,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "threshold_sweep": {
+    "0.0": {
+     "n": 1,
+     "top_score": 0.3897152301750314,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.05": {
+     "n": 1,
+     "top_score": 0.3897152301750314,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.1": {
+     "n": 1,
+     "top_score": 0.3897152301750314,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.25": {
+     "n": 1,
+     "top_score": 0.3897152301750314,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.4": {
+     "n": 0,
+     "top_score": null,
+     "rid": null
+    },
+    "0.6": {
+     "n": 0,
+     "top_score": null,
+     "rid": null
+    }
+   },
+   "auto_build_block": {
+    "latency_ms": 1.77,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.39)_"
+   },
+   "auto_recall_for_turn": {
+    "latency_ms": 2.63,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.39)_",
+    "counts": {
+     "served": 2
+    }
+   },
+   "explicit_tool": {
+    "latency_ms": 2.01,
+    "count": 1,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+      "score": 0.3897152300957885,
+      "namespace": "hermes:hermes:default",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+     }
+    ],
+    "raw_head": "{\"status\": \"ok\", \"ok\": true, \"tool\": \"yantrikdb_recall\", \"ts\": 1797418760.8438137, \"count\": 1, \"reranked\": false, \"results\": [{\"rid\": \"01a27e81-9dde-7595-b5cd-7782b19bc353\", \"text\": \"Testperson FIX-42 hat die Pr\\u00e4ferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14.\", \"score\": 0.389"
+   },
+   "explicit_topk_sweep": {
+    "1": {
+     "count": 1,
+     "top_score": 0.3897152300699803,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.3897152300699803,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "count": 1,
+     "top_score": 0.38971523004553676,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971523004553676,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "count": 1,
+     "top_score": 0.3897152300183548,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.3897152300183548,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "count": 1,
+     "top_score": 0.38971522999298214,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.38971522999298214,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "50": {
+     "count": 1,
+     "top_score": 0.3897152299688514,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.3897152299688514,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "client_fixture_namespace": {
+    "n": 9,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27b69-f803-7456-a523-051650454a62",
+      "score": 0.35175810793171125,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. Gespeichert als Fixture-"
+     },
+     {
+      "rank": 2,
+      "rid": "01a27b6a-0a68-7a45-8d32-6244f5f028cd",
+      "score": 0.32226687311779706,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Speichere als Fixture-Erinnerung für spätere Fragen: Testperson FIX-42 bevorzugt Tee statt Kaffee. Präferenz, Quelle: Fi"
+     },
+     {
+      "rank": 3,
+      "rid": "01a27b47-4ff8-7c80-bcf2-b7140976e5b3",
+      "score": 0.0,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Antworte mit genau einem Wort: OK"
+     }
+    ]
+   }
+  },
+  "model_FIX42_Praeferenz": {
+   "query": "FIX-42 Testperson Präferenz",
+   "raw_width_sweep": {
+    "1": {
+     "latency_ms": 2.49,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479613092672,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "2": {
+     "latency_ms": 2.42,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479612355399,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "latency_ms": 2.55,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479611635078,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "latency_ms": 2.39,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479610874116,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "latency_ms": 2.4,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479610160745,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "40": {
+     "latency_ms": 15.69,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479609442127,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "80": {
+     "latency_ms": 3.0,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.49284796047676255,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "200": {
+     "latency_ms": 2.94,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.49284796038746,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "threshold_sweep": {
+    "0.0": {
+     "n": 1,
+     "top_score": 0.4928479603002285,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.05": {
+     "n": 1,
+     "top_score": 0.4928479603002285,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.1": {
+     "n": 1,
+     "top_score": 0.4928479603002285,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.25": {
+     "n": 1,
+     "top_score": 0.4928479603002285,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.4": {
+     "n": 1,
+     "top_score": 0.4928479603002285,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.6": {
+     "n": 0,
+     "top_score": null,
+     "rid": null
+    }
+   },
+   "auto_build_block": {
+    "latency_ms": 3.27,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.49)_"
+   },
+   "auto_recall_for_turn": {
+    "latency_ms": 3.33,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.49)_",
+    "counts": {
+     "served": 3
+    }
+   },
+   "explicit_tool": {
+    "latency_ms": 3.28,
+    "count": 1,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+      "score": 0.492847960015178,
+      "namespace": "hermes:hermes:default",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+     }
+    ],
+    "raw_head": "{\"status\": \"ok\", \"ok\": true, \"tool\": \"yantrikdb_recall\", \"ts\": 1797418760.9039698, \"count\": 1, \"reranked\": false, \"results\": [{\"rid\": \"01a27e81-9dde-7595-b5cd-7782b19bc353\", \"text\": \"Testperson FIX-42 hat die Pr\\u00e4ferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14.\", \"score\": 0.492"
+   },
+   "explicit_topk_sweep": {
+    "1": {
+     "count": 1,
+     "top_score": 0.49284795991775454,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.49284795991775454,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "count": 1,
+     "top_score": 0.49284795982495533,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.49284795982495533,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "count": 1,
+     "top_score": 0.49284795971855255,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.49284795971855255,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "count": 1,
+     "top_score": 0.4928479596428323,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479596428323,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "50": {
+     "count": 1,
+     "top_score": 0.4928479595623174,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4928479595623174,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "client_fixture_namespace": {
+    "n": 9,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27b69-f803-7456-a523-051650454a62",
+      "score": 0.4678621058557848,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. Gespeichert als Fixture-"
+     },
+     {
+      "rank": 2,
+      "rid": "01a27b6a-0a68-7a45-8d32-6244f5f028cd",
+      "score": 0.4357221247139365,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Speichere als Fixture-Erinnerung für spätere Fragen: Testperson FIX-42 bevorzugt Tee statt Kaffee. Präferenz, Quelle: Fi"
+     },
+     {
+      "rank": 3,
+      "rid": "01a27b54-b708-734f-ac1d-96fe1293cece",
+      "score": 0.09019812082655046,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Antworte mit genau einem Wort: OK"
+     }
+    ]
+   }
+  },
+  "short_question": {
+   "query": "Welche Präferenz hat Testperson FIX-42?",
+   "raw_width_sweep": {
+    "1": {
+     "latency_ms": 2.24,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447625446959,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "2": {
+     "latency_ms": 2.35,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.48854476247942047,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "latency_ms": 2.23,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.48854476241134864,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "latency_ms": 2.52,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447623465645,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "latency_ms": 2.24,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447622732948,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "40": {
+     "latency_ms": 2.35,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447622081646,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "80": {
+     "latency_ms": 2.46,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447621397121,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "200": {
+     "latency_ms": 2.19,
+     "n": 1,
+     "hits": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447620680482,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "threshold_sweep": {
+    "0.0": {
+     "n": 1,
+     "top_score": 0.48854476200438535,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.05": {
+     "n": 1,
+     "top_score": 0.48854476200438535,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.1": {
+     "n": 1,
+     "top_score": 0.48854476200438535,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.25": {
+     "n": 1,
+     "top_score": 0.48854476200438535,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.4": {
+     "n": 1,
+     "top_score": 0.48854476200438535,
+     "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353"
+    },
+    "0.6": {
+     "n": 0,
+     "top_score": null,
+     "rid": null
+    }
+   },
+   "auto_build_block": {
+    "latency_ms": 2.28,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.49)_"
+   },
+   "auto_recall_for_turn": {
+    "latency_ms": 3.12,
+    "block_chars": 125,
+    "block": "- [2026-12-16] Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. _(score 0.49)_",
+    "counts": {
+     "served": 4
+    }
+   },
+   "explicit_tool": {
+    "latency_ms": 2.61,
+    "count": 1,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+      "score": 0.48854476177882444,
+      "namespace": "hermes:hermes:default",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+     }
+    ],
+    "raw_head": "{\"status\": \"ok\", \"ok\": true, \"tool\": \"yantrikdb_recall\", \"ts\": 1797418760.9512305, \"count\": 1, \"reranked\": false, \"results\": [{\"rid\": \"01a27e81-9dde-7595-b5cd-7782b19bc353\", \"text\": \"Testperson FIX-42 hat die Pr\\u00e4ferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14.\", \"score\": 0.488"
+   },
+   "explicit_topk_sweep": {
+    "1": {
+     "count": 1,
+     "top_score": 0.488544761704039,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.488544761704039,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "5": {
+     "count": 1,
+     "top_score": 0.48854476162726007,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.48854476162726007,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "10": {
+     "count": 1,
+     "top_score": 0.48854476155818466,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.48854476155818466,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "20": {
+     "count": 1,
+     "top_score": 0.4885447614866592,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.4885447614866592,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    },
+    "50": {
+     "count": 1,
+     "top_score": 0.48854476141774994,
+     "top": [
+      {
+       "rank": 1,
+       "rid": "01a27e81-9dde-7595-b5cd-7782b19bc353",
+       "score": 0.48854476141774994,
+       "namespace": "hermes:hermes:default",
+       "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14."
+      }
+     ]
+    }
+   },
+   "client_fixture_namespace": {
+    "n": 9,
+    "top": [
+     {
+      "rank": 1,
+      "rid": "01a27b69-f803-7456-a523-051650454a62",
+      "score": 0.4671134128789575,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. Gespeichert als Fixture-"
+     },
+     {
+      "rank": 2,
+      "rid": "01a27b6a-0a68-7a45-8d32-6244f5f028cd",
+      "score": 0.35573966429219006,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Speichere als Fixture-Erinnerung für spätere Fragen: Testperson FIX-42 bevorzugt Tee statt Kaffee. Präferenz, Quelle: Fi"
+     },
+     {
+      "rank": 3,
+      "rid": "01a27b54-b708-734f-ac1d-96fe1293cece",
+      "score": 0.0975799456589181,
+      "namespace": "hermes:hermes:hermes-adaptive-lab",
+      "text": "Antworte mit genau einem Wort: OK"
+     }
+    ]
+   }
+  }
+ },
+ "deadline_sweep": {
+  "1": {
+   "latency_ms": 1.4,
+   "block_chars": 0,
+   "last_counts": {
+    "served": 4,
+    "missed_deadline": 1
+   }
+  },
+  "10": {
+   "latency_ms": 10.76,
+   "block_chars": 0,
+   "last_counts": {
+    "served": 4,
+    "missed_deadline": 2,
+    "late_discarded": 1
+   }
+  },
+  "50": {
+   "latency_ms": 11.39,
+   "block_chars": 125,
+   "last_counts": {
+    "served": 5,
+    "missed_deadline": 2,
+    "late_discarded": 2
+   }
+  },
+  "250": {
+   "latency_ms": 10.28,
+   "block_chars": 125,
+   "last_counts": {
+    "served": 6,
+    "missed_deadline": 2,
+    "late_discarded": 2
+   }
+  },
+  "1000": {
+   "latency_ms": 10.43,
+   "block_chars": 125,
+   "last_counts": {
+    "served": 7,
+    "missed_deadline": 2,
+    "late_discarded": 2
+   }
+  },
+  "3000": {
+   "latency_ms": 10.56,
+   "block_chars": 125,
+   "last_counts": {
+    "served": 8,
+    "missed_deadline": 2,
+    "late_discarded": 2
+   }
+  }
+ }
+}

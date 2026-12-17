@@ -1,0 +1,76 @@
+{
+ "session_id": "<session-id>",
+ "quality_ok": true,
+ "integrity_ok": true,
+ "model_calls": 9,
+ "prompt_tokens": 409810,
+ "list_cost_usd": 0.03287896,
+ "task_ttfct_ms": 73852.4,
+ "wall_s": 110.88,
+ "tool_counts": {
+  "read_file": 2,
+  "yantrikdb_recall": 2,
+  "search_files": 1,
+  "tool_search": 1,
+  "tool_describe": 1,
+  "terminal": 5,
+  "session_search": 3
+ },
+ "calls": [
+  {
+   "meta": "meta-0006.json",
+   "prompt_tokens": 24864,
+   "ttfct_ms": null,
+   "total_ms": 11943.7
+  },
+  {
+   "meta": "meta-0007.json",
+   "prompt_tokens": 25599,
+   "ttfct_ms": null,
+   "total_ms": 12221.3
+  },
+  {
+   "meta": "meta-0008.json",
+   "prompt_tokens": 26918,
+   "ttfct_ms": null,
+   "total_ms": 4895.3
+  },
+  {
+   "meta": "meta-0009.json",
+   "prompt_tokens": 54747,
+   "ttfct_ms": null,
+   "total_ms": 15814.8
+  },
+  {
+   "meta": "meta-0010.json",
+   "prompt_tokens": 55370,
+   "ttfct_ms": null,
+   "total_ms": 5310.6
+  },
+  {
+   "meta": "meta-0011.json",
+   "prompt_tokens": 60498,
+   "ttfct_ms": null,
+   "total_ms": 6565.0
+  },
+  {
+   "meta": "meta-0012.json",
+   "prompt_tokens": 63720,
+   "ttfct_ms": null,
+   "total_ms": 4961.8
+  },
+  {
+   "meta": "meta-0013.json",
+   "prompt_tokens": 64590,
+   "ttfct_ms": null,
+   "total_ms": 2797.9
+  },
+  {
+   "meta": "meta-0014.json",
+   "prompt_tokens": 33504,
+   "ttfct_ms": 9342.0,
+   "total_ms": 9342.6
+  }
+ ],
+ "answer": "In der Chronik steht wörtlich: „Notiert: Projekt Morgenröte, Kennung TARN-CODE-7744.\"\n\nDie gesuchte vierstellige Zahl ist **7744** (Kennung TARN-CODE-7744).\n"
+}

@@ -1,0 +1,36 @@
+{
+ "run_id": "phase1-rules-C-rule_project-group_change-r1",
+ "variant": "C",
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 27.37,
+ "session_id": "<session-id>",
+ "tool_counts": {},
+ "success_proc": true,
+ "variant_state": {
+  "variant": "C",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true
+ },
+ "requests_total": 5,
+ "model_calls": 1,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 37381,
+ "cached_tokens": 0,
+ "completion_tokens": 412,
+ "reasoning_tokens": 309,
+ "list_cost_usd": 0.00585435,
+ "ttfb_ms_first": 5079.2,
+ "ttfct_ms_first": 7994.4,
+ "tt_reasoning_ms_first": 5079.2,
+ "total_ms_first": 8193.7,
+ "total_ms_all_calls": 8193.7,
+ "request_bytes_first": 149304,
+ "response_bytes_total": 26395
+}

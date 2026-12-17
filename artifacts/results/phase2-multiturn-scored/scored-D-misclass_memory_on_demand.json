@@ -1,0 +1,47 @@
+{
+ "variant": "D",
+ "scenario": "misclass_memory_on_demand",
+ "turns": [
+  {
+   "turn": 1,
+   "run_id": "phase2-multiturn-scored-D-misclass_memory_on_demand-t1",
+   "rc": 0,
+   "wall_s": 57.91,
+   "model_calls": 9,
+   "prompt_tokens": 254317,
+   "cached_tokens": 218624,
+   "list_cost_usd": 0.01568564,
+   "tools_this_turn": {
+    "terminal": 6,
+    "search_files": 4,
+    "read_file": 2,
+    "lcm_grep": 1,
+    "lcm_recall": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 2,
+   "run_id": "phase2-multiturn-scored-D-misclass_memory_on_demand-t2",
+   "rc": 0,
+   "wall_s": 21.71,
+   "model_calls": 1,
+   "prompt_tokens": 37236,
+   "cached_tokens": 36864,
+   "list_cost_usd": 0.00050918,
+   "tools_this_turn": {},
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  }
+ ],
+ "all_quality_ok": true,
+ "total_cost_usd": 0.01619482,
+ "total_wall_s": 79.62,
+ "lease_events_file": "phase2-multiturn-scored-D-misclass_memory_on_demand-t2/lease-events.jsonl",
+ "session_ids": [
+  "<session-id>"
+ ]
+}

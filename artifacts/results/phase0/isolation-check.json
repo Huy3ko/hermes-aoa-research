@@ -1,0 +1,137 @@
+{
+ "time": "2026-12-15T21:41:42+0100",
+ "profile": "<AOA_LAB_ROOT>/profile-home",
+ "checks": [
+  {
+   "name": "profile isolated outside shared profiles root",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gateway standalone (no multiplexer sharing)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no gateway platforms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no mcp servers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no a2a agents/peers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no fallback providers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secret command disabled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no dashboard credentials",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "webapp disabled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "moa disabled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "local_runtime disabled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "wake_word disabled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "banned plugins not enabled",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no lab-mail skill config",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hermes-memory-store path isolated",
+   "ok": true,
+   "detail": "<AOA_LAB_ROOT>/profile-home/memory-store.db"
+  },
+  {
+   "name": "no production DB paths in config",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no messaging/account env keys",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "env allowlist exact",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "lab DB paths inside profile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "API server disabled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lab artifact exists: hermes-agent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lab artifact exists: runtime/venv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lab artifact exists: runtime/python",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lab artifact exists: scripts/capture_proxy.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lab artifact exists: scripts/hermes-lab",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "production config untouched timestamp (informational)",
+   "ok": true,
+   "detail": "2026-12-15 20:54:50"
+  }
+ ],
+ "ok": true
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "order": 1,
+  "task": "p5_engineering_rootcause_handoff_review",
+  "arm": "delegated_handoff_review",
+  "repeat": 1,
+  "run_id": "phase5-review-pilot-delegated_handoff_review-p5_engineering_rootcause_handoff_review-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 7
+  },
+  "wall_s": 289.28,
+  "timeout": false,
+  "model_calls": 14,
+  "prompt_tokens": 190021,
+  "cached_tokens": 114304,
+  "list_cost_usd": 0.01969546,
+  "parent_model_calls": 5,
+  "parent_prompt_tokens": 134309,
+  "parent_cached_tokens": 79488,
+  "parent_list_cost_usd": 0.01151141,
+  "child_model_calls": 9,
+  "child_prompt_tokens": 55712,
+  "child_cached_tokens": 34816,
+  "child_list_cost_usd": 0.00818405,
+  "agent_role_counts": {
+   "probe": 9,
+   "parent": 5,
+   "child": 9
+  },
+  "task_ttfct_ms": 40714.3,
+  "tool_counts": {
+   "read_file": 7,
+   "search_files": 2
+  },
+  "max_spawn_depth": 1
+ },
+ {
+  "order": 2,
+  "task": "p5_research_parallel_handoff_review",
+  "arm": "delegated_handoff_review",
+  "repeat": 1,
+  "run_id": "phase5-review-pilot-delegated_handoff_review-p5_research_parallel_handoff_review-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 8
+  },
+  "wall_s": 178.02,
+  "timeout": false,
+  "model_calls": 14,
+  "prompt_tokens": 165286,
+  "cached_tokens": 100352,
+  "list_cost_usd": 0.01978696,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 105972,
+  "parent_cached_tokens": 73472,
+  "parent_list_cost_usd": 0.00848361,
+  "child_model_calls": 10,
+  "child_prompt_tokens": 59314,
+  "child_cached_tokens": 26880,
+  "child_list_cost_usd": 0.01130335,
+  "agent_role_counts": {
+   "probe": 10,
+   "parent": 4,
+   "child": 10
+  },
+  "task_ttfct_ms": 32042.9,
+  "tool_counts": {
+   "read_file": 12
+  },
+  "max_spawn_depth": 1
+ }
+]

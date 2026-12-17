@@ -1,0 +1,38 @@
+[
+ {
+  "turn": 1,
+  "run_id": "phase2-multiturn-D-switch-eng-research-t1",
+  "session_id": "<session-id>",
+  "rc": 0,
+  "wall_s": 34.27,
+  "model_calls": 3,
+  "prompt_tokens": 58268,
+  "cached_tokens": 37120,
+  "list_cost_usd": 0.00399456,
+  "ttfb_ms_first": 3969.5,
+  "ttfct_ms_first": null,
+  "tool_counts": {
+   "read_file": 1,
+   "search_files": 3
+  },
+  "request_bytes_first": 68926
+ },
+ {
+  "turn": 2,
+  "run_id": "phase2-multiturn-D-switch-eng-research-t2",
+  "session_id": "<session-id>",
+  "rc": 0,
+  "wall_s": 22.81,
+  "model_calls": 2,
+  "prompt_tokens": 43885,
+  "cached_tokens": 27904,
+  "list_cost_usd": 0.00266206,
+  "ttfb_ms_first": 1704.5,
+  "ttfct_ms_first": null,
+  "tool_counts": {
+   "read_file": 2,
+   "search_files": 3
+  },
+  "request_bytes_first": 86458
+ }
+]

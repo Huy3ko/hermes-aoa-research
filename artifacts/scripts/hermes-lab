@@ -1,0 +1,36 @@
+#!/bin/sh
+# Isolated Hermes Adaptive Lab launcher: copied code/venv/python, isolated profile,
+# clean environment (no inherited Hermes/session/messaging/provider secrets).
+LAB=<AOA_LAB_ROOT>
+PROFILE="${LAB_PROFILE_HOME:-<AOA_LAB_ROOT>/profile-home}"
+PY="$LAB/runtime/venv/bin/python"
+HOME_SAFE="<AOA_LAB_ROOT>/user-home"
+cd "$LAB/work" || exit 1
+exec env -i \
+  HOME="$HOME_SAFE" \
+  PATH="/usr/local/bin:/usr/bin:/bin:$HOME_SAFE/.local/bin" \
+  LANG="${LANG:-C.UTF-8}" \
+  TERM="${TERM:-dumb}" \
+  TZ="Europe/Berlin" \
+  HERMES_HOME="$PROFILE" \
+  HERMES_REAL_HOME="$HOME_SAFE" \
+  HERMES_SINGLE_QUERY_SESSION=1 \
+  LCM_DATABASE_PATH="$PROFILE/lcm-x.db" \
+  YANTRIKDB_DB_PATH="$PROFILE/yantrikdb-memory.db" \
+  LAB_RUN_ID="${LAB_RUN_ID:-$(date +%Y%m%d-%H%M%S)}" \
+  LAB_VARIANT="${LAB_VARIANT:-A}" \
+  LAB_HIDE_SKILL_INDEX="${LAB_HIDE_SKILL_INDEX:-0}" \
+  LAB_CACHE_NONCE="${LAB_CACHE_NONCE:-}" \
+  LAB_CAPABILITY_LEASE="${LAB_CAPABILITY_LEASE:-0}" \
+  LAB_CONTEXT_SELECTION="${LAB_CONTEXT_SELECTION:-0}" \
+  LAB_CONTEXT_SELECTOR_MODE="${LAB_CONTEXT_SELECTOR_MODE:-lexical}" \
+  LAB_MEMORY_POLICY="${LAB_MEMORY_POLICY:-0}" \
+  LAB_MEMORY_POLICY_MODE="${LAB_MEMORY_POLICY_MODE:-gate}" \
+  LAB_DELEGATION="${LAB_DELEGATION:-0}" \
+  LAB_CHILD_AOA="${LAB_CHILD_AOA:-0}" \
+  LAB_CHILD_MINIMAL_CONTEXT="${LAB_CHILD_MINIMAL_CONTEXT:-0}" \
+  LAB_NANOLIZE="${LAB_NANOLIZE:-0}" \
+  LAB_MEMORY_PROBE_THRESHOLD="${LAB_MEMORY_PROBE_THRESHOLD:-0.1}" \
+  TMPDIR="$LAB/work/tmp" \
+  PYTHONDONTWRITEBYTECODE=1 \
+  "$PY" -I -c 'import sys; sys.path.insert(0, "<AOA_LAB_ROOT>/hermes-agent"); sys.argv[0]="hermes"; from hermes_cli.main import main; raise SystemExit(main())' "$@"

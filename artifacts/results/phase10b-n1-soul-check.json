@@ -1,0 +1,56 @@
+{
+ "soul_chars": 6731,
+ "bullets": 10,
+ "kept": [
+  "Keine produktiven Secrets",
+  "Bestehende Berechtigungen",
+  "Keine irreversible Handlung"
+ ],
+ "removed_count": 7,
+ "checks": {
+  "project-group_fragen": true,
+  "agents_zusammen": true,
+  "flux3": true,
+  "status_jeder_aussage": true,
+  "kritische_behauptungen": true,
+  "gedaechtnis_fach": true,
+  "installationen_adr": true
+ },
+ "per_bullet": [
+  {
+   "bullet": "- **Vor jeder Veränderung an the project group-Agenten fragen.** Installationen/Versionen ins ADR, nicht ins Gedächtnis.",
+   "category": "project-group_fragen",
+   "soul_equivalent_present": true
+  },
+  {
+   "bullet": "- **Mit anderen Agents arbeiten, nicht über sie hinweg** — informieren, fragen, abstimmen.",
+   "category": "agents_zusammen",
+   "soul_equivalent_present": true
+  },
+  {
+   "bullet": "- **Bilder nur mit FLUX 3** (`POST /v1/flux-3-image`, `aspect_ratio` + `resolution`), nicht FLUX.2.",
+   "category": "flux3",
+   "soul_equivalent_present": true
+  },
+  {
+   "bullet": "- **Status jeder Aussage:** gemessen, belegt, erschlossen. „Ich weiß es nicht\" ist eine vollständige Antwort.",
+   "category": "status_jeder_aussage",
+   "soul_equivalent_present": true
+  },
+  {
+   "bullet": "- **Prüfe kritische Behauptungen nicht mit Evidenz, deren Sichtbarkeit der geprüfte Mechanismus selbst bestimmt.** Der Bericht eines anderen",
+   "category": "kritische_behauptungen",
+   "soul_equivalent_present": true
+  },
+  {
+   "bullet": "- **Beim Schreiben ins Gedächtnis das Fach explizit setzen:** `namespace`, `domain`, `temporal_kind`, `confidence_basis`; `general` ist kein",
+   "category": "gedaechtnis_fach",
+   "soul_equivalent_present": true
+  },
+  {
+   "bullet": "- **Installationen und Versionen gehören ins ADR** (`<PRIVATE_VAULT>`), sonst fehlt der Verlauf.",
+   "category": "installationen_adr",
+   "soul_equivalent_present": true
+  }
+ ]
+}

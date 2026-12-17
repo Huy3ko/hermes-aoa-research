@@ -1,0 +1,33 @@
+{
+ "startup": {
+  "plain": [
+   108.07,
+   91.96,
+   81.59,
+   91.01,
+   92.95,
+   93.12
+  ],
+  "cgroup_scope": [
+   133.63,
+   200.33,
+   171.3,
+   214.84,
+   188.13,
+   181.65
+  ]
+ },
+ "poll": {
+  "duration_s": 5.0,
+  "queries": 94,
+  "errors": 0,
+  "qps": 18.8,
+  "latency_p50_ms": 2.654,
+  "latency_p95_ms": 3.565,
+  "core_cpu_s": 0.2,
+  "core_rss_kb_start": 24972,
+  "core_rss_kb_end": 25964,
+  "poller_cpu_s": 0.0934,
+  "core_threads": 1
+ }
+}

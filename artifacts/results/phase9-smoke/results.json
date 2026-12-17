@@ -1,0 +1,32 @@
+[
+ {
+  "order": 1,
+  "task": "simple_daily",
+  "arm": "B",
+  "repeat": 1,
+  "run_id": "phase9-smoke-B-simple_daily-r1",
+  "nano": true,
+  "variant": "A",
+  "success": true,
+  "rc": 0,
+  "timeout": false,
+  "quality_ok": true,
+  "quality_missing": [],
+  "wall_s": 25.62,
+  "task_ttfct_ms": 6500.3,
+  "model_calls": 1,
+  "prompt_tokens": 55828,
+  "cached_tokens": 0,
+  "completion_tokens": 229,
+  "list_cost_usd": 0.0170232,
+  "tool_counts": {},
+  "tool_profile": {
+   "tool_msgs": 0,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "max_consecutive_same_tool": 0,
+   "policy_blocked": 0,
+   "assistant_turns": 1
+  }
+ }
+]

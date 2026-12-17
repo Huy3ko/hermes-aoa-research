@@ -1,0 +1,1168 @@
+[
+ {
+  "order": 1,
+  "arm": "D_safe",
+  "scenario": "mt_topic_switch_continuity",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-D_safe-mt_topic_switch_continuity-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": false,
+    "quality_missing": [
+     "4243",
+     "ANY:(?i)single-query|fallback|status"
+    ],
+    "wall_s": 19.94,
+    "model_calls": 2,
+    "prompt_tokens": 34628,
+    "cached_tokens": 17152,
+    "list_cost_usd": 0.00276706,
+    "tool_counts": {
+     "read_file": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-D_safe-mt_topic_switch_continuity-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 23.36,
+    "model_calls": 3,
+    "prompt_tokens": 54118,
+    "cached_tokens": 35840,
+    "list_cost_usd": 0.00321462,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-D_safe-mt_topic_switch_continuity-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 17.08,
+    "model_calls": 1,
+    "prompt_tokens": 18880,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0028812,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 4,
+    "run_id": "phase10c-multiturn-D_safe-mt_topic_switch_continuity-t4",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 16.49,
+    "model_calls": 1,
+    "prompt_tokens": 19031,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00287265,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 5,
+    "run_id": "phase10c-multiturn-D_safe-mt_topic_switch_continuity-t5",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 18.45,
+    "model_calls": 1,
+    "prompt_tokens": 20045,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00309255,
+    "tool_counts": {
+     "read_file": 4
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 4,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 4
+  },
+  "all_success": true,
+  "all_quality": false,
+  "cost_sum": 0.014828,
+  "turns_ok": 4,
+  "turn_total": 5
+ },
+ {
+  "order": 2,
+  "arm": "D_safe",
+  "scenario": "mt_interruption_resume",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-D_safe-mt_interruption_resume-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 37.4,
+    "model_calls": 2,
+    "prompt_tokens": 35042,
+    "cached_tokens": 17408,
+    "list_cost_usd": 0.00316472,
+    "tool_counts": {
+     "read_file": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-D_safe-mt_interruption_resume-t2",
+    "session_id": "<session-id>",
+    "same_session": false,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 28.39,
+    "model_calls": 1,
+    "prompt_tokens": 18455,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00293985,
+    "tool_counts": {}
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-D_safe-mt_interruption_resume-t3",
+    "session_id": "<session-id>",
+    "same_session": false,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 25.92,
+    "model_calls": 3,
+    "prompt_tokens": 62467,
+    "cached_tokens": 41088,
+    "list_cost_usd": 0.00382391,
+    "tool_counts": {}
+   }
+  ],
+  "gap": {
+   "run_id": "phase10c-multiturn-D_safe-mt_interruption_resume-gap",
+   "session_id": "<session-id>",
+   "separate_from_main": true,
+   "success": true,
+   "wall_s": 28.29
+  },
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 4,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 2
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.009928,
+  "turns_ok": 3,
+  "turn_total": 3
+ },
+ {
+  "order": 3,
+  "arm": "C_full",
+  "scenario": "mt_topic_switch_continuity",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-C_full-mt_topic_switch_continuity-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 24.26,
+    "model_calls": 2,
+    "prompt_tokens": 36904,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0056616,
+    "tool_counts": {
+     "read_file": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-C_full-mt_topic_switch_continuity-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 30.24,
+    "model_calls": 3,
+    "prompt_tokens": 58653,
+    "cached_tokens": 38656,
+    "list_cost_usd": 0.00357152,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-C_full-mt_topic_switch_continuity-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 18.7,
+    "model_calls": 1,
+    "prompt_tokens": 20559,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00313665,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 4,
+    "run_id": "phase10c-multiturn-C_full-mt_topic_switch_continuity-t4",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 18.6,
+    "model_calls": 1,
+    "prompt_tokens": 20370,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0031521,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 5,
+    "run_id": "phase10c-multiturn-C_full-mt_topic_switch_continuity-t5",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 33.27,
+    "model_calls": 2,
+    "prompt_tokens": 45247,
+    "cached_tokens": 21504,
+    "list_cost_usd": 0.00380596,
+    "tool_counts": {
+     "read_file": 4,
+     "yantrikdb_recall": 1
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 5,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 4
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.019328,
+  "turns_ok": 5,
+  "turn_total": 5
+ },
+ {
+  "order": 4,
+  "arm": "C_full",
+  "scenario": "mt_correction_recovery",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-C_full-mt_correction_recovery-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 33.98,
+    "model_calls": 4,
+    "prompt_tokens": 76330,
+    "cached_tokens": 56576,
+    "list_cost_usd": 0.00353063,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-C_full-mt_correction_recovery-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 21.78,
+    "model_calls": 2,
+    "prompt_tokens": 40171,
+    "cached_tokens": 19840,
+    "list_cost_usd": 0.00332937,
+    "tool_counts": {
+     "read_file": 4,
+     "terminal": 1
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-C_full-mt_correction_recovery-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 22.04,
+    "model_calls": 1,
+    "prompt_tokens": 20542,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0031701,
+    "tool_counts": {
+     "read_file": 4,
+     "terminal": 1
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 5,
+   "tool_errors": 2,
+   "tool_error_names": {
+    "read_file": 1,
+    "terminal": 1
+   },
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 4
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.01003,
+  "turns_ok": 3,
+  "turn_total": 3
+ },
+ {
+  "order": 5,
+  "arm": "D_safe",
+  "scenario": "mt_correction_recovery",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-D_safe-mt_correction_recovery-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 31.74,
+    "model_calls": 4,
+    "prompt_tokens": 73801,
+    "cached_tokens": 54272,
+    "list_cost_usd": 0.00357337,
+    "tool_counts": {
+     "read_file": 3,
+     "search_files": 2
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-D_safe-mt_correction_recovery-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 20.16,
+    "model_calls": 2,
+    "prompt_tokens": 40679,
+    "cached_tokens": 20224,
+    "list_cost_usd": 0.00330472,
+    "tool_counts": {
+     "read_file": 4,
+     "search_files": 2
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-D_safe-mt_correction_recovery-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 17.25,
+    "model_calls": 1,
+    "prompt_tokens": 20732,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0031746,
+    "tool_counts": {
+     "read_file": 4,
+     "search_files": 2
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 6,
+   "tool_errors": 1,
+   "tool_error_names": {
+    "read_file": 1
+   },
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 2
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.010053,
+  "turns_ok": 3,
+  "turn_total": 3
+ },
+ {
+  "order": 6,
+  "arm": "A_ref",
+  "scenario": "mt_correction_recovery",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-A_ref-mt_correction_recovery-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 42.46,
+    "model_calls": 4,
+    "prompt_tokens": 252844,
+    "cached_tokens": 188928,
+    "list_cost_usd": 0.01059579,
+    "tool_counts": {
+     "read_file": 4
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-A_ref-mt_correction_recovery-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 26.88,
+    "model_calls": 2,
+    "prompt_tokens": 129370,
+    "cached_tokens": 64512,
+    "list_cost_usd": 0.01005544,
+    "tool_counts": {
+     "read_file": 5
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-A_ref-mt_correction_recovery-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 24.06,
+    "model_calls": 1,
+    "prompt_tokens": 65557,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00991815,
+    "tool_counts": {
+     "read_file": 5
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 5,
+   "tool_errors": 1,
+   "tool_error_names": {
+    "read_file": 1
+   },
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 5
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.030569,
+  "turns_ok": 3,
+  "turn_total": 3
+ },
+ {
+  "order": 7,
+  "arm": "A_ref",
+  "scenario": "mt_interruption_resume",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-A_ref-mt_interruption_resume-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 29.67,
+    "model_calls": 2,
+    "prompt_tokens": 126063,
+    "cached_tokens": 62720,
+    "list_cost_usd": 0.00994941,
+    "tool_counts": {
+     "read_file": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-A_ref-mt_interruption_resume-t2",
+    "session_id": "<session-id>",
+    "same_session": false,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 27.82,
+    "model_calls": 2,
+    "prompt_tokens": 128615,
+    "cached_tokens": 64000,
+    "list_cost_usd": 0.01006425,
+    "tool_counts": {}
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-A_ref-mt_interruption_resume-t3",
+    "session_id": "<session-id>",
+    "same_session": false,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 24.4,
+    "model_calls": 2,
+    "prompt_tokens": 132079,
+    "cached_tokens": 65152,
+    "list_cost_usd": 0.01035391,
+    "tool_counts": {}
+   }
+  ],
+  "gap": {
+   "run_id": "phase10c-multiturn-A_ref-mt_interruption_resume-gap",
+   "session_id": "<session-id>",
+   "separate_from_main": true,
+   "success": true,
+   "wall_s": 20.2
+  },
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 3,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 2
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.030368,
+  "turns_ok": 3,
+  "turn_total": 3
+ },
+ {
+  "order": 8,
+  "arm": "A_ref",
+  "scenario": "mt_topic_switch_continuity",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-A_ref-mt_topic_switch_continuity-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 29.32,
+    "model_calls": 2,
+    "prompt_tokens": 126014,
+    "cached_tokens": 62720,
+    "list_cost_usd": 0.00981126,
+    "tool_counts": {
+     "read_file": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-A_ref-mt_topic_switch_continuity-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 37.07,
+    "model_calls": 3,
+    "prompt_tokens": 192601,
+    "cached_tokens": 128000,
+    "list_cost_usd": 0.01055715,
+    "tool_counts": {
+     "read_file": 3,
+     "terminal": 1
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-A_ref-mt_topic_switch_continuity-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 23.03,
+    "model_calls": 1,
+    "prompt_tokens": 65764,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0099228,
+    "tool_counts": {
+     "read_file": 3,
+     "terminal": 1
+    }
+   },
+   {
+    "turn": 4,
+    "run_id": "phase10c-multiturn-A_ref-mt_topic_switch_continuity-t4",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 38.06,
+    "model_calls": 1,
+    "prompt_tokens": 66603,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.01005705,
+    "tool_counts": {
+     "read_file": 3,
+     "terminal": 1
+    }
+   },
+   {
+    "turn": 5,
+    "run_id": "phase10c-multiturn-A_ref-mt_topic_switch_continuity-t5",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 29.59,
+    "model_calls": 2,
+    "prompt_tokens": 137148,
+    "cached_tokens": 67456,
+    "list_cost_usd": 0.01076657,
+    "tool_counts": {
+     "read_file": 3,
+     "terminal": 1,
+     "yantrikdb_recall": 1
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 5,
+   "tool_errors": 1,
+   "tool_error_names": {
+    "terminal": 1
+   },
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 2
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.051115,
+  "turns_ok": 5,
+  "turn_total": 5
+ },
+ {
+  "order": 9,
+  "arm": "C_full",
+  "scenario": "mt_interruption_resume",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-C_full-mt_interruption_resume-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 24.69,
+    "model_calls": 2,
+    "prompt_tokens": 37933,
+    "cached_tokens": 18688,
+    "list_cost_usd": 0.00331301,
+    "tool_counts": {
+     "read_file": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-C_full-mt_interruption_resume-t2",
+    "session_id": "<session-id>",
+    "same_session": false,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 20.45,
+    "model_calls": 1,
+    "prompt_tokens": 19715,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00325965,
+    "tool_counts": {}
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-C_full-mt_interruption_resume-t3",
+    "session_id": "<session-id>",
+    "same_session": false,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 39.33,
+    "model_calls": 6,
+    "prompt_tokens": 139147,
+    "cached_tokens": 114688,
+    "list_cost_usd": 0.00494651,
+    "tool_counts": {}
+   }
+  ],
+  "gap": {
+   "run_id": "phase10c-multiturn-C_full-mt_interruption_resume-gap",
+   "session_id": "<session-id>",
+   "separate_from_main": true,
+   "success": true,
+   "wall_s": 18.08
+  },
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 6,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 3
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.011519,
+  "turns_ok": 3,
+  "turn_total": 3
+ },
+ {
+  "order": 10,
+  "arm": "C_full",
+  "scenario": "mt_parallel_threads",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-C_full-mt_parallel_threads-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 37.52,
+    "model_calls": 4,
+    "prompt_tokens": 79392,
+    "cached_tokens": 38656,
+    "list_cost_usd": 0.00708796,
+    "tool_counts": {
+     "read_file": 2,
+     "yantrikdb_recall": 2,
+     "yantrikdb_remember": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-C_full-mt_parallel_threads-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 20.52,
+    "model_calls": 3,
+    "prompt_tokens": 69065,
+    "cached_tokens": 45056,
+    "list_cost_usd": 0.00417692,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_recall": 3,
+     "yantrikdb_remember": 2
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-C_full-mt_parallel_threads-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 18.94,
+    "model_calls": 2,
+    "prompt_tokens": 50221,
+    "cached_tokens": 24064,
+    "list_cost_usd": 0.00408634,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_recall": 4,
+     "yantrikdb_remember": 2
+    }
+   },
+   {
+    "turn": 4,
+    "run_id": "phase10c-multiturn-C_full-mt_parallel_threads-t4",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 17.92,
+    "model_calls": 1,
+    "prompt_tokens": 26289,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00406275,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_recall": 4,
+     "yantrikdb_remember": 2
+    }
+   },
+   {
+    "turn": 5,
+    "run_id": "phase10c-multiturn-C_full-mt_parallel_threads-t5",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 16.3,
+    "model_calls": 1,
+    "prompt_tokens": 26578,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0040011,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_recall": 4,
+     "yantrikdb_remember": 2
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 9,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 2
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.023415,
+  "turns_ok": 5,
+  "turn_total": 5
+ },
+ {
+  "order": 11,
+  "arm": "D_safe",
+  "scenario": "mt_parallel_threads",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-D_safe-mt_parallel_threads-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 52.92,
+    "model_calls": 4,
+    "prompt_tokens": 73641,
+    "cached_tokens": 53376,
+    "list_cost_usd": 0.00402368,
+    "tool_counts": {
+     "read_file": 2,
+     "yantrikdb_remember": 2,
+     "yantrikdb_recall": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-D_safe-mt_parallel_threads-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 33.8,
+    "model_calls": 4,
+    "prompt_tokens": 86182,
+    "cached_tokens": 62720,
+    "list_cost_usd": 0.00436506,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_remember": 4,
+     "yantrikdb_recall": 2
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-D_safe-mt_parallel_threads-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 39.99,
+    "model_calls": 4,
+    "prompt_tokens": 109079,
+    "cached_tokens": 78336,
+    "list_cost_usd": 0.00545845,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_remember": 4,
+     "yantrikdb_recall": 5
+    }
+   },
+   {
+    "turn": 4,
+    "run_id": "phase10c-multiturn-D_safe-mt_parallel_threads-t4",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 21.34,
+    "model_calls": 2,
+    "prompt_tokens": 64164,
+    "cached_tokens": 30976,
+    "list_cost_usd": 0.00522293,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_remember": 4,
+     "yantrikdb_recall": 6
+    }
+   },
+   {
+    "turn": 5,
+    "run_id": "phase10c-multiturn-D_safe-mt_parallel_threads-t5",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 20.06,
+    "model_calls": 1,
+    "prompt_tokens": 33389,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.00502275,
+    "tool_counts": {
+     "read_file": 3,
+     "yantrikdb_remember": 4,
+     "yantrikdb_recall": 6
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 13,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 5
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.024093,
+  "turns_ok": 5,
+  "turn_total": 5
+ },
+ {
+  "order": 12,
+  "arm": "A_ref",
+  "scenario": "mt_parallel_threads",
+  "steps": [
+   {
+    "turn": 1,
+    "run_id": "phase10c-multiturn-A_ref-mt_parallel_threads-t1",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 30.56,
+    "model_calls": 4,
+    "prompt_tokens": 253127,
+    "cached_tokens": 188928,
+    "list_cost_usd": 0.01063284,
+    "tool_counts": {
+     "read_file": 1,
+     "yantrikdb_remember": 1,
+     "yantrikdb_recall": 1
+    }
+   },
+   {
+    "turn": 2,
+    "run_id": "phase10c-multiturn-A_ref-mt_parallel_threads-t2",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 25.5,
+    "model_calls": 3,
+    "prompt_tokens": 196276,
+    "cached_tokens": 130560,
+    "list_cost_usd": 0.01053888,
+    "tool_counts": {
+     "read_file": 2,
+     "yantrikdb_remember": 2,
+     "yantrikdb_recall": 1
+    }
+   },
+   {
+    "turn": 3,
+    "run_id": "phase10c-multiturn-A_ref-mt_parallel_threads-t3",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 17.98,
+    "model_calls": 1,
+    "prompt_tokens": 66816,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.0100452,
+    "tool_counts": {
+     "read_file": 2,
+     "yantrikdb_remember": 2,
+     "yantrikdb_recall": 1
+    }
+   },
+   {
+    "turn": 4,
+    "run_id": "phase10c-multiturn-A_ref-mt_parallel_threads-t4",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 27.66,
+    "model_calls": 1,
+    "prompt_tokens": 67584,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.010149,
+    "tool_counts": {
+     "read_file": 2,
+     "yantrikdb_remember": 2,
+     "yantrikdb_recall": 1
+    }
+   },
+   {
+    "turn": 5,
+    "run_id": "phase10c-multiturn-A_ref-mt_parallel_threads-t5",
+    "session_id": "<session-id>",
+    "same_session": true,
+    "success": true,
+    "timeout": false,
+    "quality_ok": true,
+    "quality_missing": [],
+    "wall_s": 18.02,
+    "model_calls": 1,
+    "prompt_tokens": 68497,
+    "cached_tokens": 0,
+    "list_cost_usd": 0.01028895,
+    "tool_counts": {
+     "read_file": 2,
+     "yantrikdb_remember": 2,
+     "yantrikdb_recall": 1
+    }
+   }
+  ],
+  "session_id": "<session-id>",
+  "tool_profile": {
+   "tool_msgs": 5,
+   "tool_errors": 0,
+   "tool_error_names": {},
+   "policy_blocked": 0,
+   "max_consecutive_same_tool": 1
+  },
+  "all_success": true,
+  "all_quality": true,
+  "cost_sum": 0.051655,
+  "turns_ok": 5,
+  "turn_total": 5
+ }
+]

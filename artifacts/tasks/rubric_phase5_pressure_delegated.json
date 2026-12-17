@@ -1,0 +1,32 @@
+{
+ "p5_pressure_risk_matrix": {
+  "required_all": [
+   "R-07",
+   "note_11.md",
+   "note_29.md",
+   "note_44.md",
+   "18",
+   "1.5"
+  ],
+  "required_any": [
+   "(?i)tabelle|datei|schwere"
+  ],
+  "min_chars": 600,
+  "max_score": 6
+ },
+ "p5_pressure_risk_matrix_delegated": {
+  "required_all": [
+   "R-07",
+   "note_11.md",
+   "note_29.md",
+   "note_44.md",
+   "18",
+   "1.5"
+  ],
+  "required_any": [
+   "(?i)tabelle|datei|schwere"
+  ],
+  "min_chars": 600,
+  "max_score": 6
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "run_id": "phase2-multiturn-scored-D-misclass_memory_on_demand-t1",
+ "variant": "D",
+ "cache_nonce": "D-misclass_memory_on_demand",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 57.91,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "terminal": 6,
+  "search_files": 4,
+  "read_file": 2,
+  "lcm_grep": 1,
+  "lcm_recall": 1
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "D",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": true,
+  "defer_count": 47
+ },
+ "requests_total": 13,
+ "model_calls": 9,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 254317,
+ "cached_tokens": 218624,
+ "completion_tokens": 3055,
+ "reasoning_tokens": 1358,
+ "list_cost_usd": 0.01568564,
+ "ttfb_ms_first": 2990.0,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 2990.0,
+ "total_ms_first": 2990.6,
+ "total_ms_all_calls": 32745.3,
+ "request_bytes_first": 68834,
+ "response_bytes_total": 46026
+}

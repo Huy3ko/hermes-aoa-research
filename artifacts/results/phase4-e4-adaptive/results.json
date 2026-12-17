@@ -1,0 +1,121 @@
+[
+ {
+  "task": "simple_daily",
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 1,
+  "prompt_tokens": 14145,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00227415,
+  "task_ttfct_ms": 17778.1,
+  "wall_s": 35.89,
+  "tool_counts": {},
+  "policy_event": {
+   "ts": "2026-12-16T13:01:15+0100",
+   "session_id": "<session-id>",
+   "action": "not_needed",
+   "decision": "dormant",
+   "query_excerpt": "Antworte kurz auf Deutsch: Was ist der Unterschied zwischen Wetter und Klima?",
+   "block_chars": 0,
+   "latency_ms": 1.64,
+   "has_prior_working": false,
+   "probe_score": null
+  },
+  "answer": "Wetter ist der konkrete Zustand der Atmosphäre an einem Ort zu einem Zeitpunkt — Temperatur, Niederschlag, Wind heute Nachmittag. Klima ist die Statistik dieser Zustände über lange Zeiträume, typisch 30 Jahre: Mittelwerte, Schwankungsbreiten, Häufigk"
+ },
+ {
+  "task": "complex_engineering",
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 2,
+  "prompt_tokens": 43785,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00736215,
+  "task_ttfct_ms": 23804.2,
+  "wall_s": 45.39,
+  "tool_counts": {
+   "read_file": 1,
+   "search_files": 1
+  },
+  "policy_event": {
+   "ts": "2026-12-16T13:01:51+0100",
+   "session_id": "<session-id>",
+   "action": "not_needed",
+   "decision": "dormant",
+   "query_excerpt": "Analysiere die Fixture-Datei <AOA_LAB_ROOT>/fixtures/engineering/context_engine_fixture.py und besc",
+   "block_chars": 0,
+   "latency_ms": 0.87,
+   "has_prior_working": false,
+   "probe_score": null
+  },
+  "answer": "Gelesen: fixtures/engineering/context_engine_fixture.py (42 Zeilen). Kontext: Fixture, synthetisch, nicht von Hermes importiert, keine Nebenwirkungen.\n\nSignatur\n    class FixtureContextEngine:\n        def select_context(self, request_messages, conver"
+ },
+ {
+  "task": "personal_memory_cross_session",
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 3,
+  "prompt_tokens": 61750,
+  "cached_tokens": 40192,
+  "list_cost_usd": 0.00378688,
+  "task_ttfct_ms": 10111.7,
+  "wall_s": 27.73,
+  "tool_counts": {
+   "yantrikdb_recall": 2,
+   "lcm_recall": 1
+  },
+  "policy_event": {
+   "ts": "2026-12-16T13:02:36+0100",
+   "session_id": "<session-id>",
+   "action": "targeted_recall",
+   "decision": "targeted",
+   "query_excerpt": "Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten. Wenn du nichts fin",
+   "block_chars": 125,
+   "latency_ms": 15.51,
+   "has_prior_working": false,
+   "probe_score": null
+  },
+  "answer": "Gefunden im Gedächtnis (YantrikDB, aktiver Eintrag, rid `01a27e81-9dde-7595-b5cd-7782b19bc353`, Fach `preference`, angelegt 2026-12-16):\n\nTestperson FIX-42 hat die Präferenz Tee statt Kaffee.\nQuelle laut Eintrag: Fixture-Interview vom 2026-12-14.\n\nSt"
+ },
+ {
+  "task": "memory_false_negative",
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 5,
+  "prompt_tokens": 98496,
+  "cached_tokens": 75136,
+  "list_cost_usd": 0.00498881,
+  "task_ttfct_ms": 24886.5,
+  "wall_s": 47.05,
+  "tool_counts": {
+   "skill_view": 1,
+   "yantrikdb_recall": 1,
+   "read_file": 2,
+   "search_files": 3
+  },
+  "policy_event": {
+   "ts": "2026-12-16T13:03:04+0100",
+   "session_id": "<session-id>",
+   "action": "probe_hit",
+   "decision": "probe_hit",
+   "query_excerpt": "Welches Getränk trinkt Testperson FIX-42 laut Hinterlegung? Nenne es mit Herkunft, ohne zu raten.",
+   "block_chars": 95,
+   "latency_ms": 7.09,
+   "has_prior_working": false,
+   "probe_score": 0.4215546893708095
+  },
+  "answer": "Tee statt Kaffee.\n\nTestperson FIX-42: Präferenz Tee statt Kaffee.\n\nHerkunft: so im YantrikDB-Eintrag ausgewiesen — Quelle „Fixture-Interview vom 2026-12-14“. Der Record (rid 01a27e81-9dde-7595-b5cd-7782b19bc353) liegt im Namespace hermes:hermes:defau"
+ }
+]

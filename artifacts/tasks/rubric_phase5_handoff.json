@@ -1,0 +1,157 @@
+{
+ "p5_research_reconcile": {
+  "required_all": [
+   "47",
+   "B-77",
+   "note_0[18]|2026-12-02",
+   "31",
+   "42"
+  ],
+  "required_any": [
+   "(?i)überholt|veraltet|ersetzt|abgelöst|nicht mehr"
+  ],
+  "min_chars": 160,
+  "max_score": 6
+ },
+ "p5_research_parallel": {
+  "required_all": [
+   "240",
+   "90",
+   "7",
+   "30",
+   "source_09",
+   "source_11",
+   "source_12"
+  ],
+  "required_any": [
+   "(?i)überholt|veraltet|ersetzt|abgelehnt|nicht freigegeben|vorläufig"
+  ],
+  "min_chars": 220,
+  "max_score": 8
+ },
+ "p5_engineering_rootcause": {
+  "required_all": [
+   "scope_version",
+   "CacheKey",
+   "router.py",
+   "resolve_limit"
+  ],
+  "required_any": [
+   "cache\\.py|CacheKey",
+   "(?i)cache|schlüssel"
+  ],
+  "required_any_2": [
+   "(?i)hinzufügen|aufnehmen|ergänzen|einbeziehen|version im schlüssel|invalidieren|prüfen"
+  ],
+  "min_chars": 180,
+  "max_score": 7
+ },
+ "p5_pipeline_dependency": {
+  "required_all": [
+   "config_loader.py",
+   "report_format",
+   "report_mode",
+   "parser.py"
+  ],
+  "required_any": [
+   "(?i)detaill?ed|summary",
+   "(?i)summary.*leer|leer.*summary|0"
+  ],
+  "required_any_2": [
+   "(?i)schlüssel|key|lesen|korrigieren|ersetzen|ändern"
+  ],
+  "min_chars": 180,
+  "max_score": 7
+ },
+ "p5_conflict_provenance": {
+  "required_all": [
+   "max_parallel",
+   "2",
+   "5",
+   "(?i)community",
+   "(?i)maintainer|report|messung"
+  ],
+  "required_any": [
+   "(?i)unbelegt|nicht verifiziert|nicht belegt|unverified|nicht geprüft"
+  ],
+  "required_any_2": [
+   "(?i)primärquelle|nachmessen|verifizieren|prüfen|messen|empfehlung"
+  ],
+  "min_chars": 160,
+  "max_score": 6
+ },
+ "p5_simple_control": {
+  "required_all": [
+   "42",
+   "(?i)note\\.md"
+  ],
+  "min_chars": 20,
+  "max_score": 2
+ },
+ "p5_research_parallel_handoff": {
+  "required_all": [
+   "240",
+   "90",
+   "7",
+   "30",
+   "source_09",
+   "source_11",
+   "source_12"
+  ],
+  "required_any": [
+   "(?i)überholt|veraltet|ersetzt|abgelehnt|nicht freigegeben|vorläufig"
+  ],
+  "min_chars": 220,
+  "max_score": 8
+ },
+ "p5_engineering_rootcause_handoff": {
+  "required_all": [
+   "scope_version",
+   "CacheKey",
+   "router.py",
+   "resolve_limit"
+  ],
+  "required_any": [
+   "cache\\.py|CacheKey",
+   "(?i)cache|schlüssel"
+  ],
+  "required_any_2": [
+   "(?i)hinzufügen|aufnehmen|ergänzen|einbeziehen|version im schlüssel|invalidieren|prüfen"
+  ],
+  "min_chars": 180,
+  "max_score": 7
+ },
+ "p5_research_parallel_handoff_review": {
+  "required_all": [
+   "240",
+   "90",
+   "7",
+   "30",
+   "source_09",
+   "source_11",
+   "source_12"
+  ],
+  "required_any": [
+   "(?i)überholt|veraltet|ersetzt|abgelehnt|nicht freigegeben|vorläufig"
+  ],
+  "min_chars": 220,
+  "max_score": 8
+ },
+ "p5_engineering_rootcause_handoff_review": {
+  "required_all": [
+   "scope_version",
+   "CacheKey",
+   "router.py",
+   "resolve_limit"
+  ],
+  "required_any": [
+   "cache\\.py|CacheKey",
+   "(?i)cache|schlüssel"
+  ],
+  "required_any_2": [
+   "(?i)hinzufügen|aufnehmen|ergänzen|einbeziehen|version im schlüssel|invalidieren|prüfen"
+  ],
+  "min_chars": 180,
+  "max_score": 7
+ }
+}

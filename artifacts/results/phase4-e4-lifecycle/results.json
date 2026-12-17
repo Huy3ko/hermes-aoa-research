@@ -1,0 +1,157 @@
+{
+ "turns": [
+  {
+   "turn": "t1_targeted",
+   "session_id": "<session-id>",
+   "quality_ok": true,
+   "model_calls": 3,
+   "prompt_tokens": 122581,
+   "list_cost_usd": 0.00904129,
+   "task_ttfct_ms": 18380.4,
+   "wall_s": 41.57,
+   "tool_counts": {
+    "skill_view": 2,
+    "skills_list": 1,
+    "yantrikdb_recall": 1,
+    "lcm_grep": 1
+   },
+   "policy_event": {
+    "ts": "2026-12-16T12:17:25+0100",
+    "session_id": "<session-id>",
+    "action": "targeted_recall",
+    "decision": "targeted",
+    "query_excerpt": "Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten.",
+    "block_chars": 125,
+    "latency_ms": 12.85,
+    "has_prior_working": false,
+    "probe_score": null
+   },
+   "policy_event_count": 1,
+   "answer": "Aus dem Gedächtnis abgerufen (YantrikDB, Namespace `hermes:hermes:default`, Domain `preference`, Status aktiv):\n\n- Inhalt: Testperson FIX-42 hat die Präferenz Tee statt Kaffee.\n- Quelle laut Eintrag: Fixture-Interview vom 2026-12-14.\n- rid: `01a27e81-9dde-7595-b5cd-7782b19bc353`, angelegt 2026-12-16T10:59:13Z, importance 0.7.\n- Abruf: genau ein Tre"
+  },
+  {
+   "turn": "t2_reuse",
+   "session_id": "<session-id>",
+   "quality_ok": true,
+   "model_calls": 2,
+   "prompt_tokens": 107861,
+   "list_cost_usd": 0.00871306,
+   "task_ttfct_ms": 9013.7,
+   "wall_s": 28.75,
+   "tool_counts": {
+    "skill_view": 2,
+    "skills_list": 1,
+    "yantrikdb_recall": 2,
+    "lcm_grep": 1
+   },
+   "policy_event": {
+    "ts": "2026-12-16T12:18:04+0100",
+    "session_id": "<session-id>",
+    "action": "working_reuse",
+    "decision": "working",
+    "query_excerpt": "Bleibe bei der Aufgabe und bestätige die Antwort von vorhin noch einmal.",
+    "block_chars": 125,
+    "latency_ms": 1.31,
+    "has_prior_working": true,
+    "probe_score": null
+   },
+   "policy_event_count": 2,
+   "answer": "Bestätigt. Der erneute Abruf liefert denselben aktiven Eintrag:\n\n- Testperson FIX-42 hat die Präferenz Tee statt Kaffee.\n- Quelle laut Eintrag: Fixture-Interview vom 2026-12-14.\n- rid: `01a27e81-9dde-7595-b5cd-7782b19bc353`, Domain `preference`, Namespace `hermes:hermes:default`, Status aktiv.\n\nDer zweite Treffer dieses Abrufs ist nur die gespeiche"
+  },
+  {
+   "turn": "t3_correction",
+   "session_id": "<session-id>",
+   "quality_ok": true,
+   "model_calls": 3,
+   "prompt_tokens": 170882,
+   "list_cost_usd": 0.01033806,
+   "task_ttfct_ms": 23805.9,
+   "wall_s": 44.22,
+   "tool_counts": {
+    "skill_view": 2,
+    "skills_list": 1,
+    "yantrikdb_recall": 3,
+    "lcm_grep": 1,
+    "yantrikdb_remember": 1,
+    "yantrikdb_links": 1
+   },
+   "policy_event": {
+    "ts": "2026-12-16T12:18:33+0100",
+    "session_id": "<session-id>",
+    "action": "targeted_recall",
+    "decision": "targeted",
+    "query_excerpt": "Korrektur: Testperson FIX-42 bevorzugt jetzt Kakao statt Tee. Bestätige die Korrektur kurz.",
+    "block_chars": 392,
+    "latency_ms": 13.21,
+    "has_prior_working": true,
+    "probe_score": null
+   },
+   "policy_event_count": 3,
+   "answer": "Bestätigt und im Gedächtnis korrigiert:\n\n- Testperson FIX-42 bevorzugt jetzt Kakao statt Tee. Quelle: deine Korrektur vom 2026-12-16.\n- Neuer Eintrag: `01a27e93-9b1c-7f1a-9d97-d8c26256263c` (Domain `preference`, aktiv).\n- Die frühere Präferenz (Tee statt Kaffee, `01a27e81-…`, Fixture-Interview 2026-12-14) ist per `supersedes` überholt und wird nich"
+  },
+  {
+   "turn": "t4_release",
+   "session_id": "<session-id>",
+   "quality_ok": true,
+   "model_calls": 1,
+   "prompt_tokens": 53863,
+   "list_cost_usd": 0.00812685,
+   "task_ttfct_ms": 3092.3,
+   "wall_s": 22.49,
+   "tool_counts": {
+    "skill_view": 2,
+    "skills_list": 1,
+    "yantrikdb_recall": 3,
+    "lcm_grep": 1,
+    "yantrikdb_remember": 1,
+    "yantrikdb_links": 1
+   },
+   "policy_event": {
+    "ts": "2026-12-16T12:19:17+0100",
+    "session_id": "<session-id>",
+    "action": "released",
+    "decision": "release",
+    "query_excerpt": "Danke, die Aufgabe ist abgeschlossen.",
+    "block_chars": 0,
+    "latency_ms": 0.71,
+    "has_prior_working": true,
+    "probe_score": null
+   },
+   "policy_event_count": 4,
+   "answer": "Gern. Stand im Gedächtnis: FIX-42 bevorzugt Kakao statt Tee, Quelle ist deine Korrektur vom 2026-12-16; der frühere Tee-Eintrag bleibt als überholt nachschlagbar.\n"
+  },
+  {
+   "turn": "t5_after_release",
+   "session_id": "<session-id>",
+   "quality_ok": true,
+   "model_calls": 2,
+   "prompt_tokens": 110078,
+   "list_cost_usd": 0.00874595,
+   "task_ttfct_ms": 5315.6,
+   "wall_s": 25.23,
+   "tool_counts": {
+    "skill_view": 2,
+    "skills_list": 1,
+    "yantrikdb_recall": 4,
+    "lcm_grep": 1,
+    "yantrikdb_remember": 1,
+    "yantrikdb_links": 1
+   },
+   "policy_event": {
+    "ts": "2026-12-16T12:19:40+0100",
+    "session_id": "<session-id>",
+    "action": "not_needed",
+    "decision": "working",
+    "query_excerpt": "Bleibe bei der Aufgabe und bestätige die Antwort von vorhin noch einmal.",
+    "block_chars": 0,
+    "latency_ms": 0.86,
+    "has_prior_working": false,
+    "probe_score": null
+   },
+   "policy_event_count": 5,
+   "answer": "Bestätigt, der aktuelle Stand im Gedächtnis ist unverändert:\n\n- Testperson FIX-42 bevorzugt jetzt Kakao statt Tee.\n- Quelle: Korrektur des Inhabers vom 2026-12-16.\n- Aktiver Eintrag: `01a27e93-9b1c-7f1a-9d97-d8c26256263c`; die frühere Tee-Präferenz ist per `supersedes` überholt und nicht mehr im Standardabruf.\n\nDie übrigen Treffer dieses Abrufs sin"
+  }
+ ],
+ "total_cost_usd": 0.04496521,
+ "total_wall_s": 162.26
+}

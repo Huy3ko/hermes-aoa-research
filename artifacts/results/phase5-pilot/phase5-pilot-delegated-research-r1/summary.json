@@ -1,0 +1,63 @@
+{
+ "run_id": "phase5-pilot-delegated-research-r1",
+ "variant": "D",
+ "cache_nonce": "p5-research-delegated-1",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 29.27,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "search_files": 1,
+  "read_file": 3
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "D",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": true,
+  "defer_count": 51
+ },
+ "requests_total": 7,
+ "model_calls": 3,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 62585,
+ "cached_tokens": 41472,
+ "completion_tokens": 628,
+ "reasoning_tokens": 161,
+ "list_cost_usd": 0.00366817,
+ "ttfb_ms_first": 4114.5,
+ "ttfct_ms_first": null,
+ "task_ttfct_ms": 10236.9,
+ "tt_reasoning_ms_first": 4114.5,
+ "total_ms_first": 4115.3,
+ "total_ms_all_calls": 10237.5,
+ "request_bytes_first": 82230,
+ "response_bytes_total": 10381,
+ "agent_role_counts": {
+  "probe": 4,
+  "parent": 3
+ },
+ "parent_model_calls": 3,
+ "parent_prompt_tokens": 62585,
+ "parent_cached_tokens": 41472,
+ "parent_reasoning_tokens": 161,
+ "parent_completion_tokens": 628,
+ "parent_list_cost_usd": 0.00366817,
+ "child_model_calls": 0,
+ "child_prompt_tokens": 0,
+ "child_cached_tokens": 0,
+ "child_reasoning_tokens": 0,
+ "child_completion_tokens": 0,
+ "child_list_cost_usd": 0,
+ "unknown_model_calls": 0,
+ "unknown_prompt_tokens": 0,
+ "unknown_list_cost_usd": 0
+}

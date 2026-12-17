@@ -1,0 +1,25 @@
+{
+ "noop_when_off": true,
+ "control": {
+  "sys_before": 110556,
+  "sys_after": 110556,
+  "sys_delta": 0,
+  "tools_json_before": 120556,
+  "tools_json_after": 110504,
+  "tools_json_delta": -10052,
+  "params_hash_same": true,
+  "max_desc_after": 2000,
+  "descs_changed": 30
+ },
+ "candidate": {
+  "sys_before": 25095,
+  "sys_after": 23552,
+  "sys_delta": -1543,
+  "tools_json_before": 42675,
+  "tools_json_after": 38055,
+  "tools_json_delta": -4620,
+  "params_hash_same": true,
+  "max_desc_after": 1553,
+  "descs_changed": 12
+ }
+}

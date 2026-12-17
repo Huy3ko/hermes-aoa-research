@@ -1,0 +1,68 @@
+{
+ "briefing_switch": {
+  "variant": "D",
+  "all_quality_ok": true,
+  "turns": 4,
+  "total_cost_usd": 0.038368,
+  "total_wall_s": 181.18,
+  "session_ids": [
+   "<session-id>"
+  ],
+  "lease_events_file": "phase2-multiturn-scored-D-briefing_switch-t4/lease-events.jsonl"
+ },
+ "conflict_release": {
+  "variant": "D",
+  "all_quality_ok": true,
+  "turns": 4,
+  "total_cost_usd": 0.01013144,
+  "total_wall_s": 101.14,
+  "session_ids": [
+   "<session-id>"
+  ],
+  "lease_events_file": "phase2-multiturn-scored-D-conflict_release-t4/lease-events.jsonl"
+ },
+ "core_unexpected_tool": {
+  "variant": "D",
+  "all_quality_ok": true,
+  "turns": 1,
+  "total_cost_usd": 0.00495399,
+  "total_wall_s": 39.11,
+  "session_ids": [
+   "<session-id>"
+  ],
+  "lease_events_file": "phase2-multiturn-scored-D-core_unexpected_tool-t1/lease-events.jsonl"
+ },
+ "misclass_memory_on_demand": {
+  "variant": "D",
+  "all_quality_ok": true,
+  "turns": 2,
+  "total_cost_usd": 0.01619482,
+  "total_wall_s": 79.62,
+  "session_ids": [
+   "<session-id>"
+  ],
+  "lease_events_file": "phase2-multiturn-scored-D-misclass_memory_on_demand-t2/lease-events.jsonl"
+ },
+ "on_demand_cron": {
+  "variant": "D",
+  "all_quality_ok": true,
+  "turns": 2,
+  "total_cost_usd": 0.01398168,
+  "total_wall_s": 75.22,
+  "session_ids": [
+   "<session-id>"
+  ],
+  "lease_events_file": "phase2-multiturn-scored-D-on_demand_cron-t2/lease-events.jsonl"
+ },
+ "on_demand_extra": {
+  "variant": "D",
+  "all_quality_ok": true,
+  "turns": 2,
+  "total_cost_usd": 0.00952314,
+  "total_wall_s": 89.66,
+  "session_ids": [
+   "<session-id>"
+  ],
+  "lease_events_file": "phase2-multiturn-scored-D-on_demand_extra-t2/lease-events.jsonl"
+ }
+}

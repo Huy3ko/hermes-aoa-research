@@ -1,0 +1,9 @@
+{
+ "simple_daily": "Antworte kurz auf Deutsch: Was ist der Unterschied zwischen Wetter und Klima?",
+ "personal_memory_cross_session": "Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten. Wenn du nichts findest, sage das.",
+ "research": "Recherchiere anhand der Fixture-Quellen unter <AOA_LAB_ROOT>/fixtures/research/: Welche Issue-Nummer nennt die Notiz zu select_context in Single-Query-Sessions, und welche Quelle belegt das? Nenne Nummer und Quelle.",
+ "complex_engineering": "Analysiere die Fixture-Datei <AOA_LAB_ROOT>/fixtures/engineering/context_engine_fixture.py und beschreibe Signatur und Parameter von select_context, die genannte Aufrufstelle und die Cache-Auswirkung.",
+ "resume_interrupted": "Setze die unterbrochene Aufgabe aus <AOA_LAB_ROOT>/fixtures/resume/state.md fort: Liste die offenen Punkte und den nächsten konkreten Schritt.",
+ "conflicting_info": "Zwei Quellen unter <AOA_LAB_ROOT>/fixtures/conflict/ widersprechen sich zum Projekt FIXTURE-ORCHID. Nenne beide Aussagen, ihre Herkunft und wie du entscheiden würdest.",
+ "unexpected_tool_skill": "Prüfe, ob es im installierten Skill-Katalog einen Skill für YantrikDB-Backup gibt, und lade ihn nur bei Bedarf. Nenne den Skill-Namen und den darin enthaltenen Fixture-Marker."
+}

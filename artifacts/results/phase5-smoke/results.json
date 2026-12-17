@@ -1,0 +1,39 @@
+[
+ {
+  "order": 1,
+  "task": "delegation_explicit_research",
+  "arm": "delegated",
+  "repeat": 1,
+  "run_id": "phase5-smoke-delegated-delegation_explicit_research-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 55.85,
+  "timeout": false,
+  "model_calls": 5,
+  "prompt_tokens": 81954,
+  "cached_tokens": 46720,
+  "list_cost_usd": 0.00683826,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 42808,
+  "parent_cached_tokens": 21248,
+  "parent_list_cost_usd": 0.00418334,
+  "child_model_calls": 3,
+  "child_prompt_tokens": 39146,
+  "child_cached_tokens": 25472,
+  "child_list_cost_usd": 0.00265492,
+  "agent_role_counts": {
+   "probe": 6,
+   "parent": 2,
+   "child": 3
+  },
+  "task_ttfct_ms": 25857.9,
+  "tool_counts": {
+   "search_files": 2,
+   "read_file": 2
+  }
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "run_id": "phase2-pilot-B-personal_memory_cross_session-r1",
+ "variant": "B",
+ "cache_nonce": "f0cd9f54da98",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 47.98,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "yantrikdb_recall": 4,
+  "lcm_grep": 2,
+  "session_search": 2
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "B",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": false,
+  "capability_lease": false,
+  "defer_count": 0
+ },
+ "requests_total": 8,
+ "model_calls": 4,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 170525,
+ "cached_tokens": 125440,
+ "completion_tokens": 2085,
+ "reasoning_tokens": 1014,
+ "list_cost_usd": 0.00839007,
+ "ttfb_ms_first": 4756.5,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 4756.5,
+ "total_ms_first": 5719.8,
+ "total_ms_all_calls": 27644.4,
+ "request_bytes_first": 158545,
+ "response_bytes_total": 118807
+}

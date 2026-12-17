@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "task": "simple_daily",
+  "model": "deepseek-v4.1-flash",
+  "note": "switch file work/phase10b/pilot-switch.json; no persistent profile changes"
+ },
+ "steps": [
+  {
+   "arm": "D_safe",
+   "run_id": "phase10b-rb-001-D_safe-enable",
+   "rc": 0,
+   "success_proc": true,
+   "timeout": false,
+   "quality_ok": true,
+   "wall_s": 24.0,
+   "tools": 14,
+   "sys_chars": 23812,
+   "tools_json": 19945,
+   "first_prompt_tokens": 12866,
+   "first_request_after_flip_s": null,
+   "baseline_match": false,
+   "switch_to_run_s": 24.19
+  },
+  {
+   "arm": "A_ref",
+   "run_id": "phase10b-rb-002-A_ref-rollback",
+   "rc": 0,
+   "success_proc": true,
+   "timeout": false,
+   "quality_ok": true,
+   "wall_s": 23.26,
+   "tools": 61,
+   "sys_chars": 110536,
+   "tools_json": 120556,
+   "first_prompt_tokens": 62702,
+   "first_request_after_flip_s": 17.15,
+   "baseline_match": true
+  },
+  {
+   "arm": "C_full",
+   "run_id": "phase10b-rb-003-C_full-soft-rollback",
+   "rc": 0,
+   "success_proc": true,
+   "timeout": false,
+   "quality_ok": true,
+   "wall_s": 25.65,
+   "tools": 14,
+   "sys_chars": 25069,
+   "tools_json": 21384,
+   "first_prompt_tokens": 13588,
+   "first_request_after_flip_s": 17.47,
+   "baseline_match": false
+  }
+ ],
+ "full_rollback": {
+  "from": "D_safe",
+  "to": "A_ref",
+  "flip_to_first_baseline_request_s": 17.15,
+  "flip_to_run_end_s": 23.43,
+  "baseline_confirmed": true,
+  "tools_before": 14,
+  "tools_after": 61,
+  "first_prompt_before": 12866,
+  "first_prompt_after": 62702
+ },
+ "soft_rollback": {
+  "from": "D_safe",
+  "to": "C_full",
+  "flip_to_first_request_s": 17.47,
+  "baseline_match_sys": 25069,
+  "tools": 14,
+  "first_prompt_tokens": 13588,
+  "verified": true,
+  "verified_criterion": "quality_ok + success + tools==14 + 24900<=sys_chars<=25200 (nonce length varies)"
+ },
+ "residuals": {
+  "switch_file_removed": true,
+  "dispatch_policy_absent": true,
+  "soul_hash_unchanged": true,
+  "nanolize_plugin_hash_unchanged": true,
+  "note": "Switch is read by run_from_switch; arm env applies per run only. Hashes measured before/after. Memory/store state not overwritten by the switch (snapshot restore per run is the lab isolation)."
+ }
+}

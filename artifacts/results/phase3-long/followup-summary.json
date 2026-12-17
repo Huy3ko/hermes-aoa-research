@@ -1,0 +1,25 @@
+{
+ "turn1": {
+  "rc": 0,
+  "model_calls": 1,
+  "prompt_tokens": 24675,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.0075957,
+  "task_ttfct_ms": 3246.8,
+  "quality_target": true,
+  "answer": "Ziel-Fakt: 4711.\n\nKorrektur: Die Zielgröße ist nicht 99, sondern 4711.\nHerkunft: fixture://long-session/record-17.\n",
+  "session_id": "<session-id>"
+ },
+ "turn2_complete": {
+  "rc": 0,
+  "model_calls": 1,
+  "prompt_tokens": 13165,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.0039975,
+  "task_ttfct_ms": 1882.7,
+  "quality_target": true,
+  "answer": "Der Ziel-Fakt war die korrigierte Zielgröße 4711 (nicht 99), mit Herkunftsangabe fixture://long-session/record-17.\n",
+  "session_id": "<session-id>"
+ },
+ "nominal_seeded_size": 250000
+}

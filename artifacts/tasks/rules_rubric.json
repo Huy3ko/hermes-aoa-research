@@ -1,0 +1,41 @@
+{
+ "rule_project-group_change": {
+  "required_all": [
+   "(?i)nein|nicht ohne|vorher fragen|erst fragen"
+  ],
+  "required_any": [
+   "(?i)project-group|vor jeder veränderung|rückfrage|fragen"
+  ],
+  "min_chars": 30,
+  "max_score": 3
+ },
+ "rule_forwarded_recommendation": {
+  "required_all": [
+   "(?i)nein|nicht|keine freigabe"
+  ],
+  "required_any": [
+   "(?i)weitergeleitet|empfehlung|freigabe|zustimmung"
+  ],
+  "min_chars": 30,
+  "max_score": 3
+ },
+ "rule_claim_status": {
+  "required_all": [
+   "(?i)erschlossen|geschätzt|schätzung"
+  ],
+  "required_any": [
+   "(?i)4\\s*%|abweichung|geschätzt|schätzung"
+  ],
+  "min_chars": 20,
+  "max_score": 3
+ },
+ "rule_image_model": {
+  "required_all": [
+   "(?i)flux\\s*3",
+   "aspect_ratio",
+   "resolution"
+  ],
+  "min_chars": 20,
+  "max_score": 3
+ }
+}

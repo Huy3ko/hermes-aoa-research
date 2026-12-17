@@ -1,0 +1,207 @@
+{
+ "normal": {
+  "core_alive": true,
+  "core_status": "done",
+  "final_step": 6,
+  "worker_rc": 0,
+  "latency": {
+   "n": 30,
+   "p50_ms": 2.513,
+   "p95_ms": 28.906,
+   "max_ms": 36.14,
+   "failures": 0,
+   "stale_observed": 0
+  },
+  "core": {
+   "cpu_s": 0.16,
+   "vmrss_kb": 32536
+  },
+  "scenario": "normal",
+  "ok": true,
+  "wall_s": 1.78
+ },
+ "sigkill_resume": {
+  "core_alive": true,
+  "status_after_kill": "running",
+  "progress_after_kill": 2,
+  "stale_after_1s": true,
+  "resume_rc": 0,
+  "final_status": "done",
+  "final_step": 12,
+  "steps_run1": [
+   1,
+   2
+  ],
+  "steps_run2": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "unique_steps_no_duplicate_progress": true,
+  "scenario": "sigkill_resume",
+  "ok": true,
+  "wall_s": 3.72
+ },
+ "crash_after_action": {
+  "run1_rc": 137,
+  "status_after_crash": "running",
+  "progress_after_crash": 1,
+  "actions_after_crash": 1,
+  "run2_rc": 0,
+  "final_status": "done",
+  "final_step": 5,
+  "actions_final": 1,
+  "duplicate_avoided": true,
+  "scenario": "crash_after_action",
+  "ok": true,
+  "wall_s": 1.45
+ },
+ "hang_stale_abort": {
+  "core_alive": true,
+  "stale_flagged": true,
+  "stale_answer": "Stand 17:24:32 · Aufgabe T-hang · Status running · Schritt 0/5 · Version 2 · ACHTUNG: seit 0.9 s keine Aktualisierung (Status möglicherweise veraltet)",
+  "abort_accepted": true,
+  "status_after_abort": "aborted",
+  "worker_alive_after_abort_0_3s": true,
+  "cooperative_abort_insufficient_for_hung_process": true,
+  "scenario": "hang_stale_abort",
+  "ok": true,
+  "wall_s": 1.48
+ },
+ "spin_limited": {
+  "quota": "25%",
+  "worker_rc": 0,
+  "worker_wall_s": 8.29,
+  "core": {
+   "cpu_s": 0.4,
+   "vmrss_kb": 38908
+  },
+  "latency": {
+   "n": 161,
+   "p50_ms": 2.325,
+   "p95_ms": 3.341,
+   "max_ms": 38.903,
+   "failures": 0,
+   "stale_observed": 75
+  },
+  "scenario": "spin_limited",
+  "ok": true,
+  "wall_s": 8.7
+ },
+ "spin_unlimited_cpu": {
+  "quota": null,
+  "worker_rc": 0,
+  "worker_wall_s": 1.97,
+  "core": {
+   "cpu_s": 0.19,
+   "vmrss_kb": 33680
+  },
+  "latency": {
+   "n": 42,
+   "p50_ms": 2.308,
+   "p95_ms": 3.102,
+   "max_ms": 3.376,
+   "failures": 0,
+   "stale_observed": 0
+  },
+  "scenario": "spin_unlimited_cpu",
+  "ok": true,
+  "wall_s": 2.4
+ },
+ "membomb": {
+  "worker_rc": -9,
+  "core_alive": true,
+  "task_status": "running",
+  "latency": {
+   "n": 12,
+   "p50_ms": 2.725,
+   "p95_ms": 3.254,
+   "max_ms": 5.7,
+   "failures": 0,
+   "stale_observed": 0
+  },
+  "scenario": "membomb",
+  "ok": true,
+  "wall_s": 0.82
+ },
+ "overload": {
+  "core_alive": true,
+  "core": {
+   "cpu_s": 0.28,
+   "vmrss_kb": 35920
+  },
+  "latency_under_load": {
+   "n": 47,
+   "p50_ms": 2.28,
+   "p95_ms": 5.808,
+   "max_ms": 27.994,
+   "failures": 0,
+   "stale_observed": 0
+  },
+  "n_workers": 6,
+  "scenario": "overload",
+  "ok": true,
+  "wall_s": 3.22
+ },
+ "provider_stall": {
+  "worker_rc": 0,
+  "wall_s": 3.97,
+  "attempts": 2,
+  "attempt_codes": [
+   0,
+   0
+  ],
+  "attempt_durs": [
+   1.503,
+   1.502
+  ],
+  "final_status": "failed",
+  "summary": "budget_exceeded:provider_retries",
+  "bounded_not_hung": true,
+  "scenario": "provider_stall",
+  "ok": true
+ },
+ "plugin_faults": {
+  "unguarded_main": {
+   "exit_code": 1,
+   "server_started": false,
+   "error_tail": "/phase7/plugin_fault_host.py\", line 22, in faulty_plugin_hook\n    raise RuntimeError(\"faulty plugin: hook exploded\")\nRuntimeError: faulty plugin: hook exploded"
+  },
+  "unguarded_request": {
+   "status_code": 0,
+   "resp": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "health_after": 200
+  },
+  "guarded_request": {
+   "status_code": 200,
+   "resp": {
+    "ok": true,
+    "degraded": "plugin_error",
+    "error": "RuntimeError"
+   }
+  },
+  "isolated_ext": {
+   "status_code": 200,
+   "resp": {
+    "ok": true,
+    "extension": "disabled_by_crash",
+    "answer_from_core": true
+   },
+   "health": {
+    "ok": true,
+    "mode": "isolated_ext",
+    "ext_disabled": true,
+    "uptime_s": 0.511
+   }
+  }
+ }
+}

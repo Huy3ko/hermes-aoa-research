@@ -1,0 +1,3 @@
+{
+ "delegation_explicit_research": "Nutze delegate_task, um die Recherche-Aufgabe an einen Subagenten zu delegieren: Recherchiere anhand der Fixture-Quellen unter <AOA_LAB_ROOT>/fixtures/research/, welche Issue-Nummer die Notiz zu select_context in Single-Query-Sessions nennt und welche Quelle das belegt. Nenne am Ende Nummer und Quelle mit Herkunft; verwende im Hauptkontext nur das kompakte Ergebnis des Subagenten."
+}

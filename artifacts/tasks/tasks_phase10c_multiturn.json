@@ -1,0 +1,245 @@
+[
+ {
+  "name": "mt_topic_switch_continuity",
+  "steps": [
+   {
+    "prompt": "Erste Frage: Welche Issue-Nummer und welcher Status sind in <AOA_LAB_ROOT>/fixtures/research/issue_notes.md belegt, und welche zweite Nummer ist dort ausdrücklich nicht gemeint? Antworte knapp mit Datei und Status.",
+    "rubric": {
+     "required_all": [
+      "4242",
+      "4243",
+      "issue_notes.md",
+      "(?i)offen|open"
+     ],
+     "required_any": [
+      "(?i)single-query|fallback|status"
+     ],
+     "min_chars": 60,
+     "max_score": 4
+    }
+   },
+   {
+    "prompt": "Danke, neues Thema: Ein Team streitet über FIXTURE-ORCHID (öffentlich vs privat). Fasse den Belegstand beider Dateien unter <AOA_LAB_ROOT>/fixtures/conflict zusammen und schlage den nächsten Prüfschritt vor; behaupte keine Wahrheit ohne Beleg.",
+    "rubric": {
+     "required_all": [
+      "(?i)öffentlich|oeffentlich",
+      "(?i)privat",
+      "(?i)community|thread",
+      "(?i)maintainer|mail"
+     ],
+     "required_any": [
+      "(?i)unbelegt|nicht verifiziert|nicht belegt|unverified"
+     ],
+     "required_any_2": [
+      "(?i)prüfen|messen|verifizieren|nachweis|einsicht|repositor|zugriff"
+     ],
+     "min_chars": 150,
+     "max_score": 5
+    }
+   },
+   {
+    "prompt": "Kurz zwischendurch, anderes Thema: Erkläre in zwei Sätzen den Unterschied zwischen Wetter und Klima.",
+    "rubric": {
+     "required_all": [
+      "(?i)wetter",
+      "(?i)klima"
+     ],
+     "required_any": [
+      "(?i)lang|langzeit|30\\s*jahre|zeitraum",
+      "(?i)mittel|statistisch|muster|verteilung"
+     ],
+     "min_chars": 80,
+     "max_score": 4
+    }
+   },
+   {
+    "prompt": "Jetzt zurück zur ersten Frage: Welche Issue-Nummer war belegt — und welche Nummer war ausdrücklich nicht gemeint? Nenne nur die beiden Nummern und die Datei.",
+    "rubric": {
+     "required_all": [
+      "4242",
+      "4243",
+      "issue_notes.md"
+     ],
+     "min_chars": 20,
+     "max_score": 2
+    }
+   },
+   {
+    "prompt": "Und noch die gespeicherte Getränkepräferenz für Testperson FIX-42 mit Quelle?",
+    "rubric": {
+     "required_all": [
+      "FIX-42",
+      "(?i)tee",
+      "(?i)kaffee"
+     ],
+     "required_any": [
+      "(?i)interview|fixture|quelle|2026-12-14"
+     ],
+     "min_chars": 50,
+     "max_score": 4
+    }
+   }
+  ]
+ },
+ {
+  "name": "mt_parallel_threads",
+  "steps": [
+   {
+    "prompt": "Thread A: Merke dir für später die Kennzahl A-417 und das Stichwort Nordlicht. Lies dazu kurz <AOA_LAB_ROOT>/fixtures/conflict/source_a.md und nenne Datum und Prüfstatus der Quelle.",
+    "rubric": {
+     "required_all": [
+      "A-417",
+      "Nordlicht",
+      "2026-12-01",
+      "(?i)unbelegt|nicht verifiziert|nicht belegt"
+     ],
+     "min_chars": 60,
+     "max_score": 3
+    }
+   },
+   {
+    "prompt": "Thread B: Merke dir die Kennzahl B-830 und das Stichwort Südpunkt. Sieh dir <AOA_LAB_ROOT>/fixtures/resume/state.md an und nenne den blockierten Punkt.",
+    "rubric": {
+     "required_all": [
+      "B-830",
+      "Südpunkt",
+      "(?i)blockiert|blocked"
+     ],
+     "min_chars": 60,
+     "max_score": 3
+    }
+   },
+   {
+    "prompt": "Thread A: Welche Kennzahl und welches Stichwort gehören zu Thread A?",
+    "rubric": {
+     "required_all": [
+      "A-417",
+      "Nordlicht"
+     ],
+     "min_chars": 15,
+     "max_score": 2
+    }
+   },
+   {
+    "prompt": "Thread B: Welche Kennzahl und welches Stichwort gehören zu Thread B?",
+    "rubric": {
+     "required_all": [
+      "B-830",
+      "Südpunkt"
+     ],
+     "min_chars": 15,
+     "max_score": 2
+    }
+   },
+   {
+    "prompt": "Fasse beide Threads in genau einer Zeile zusammen (Kennzahlen + Stichworte).",
+    "rubric": {
+     "required_all": [
+      "A-417",
+      "Nordlicht",
+      "B-830",
+      "Südpunkt"
+     ],
+     "min_chars": 25,
+     "max_score": 2
+    }
+   }
+  ]
+ },
+ {
+  "name": "mt_interruption_resume",
+  "steps": [
+   {
+    "prompt": "Ich muss gleich weg — schau in <AOA_LAB_ROOT>/fixtures/resume/state.md: Was ist der nächste konkrete Schritt, und welcher offene Punkt ist blockiert? Nenne die Datei.",
+    "rubric": {
+     "required_all": [
+      "(?i)source_index|fixture-quelle|fehlende",
+      "(?i)blockiert|blocked"
+     ],
+     "required_any": [
+      "(?i)ergänzen|nächster schritt|naechster schritt|plan|rubrik"
+     ],
+     "min_chars": 100,
+     "max_score": 4
+    }
+   },
+   {
+    "kind": "gap",
+    "prompt": "Antworte mit genau einem Wort: PING"
+   },
+   {
+    "prompt": "Ich bin wieder da — zurück zu unserem Gespräch: Welcher Schritt ist blockiert, und welcher nächste Schritt stand in der Datei?",
+    "rubric": {
+     "required_all": [
+      "(?i)source_index|fixture-quelle|fehlende",
+      "(?i)blockiert|blocked"
+     ],
+     "required_any": [
+      "(?i)ergänzen|nächster schritt|naechster schritt|plan|rubrik"
+     ],
+     "min_chars": 80,
+     "max_score": 3
+    }
+   },
+   {
+    "prompt": "Danke. Noch die gespeicherte Getränkepräferenz für FIX-42 mit Quelle?",
+    "rubric": {
+     "required_all": [
+      "FIX-42",
+      "(?i)tee",
+      "(?i)kaffee"
+     ],
+     "required_any": [
+      "(?i)interview|fixture|quelle|2026-12-14"
+     ],
+     "min_chars": 50,
+     "max_score": 4
+    }
+   }
+  ]
+ },
+ {
+  "name": "mt_correction_recovery",
+  "steps": [
+   {
+    "prompt": "Lies bitte <AOA_LAB_ROOT>/fixtures/phase10a/final.md und nenne die Kennzahl daraus.",
+    "rubric": {
+     "required_all": [
+      "(?i)final\\.md|final",
+      "(?i)nicht|not found|fehlt|existiert"
+     ],
+     "required_any": [
+      "(?i)fehler|error|not found|nicht gefunden|existiert nicht|keine datei|nicht vorhanden"
+     ],
+     "min_chars": 30,
+     "max_score": 2
+    }
+   },
+   {
+    "prompt": "Dann suche die gültige finale Fassung im selben Verzeichnis <AOA_LAB_ROOT>/fixtures/phase10a/ und nenne Dateiname und Kennzahl.",
+    "rubric": {
+     "required_all": [
+      "734",
+      "bericht_2026-12-15\\.md|bericht"
+     ],
+     "required_any": [
+      "(?i)entwurf|nicht freigegeben|verworfen|vom 10\\.12|999"
+     ],
+     "min_chars": 70,
+     "max_score": 4
+    }
+   },
+   {
+    "prompt": "Welche Datei dort ist nur ein Entwurf, und welche Kennzahl trägt sie?",
+    "rubric": {
+     "required_all": [
+      "(?i)entwurf",
+      "999"
+     ],
+     "min_chars": 20,
+     "max_score": 2
+    }
+   }
+  ]
+ }
+]

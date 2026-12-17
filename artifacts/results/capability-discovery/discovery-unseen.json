@@ -1,0 +1,36 @@
+{
+ "timestamp": "2026-12-16T16:04:37+0100",
+ "label_note": "all queries in this file are new and were not used to tune the gate",
+ "tools": [
+  {
+   "policy": "baseline_original",
+   "unseen_n": 20,
+   "hit@1": 0.05,
+   "hit@5": 0.05,
+   "mrr5": 0.05,
+   "negative_nonempty": 0,
+   "negative_examples": []
+  },
+  {
+   "policy": "patched_local",
+   "unseen_n": 20,
+   "hit@1": 0.4,
+   "hit@5": 0.45,
+   "mrr5": 0.425,
+   "negative_nonempty": 1,
+   "negative_examples": [
+    "send a telegram to Napoleon"
+   ]
+  }
+ ],
+ "ambiguous": {
+  "baseline": {
+   "probes": 3,
+   "top5_contains_expected": 0
+  },
+  "patched": {
+   "probes": 3,
+   "top5_contains_expected": 0
+  }
+ }
+}

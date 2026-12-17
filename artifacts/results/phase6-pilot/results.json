@@ -1,0 +1,184 @@
+[
+ {
+  "order": 1,
+  "task": "complex_engineering",
+  "arm": "candidate",
+  "repeat": 1,
+  "run_id": "phase6-pilot-candidate-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 39.11,
+  "timeout": false,
+  "model_calls": 8,
+  "prompt_tokens": 165999,
+  "cached_tokens": 142592,
+  "list_cost_usd": 0.00559902,
+  "parent_model_calls": 8,
+  "parent_prompt_tokens": 165999,
+  "parent_list_cost_usd": 0.00559902,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 13622.1,
+  "tool_counts": {
+   "read_file": 3,
+   "execute_code": 1,
+   "terminal": 1,
+   "search_files": 2
+  }
+ },
+ {
+  "order": 2,
+  "task": "complex_engineering",
+  "arm": "control",
+  "repeat": 1,
+  "run_id": "phase6-pilot-control-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 62.45,
+  "timeout": false,
+  "model_calls": 5,
+  "prompt_tokens": 322586,
+  "cached_tokens": 255744,
+  "list_cost_usd": 0.01220473,
+  "parent_model_calls": 5,
+  "parent_prompt_tokens": 322586,
+  "parent_list_cost_usd": 0.01220473,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 37291.6,
+  "tool_counts": {
+   "read_file": 1,
+   "terminal": 4
+  }
+ },
+ {
+  "order": 3,
+  "task": "research",
+  "arm": "control",
+  "repeat": 1,
+  "run_id": "phase6-pilot-control-research-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 40.11,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 190506,
+  "cached_tokens": 126592,
+  "list_cost_usd": 0.01036108,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 190506,
+  "parent_list_cost_usd": 0.01036108,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 20060.8,
+  "tool_counts": {
+   "search_files": 1,
+   "read_file": 3
+  }
+ },
+ {
+  "order": 4,
+  "task": "personal_memory_cross_session",
+  "arm": "candidate",
+  "repeat": 1,
+  "run_id": "phase6-pilot-candidate-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 32.98,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 94717,
+  "cached_tokens": 57088,
+  "list_cost_usd": 0.00652181,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 94717,
+  "parent_list_cost_usd": 0.00652181,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 14425.1,
+  "tool_counts": {
+   "yantrikdb_recall": 2,
+   "skill_view": 1,
+   "yantrikdb_conflicts": 1
+  }
+ },
+ {
+  "order": 5,
+  "task": "research",
+  "arm": "candidate",
+  "repeat": 1,
+  "run_id": "phase6-pilot-candidate-research-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 26.94,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 58738,
+  "cached_tokens": 38656,
+  "list_cost_usd": 0.00343127,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 58738,
+  "parent_list_cost_usd": 0.00343127,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 7545.0,
+  "tool_counts": {
+   "search_files": 1,
+   "read_file": 3
+  }
+ },
+ {
+  "order": 6,
+  "task": "personal_memory_cross_session",
+  "arm": "control",
+  "repeat": 1,
+  "run_id": "phase6-pilot-control-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 43.45,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 126121,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.01911975,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 126121,
+  "parent_list_cost_usd": 0.01911975,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 25282.0,
+  "tool_counts": {
+   "yantrikdb_recall": 1
+  }
+ }
+]

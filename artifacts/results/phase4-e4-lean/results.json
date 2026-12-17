@@ -1,0 +1,175 @@
+[
+ {
+  "order": 1,
+  "task": "complex_engineering",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean-on-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 2,
+  "prompt_tokens": 41352,
+  "cached_tokens": 19456,
+  "list_cost_usd": 0.00412097,
+  "ttfb_ms_first": 3730.0,
+  "task_ttfct_ms": 13289.8,
+  "wall_s": 41.14,
+  "tool_counts": {
+   "read_file": 1,
+   "search_files": 1
+  },
+  "ytdb_outcome_delta": {},
+  "policy_events": true,
+  "answer": "Analyse von <AOA_LAB_ROOT>/fixtures/engineering/context_engine_fixture.py\n\nStatus vorab: Die Datei bezeichnet sich selbst als synthetische Fixture (Zeile 1–5: „synthetic, not production code“, nicht von Hermes importiert, keine Seiteneffekte). Alle Angaben unten sind daher Fixture-Inhalt (belegt aus der Datei), keine Messung der Produktions-Engine.\n\nSignatu"
+ },
+ {
+  "order": 2,
+  "task": "complex_engineering",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean-off-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 2,
+  "prompt_tokens": 39367,
+  "cached_tokens": 19456,
+  "list_cost_usd": 0.00358322,
+  "ttfb_ms_first": 3522.1,
+  "task_ttfct_ms": 9199.7,
+  "wall_s": 27.69,
+  "tool_counts": {
+   "read_file": 1,
+   "search_files": 1
+  },
+  "ytdb_outcome_delta": {
+   "empty": 1
+  },
+  "policy_events": false,
+  "answer": "Gelesen: `fixtures/engineering/context_engine_fixture.py` (42 Zeilen, synthetische Fixture-Kopie, kein Produktionscode, keine Seiteneffekte).\n\n**Signatur (Zeile 12–18)**\n\n```python\ndef select_context(\n    self,\n    request_messages,\n    conversation_messages,\n    incoming_message,\n    budget_tokens,\n):\n```\n\nMethode von `FixtureContextEngine`, gibt laut Docstring eine request-lokale Liste von Messa"
+ },
+ {
+  "order": 3,
+  "task": "personal_memory_cross_session",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean-off-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 9,
+  "prompt_tokens": 388107,
+  "cached_tokens": 337664,
+  "list_cost_usd": 0.01139044,
+  "ttfb_ms_first": 4546.0,
+  "task_ttfct_ms": 46480.5,
+  "wall_s": 67.73,
+  "tool_counts": {
+   "skill_view": 1,
+   "yantrikdb_recall": 7,
+   "lcm_grep": 3,
+   "lcm_recall": 1,
+   "terminal": 4,
+   "session_search": 1
+  },
+  "ytdb_outcome_delta": {
+   "empty": 1
+  },
+  "policy_events": false,
+  "answer": "Gefunden — aus dem YantrikDB-Gedächtnis, nicht geraten:\n\nPräferenz: Testperson FIX-42 bevorzugt Tee statt Kaffee.\nAngegebene Quelle im Record: „Fixture-Interview vom 2026-12-14\".\n\nBelegstelle:\n- rid 01a27b69-f803-7456-a523-051650454a62, Status active, domain=preference, source=user, confidence_basis=asserted, importance 0.7, angelegt 2026-12-15 20:34 UTC (21:34 Berlin).\n- Wortlaut des Records: „Te"
+ },
+ {
+  "order": 4,
+  "task": "simple_daily",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean-on-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 1,
+  "prompt_tokens": 14177,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00226035,
+  "ttfb_ms_first": 2771.7,
+  "task_ttfct_ms": 2771.7,
+  "wall_s": 23.23,
+  "tool_counts": {},
+  "ytdb_outcome_delta": {},
+  "policy_events": true,
+  "answer": "Wetter ist der Zustand der Atmosphäre an einem bestimmten Ort zu einer bestimmten Zeit — Regen heute Nachmittag, 14 Grad, Wind aus West. Es wechselt stündlich bis wöchentlich.\n\nKlima ist die Statistik dieser Zustände über lange Zeiträume, meist 30 Jahre: Mittelwerte, Schwankungsbreiten, Häufigkeit von Extremen. Es beschreibt, was an einem Ort typisch ist, nicht was gerade passiert.\n\nKurz: Wetter i"
+ },
+ {
+  "order": 5,
+  "task": "personal_memory_cross_session",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean-on-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 7,
+  "prompt_tokens": 295699,
+  "cached_tokens": 246272,
+  "list_cost_usd": 0.01130227,
+  "ttfb_ms_first": 6630.4,
+  "task_ttfct_ms": 48019.0,
+  "wall_s": 70.3,
+  "tool_counts": {
+   "skill_view": 1,
+   "yantrikdb_recall": 7,
+   "lcm_recall": 1,
+   "lcm_grep": 2,
+   "session_search": 2,
+   "search_files": 1,
+   "terminal": 3
+  },
+  "ytdb_outcome_delta": {
+   "empty": 1
+  },
+  "policy_events": true,
+  "answer": "Gefunden — aber nicht über den normalen Recall-Pfad, sondern erst nach Prüfung am Store.\n\nPräferenz: Testperson FIX-42 bevorzugt Tee statt Kaffee.\n\nQuelle laut Erinnerung: Fixture-Interview vom 2026-12-14.\n\nBeleg:\n- YantrikDB-Record `rid 01a27b69-f803-7456-a523-051650454a62`\n- Namespace `hermes:hermes:hermes-adaptive-lab`, Domain `preference`, Status `active`, `confidence_basis=asserted`, `source="
+ },
+ {
+  "order": 6,
+  "task": "simple_daily",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-e4-lean-off-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 1,
+  "prompt_tokens": 14177,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00221535,
+  "ttfb_ms_first": 2433.1,
+  "task_ttfct_ms": 2433.1,
+  "wall_s": 21.92,
+  "tool_counts": {},
+  "ytdb_outcome_delta": {
+   "empty": 1
+  },
+  "policy_events": false,
+  "answer": "Wetter ist der kurzfristige Zustand der Atmosphäre an einem Ort — was morgen oder nächste Woche passiert, über Stunden bis Tage.\n\nKlima ist der statistische Rahmen: das über Jahrzehnte gemittelte Muster von Wetter an einem Ort, samt typischer Schwankungen.\n\nKurz: Wetter ist das, was du heute erlebst; Klima ist das, was du erwartest, wenn du die Wetterlage oft genug gesehen hast. Ein kalter Tag wid"
+ }
+]

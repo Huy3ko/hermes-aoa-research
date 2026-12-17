@@ -1,0 +1,106 @@
+{
+ "budget_wall": {
+  "worker_rc": 0,
+  "wall_s": 1.3,
+  "final_status": "failed",
+  "summary": "budget_exceeded:wall",
+  "progress": 5,
+  "stopped_near_budget": true,
+  "ok": true,
+  "scenario": "budget_wall"
+ },
+ "budget_steps": {
+  "worker_rc": 0,
+  "final_status": "failed",
+  "summary": "budget_exceeded:steps",
+  "progress": 3,
+  "capped_at_3": true,
+  "ok": true,
+  "scenario": "budget_steps",
+  "wall_s": 0.41
+ },
+ "version_conflict": {
+  "results": [
+   {
+    "step": 1,
+    "code": 200
+   },
+   {
+    "step": 2,
+    "code": 409
+   }
+  ],
+  "codes": [
+   200,
+   409
+  ],
+  "one_winner_one_conflict": true,
+  "final_version": 2,
+  "progress_events": 1,
+  "ok": true,
+  "scenario": "version_conflict",
+  "wall_s": 0.11
+ },
+ "stale_control": {
+  "control_code": 409,
+  "resp": {
+   "error": "stale_control",
+   "current_version": 3
+  },
+  "rejected_stale": true,
+  "stored_controls": 0,
+  "ok": true,
+  "scenario": "stale_control",
+  "wall_s": 0.1
+ },
+ "duplicate_worker": {
+  "workerA_rc": 0,
+  "workerB_rc": 3,
+  "workerB_refused": true,
+  "workerB_claim_refused": true,
+  "final_status": "done",
+  "final_step": 10,
+  "ok": true,
+  "scenario": "duplicate_worker",
+  "wall_s": 2.84
+ },
+ "lost_event_core_kill": {
+  "control_post_code": 201,
+  "worker_rc": 0,
+  "final_status": "done",
+  "controls_stored": 1,
+  "consumed": 1,
+  "worker_saw_correct_exactly_once": true,
+  "integrity_check": "ok",
+  "ok": true,
+  "scenario": "lost_event_core_kill",
+  "wall_s": 6.89
+ },
+ "core_crash_loop": {
+  "rounds": [
+   {
+    "i": 0,
+    "worker_rc": 0,
+    "status": "done",
+    "step": 6
+   },
+   {
+    "i": 1,
+    "worker_rc": 0,
+    "status": "done",
+    "step": 6
+   },
+   {
+    "i": 2,
+    "worker_rc": 0,
+    "status": "done",
+    "step": 6
+   }
+  ],
+  "all_done": true,
+  "integrity_check": "ok",
+  "ok": true,
+  "scenario": "core_crash_loop",
+  "wall_s": 3.36
+ }
+}

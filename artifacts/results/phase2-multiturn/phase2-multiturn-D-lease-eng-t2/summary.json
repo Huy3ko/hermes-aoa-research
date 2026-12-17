@@ -1,0 +1,44 @@
+{
+ "run_id": "phase2-multiturn-D-lease-eng-t2",
+ "variant": "D",
+ "cache_nonce": "lease-eng-1",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 22.17,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "read_file": 3,
+  "terminal": 1,
+  "search_files": 2
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "D",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": true,
+  "defer_count": 47
+ },
+ "requests_total": 6,
+ "model_calls": 1,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 28757,
+ "cached_tokens": 27392,
+ "completion_tokens": 371,
+ "reasoning_tokens": 190,
+ "list_cost_usd": 0.00050953,
+ "ttfb_ms_first": 1938.6,
+ "ttfct_ms_first": 3029.9,
+ "tt_reasoning_ms_first": 1938.6,
+ "total_ms_first": 3891.9,
+ "total_ms_all_calls": 3891.9,
+ "request_bytes_first": 113502,
+ "response_bytes_total": 22909
+}

@@ -1,0 +1,30 @@
+{
+ "variant": "D",
+ "scenario": "core_unexpected_tool",
+ "turns": [
+  {
+   "turn": 1,
+   "run_id": "phase2-multiturn-scored-D-core_unexpected_tool-t1",
+   "rc": 0,
+   "wall_s": 39.11,
+   "model_calls": 3,
+   "prompt_tokens": 39189,
+   "cached_tokens": 25216,
+   "list_cost_usd": 0.00495399,
+   "tools_this_turn": {
+    "tool_describe": 1,
+    "session_search": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  }
+ ],
+ "all_quality_ok": true,
+ "total_cost_usd": 0.00495399,
+ "total_wall_s": 39.11,
+ "lease_events_file": "phase2-multiturn-scored-D-core_unexpected_tool-t1/lease-events.jsonl",
+ "session_ids": [
+  "<session-id>"
+ ]
+}

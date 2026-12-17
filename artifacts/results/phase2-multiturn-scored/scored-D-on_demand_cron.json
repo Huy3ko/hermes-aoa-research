@@ -1,0 +1,48 @@
+{
+ "variant": "D",
+ "scenario": "on_demand_cron",
+ "turns": [
+  {
+   "turn": 1,
+   "run_id": "phase2-multiturn-scored-D-on_demand_cron-t1",
+   "rc": 0,
+   "wall_s": 44.17,
+   "model_calls": 3,
+   "prompt_tokens": 57041,
+   "cached_tokens": 19584,
+   "list_cost_usd": 0.0123398,
+   "tools_this_turn": {
+    "search_files": 1,
+    "tool_describe": 1,
+    "read_file": 1,
+    "cronjob_manage": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 2,
+   "run_id": "phase2-multiturn-scored-D-on_demand_cron-t2",
+   "rc": 0,
+   "wall_s": 31.05,
+   "model_calls": 2,
+   "prompt_tokens": 42296,
+   "cached_tokens": 40448,
+   "list_cost_usd": 0.00164188,
+   "tools_this_turn": {
+    "cronjob_manage": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  }
+ ],
+ "all_quality_ok": true,
+ "total_cost_usd": 0.01398168,
+ "total_wall_s": 75.22,
+ "lease_events_file": "phase2-multiturn-scored-D-on_demand_cron-t2/lease-events.jsonl",
+ "session_ids": [
+  "<session-id>"
+ ]
+}

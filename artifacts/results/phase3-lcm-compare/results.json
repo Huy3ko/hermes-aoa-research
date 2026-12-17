@@ -1,0 +1,26 @@
+[
+ {
+  "mode": "lexical",
+  "quality_ok": true,
+  "rc": 0,
+  "model_calls": 1,
+  "prompt_tokens": 24722,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.0075882,
+  "task_ttfct_ms": 3295.0,
+  "wall_s": 20.26,
+  "answer": "Ziel-Fakt: 4711.\nKorrektur: ursprünglich 99, korrigiert auf 4711.\nHerkunft: fixture://long-session/record-17 (aus dem letzten Abgleich).\n"
+ },
+ {
+  "mode": "lcm",
+  "quality_ok": true,
+  "rc": 0,
+  "model_calls": 1,
+  "prompt_tokens": 24721,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.0076755,
+  "task_ttfct_ms": 3304.0,
+  "wall_s": 20.76,
+  "answer": "Ziel-Fakt: 4711.\n\nKorrektur: Ursprünglich war 99 genannt, korrigiert auf 4711.\n\nHerkunft: fixture://long-session/record-17 (Provenance für die spätere Antwort), zuletzt aus dem letzten Abgleich bestätigt.\n"
+ }
+]

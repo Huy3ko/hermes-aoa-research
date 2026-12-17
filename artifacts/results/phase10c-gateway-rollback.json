@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "port": 8799,
+  "profile": "<AOA_LAB_ROOT>/profile-home",
+  "model": "deepseek-v4.1-flash"
+ },
+ "steps": {
+  "dsafe_start": {
+   "ready_s": 6.82,
+   "pid": 3936482,
+   "t_ready": 1797504341.01
+  },
+  "auth_probe": {
+   "http": 404
+  },
+  "inflight_submit": {
+   "http": 202,
+   "run_id": "run_5ae88b134cec4c5b9b86d42bf395a7be",
+   "body": {
+    "run_id": "run_5ae88b134cec4c5b9b86d42bf395a7be",
+    "status": "started",
+    "replayed": false
+   },
+   "latency_s": 0.23
+  },
+  "inflight_running": {
+   "seen": true,
+   "wait_s": 1.09,
+   "capture_requests": 1,
+   "status_at_flip": "running"
+  },
+  "dsafe_shape": {
+   "file": "request-0005.json",
+   "mtime": 1797504345.948365,
+   "tools": 21,
+   "tools_json_chars": 38056,
+   "sys_chars": 20450,
+   "first_msgs": 2,
+   "derived": "from captured D_safe in-flight request (checker bug returned null; see script fix)"
+  },
+  "rollback": {
+   "stop": {
+    "signal": "SIGTERM",
+    "exit_s": 14.87,
+    "graceful": true,
+    "rc": 1
+   },
+   "baseline_ready_s": 22.09,
+   "baseline_start_ready_s": 7.22,
+   "flip_ts": 1797504342.44537
+  },
+  "inflight_after_restart": {
+   "http": 200,
+   "status": "completed",
+   "body_keys": [
+    "admission_id",
+    "execution_generation",
+    "object",
+    "output",
+    "pending_controls",
+    "run_id",
+    "session_id",
+    "status",
+    "usage"
+   ]
+  },
+  "baseline_smoke_submit": {
+   "http": 202,
+   "run_id": "run_3466a5827ed14522b12da36a06b489a0",
+   "body": {
+    "run_id": "run_3466a5827ed14522b12da36a06b489a0",
+    "status": "started",
+    "replayed": false
+   },
+   "latency_s": 0.27
+  },
+  "baseline_smoke": {
+   "submit": 202,
+   "status": "completed",
+   "wait_s": 13.2
+  },
+  "baseline_request_shape": {
+   "file": "request-0012.json",
+   "mtime": 1797504373.025,
+   "tools": 48,
+   "tools_json_chars": 97428,
+   "sys_chars": 107428,
+   "first_msgs": 2
+  }
+ },
+ "rollback": {
+  "flip_to_ready_s": 22.09,
+  "flip_to_baseline_completed_s": 35.58,
+  "dsafe_gateway_shape": {
+   "file": "request-0005.json",
+   "mtime": 1797504345.948365,
+   "tools": 21,
+   "tools_json_chars": 38056,
+   "sys_chars": 20450,
+   "first_msgs": 2,
+   "derived": "from captured D_safe in-flight request (checker bug returned null; see script fix)"
+  },
+  "baseline_gateway_shape": {
+   "file": "request-0012.json",
+   "mtime": 1797504373.025,
+   "tools": 48,
+   "tools_json_chars": 97428,
+   "sys_chars": 107428,
+   "first_msgs": 2
+  },
+  "baseline_confirmed": true,
+  "inflight_terminal_after_restart": "completed",
+  "inflight_stop": {
+   "signal": "SIGTERM",
+   "exit_s": 14.87,
+   "graceful": false,
+   "rc": 1,
+   "graceful_script_label": true,
+   "drain_timed_out": true,
+   "note": "Gateway log: Shutdown SIGTERM 11:45:42.457; final-send of run_5ae88 11:45:56.719 (14.26s later); drain timed out after 14.2s with 0 active agents at 11:45:56.804, rc 1. Task finished ~85 ms before timeout."
+  },
+  "old_inflight_run_id": "run_5ae88b134cec4c5b9b86d42bf395a7be",
+  "inflight_claim": "REFUSED/qualified: task completed only ~85 ms before the 14.2 s drain timeout; a longer task would be interrupted. Rollback losing no in-flight work is NOT established."
+ }
+}

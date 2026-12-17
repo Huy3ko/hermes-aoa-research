@@ -1,0 +1,22 @@
+{
+ "A": {
+  "runs": 14,
+  "model_calls": 57,
+  "prompt_tokens": 3744686,
+  "input_uncached": 672430,
+  "cache_read": 3072256,
+  "output": 21402,
+  "reasoning": 10400,
+  "list_cost": 0.122923,
+  "skill_view": 2,
+  "skills_list": 0,
+  "tool_search": 0,
+  "tool_describe": 0,
+  "tool_call": 0,
+  "extra_calls": 43,
+  "cache_saving_usd": 0.451622,
+  "uncached_equiv_cost_usd": 0.574544,
+  "mean_calls_per_run": 4.07,
+  "reasoning_per_call": 182.5
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "unit_suites_rc": {
+  "test_lease_plugin": 0,
+  "test_memory_policy": 0,
+  "test_context_selector": 0,
+  "test_context_selector_cases": 0,
+  "test_memory_hybrid": 0
+ }
+}

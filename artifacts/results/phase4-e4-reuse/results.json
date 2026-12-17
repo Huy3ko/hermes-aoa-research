@@ -1,0 +1,54 @@
+[
+ {
+  "turn": "t1",
+  "session_id": "<session-id>",
+  "model_calls": 6,
+  "prompt_tokens": 133658,
+  "list_cost_usd": 0.00499618,
+  "wall_s": 55.15,
+  "tools": {
+   "yantrikdb_recall": 4,
+   "lcm_recall": 1,
+   "lcm_grep": 1,
+   "session_search": 2,
+   "yantrikdb_links": 1
+  },
+  "last_event": {
+   "ts": "2026-12-16T11:33:45+0100",
+   "session_id": "<session-id>",
+   "action": "empty",
+   "decision": "targeted",
+   "query_excerpt": "Erinnere dich an die Präferenz von FIX-42.",
+   "block_chars": 0,
+   "latency_ms": 7.63,
+   "has_prior_working": false
+  },
+  "answer": "FIX-42 bevorzugt Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. Status: belegt — der damalige Speicher-Call meldete `stored: true` (rid `01a27b69-f803-7456-a523-051650454a62`, domain `pre"
+ },
+ {
+  "turn": "t2",
+  "session_id": "<session-id>",
+  "model_calls": 1,
+  "prompt_tokens": 25104,
+  "list_cost_usd": 0.0038478,
+  "wall_s": 20.5,
+  "tools": {
+   "yantrikdb_recall": 4,
+   "lcm_recall": 1,
+   "lcm_grep": 1,
+   "session_search": 2,
+   "yantrikdb_links": 1
+  },
+  "last_event": {
+   "ts": "2026-12-16T11:34:39+0100",
+   "session_id": "<session-id>",
+   "action": "not_needed",
+   "decision": "working",
+   "query_excerpt": "Bleibe bei der Aufgabe und bestätige die Antwort von vorhin.",
+   "block_chars": 0,
+   "latency_ms": 0.74,
+   "has_prior_working": false
+  },
+  "answer": "Bestätigt: FIX-42 bevorzugt Tee statt Kaffee (Quelle: Fixture-Interview vom 2026-12-14).\n"
+ }
+]

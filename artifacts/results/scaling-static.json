@@ -1,0 +1,52 @@
+{
+ "catalog_size": 429,
+ "skill_index": {
+  "100": {
+   "chars": 2086,
+   "tokens_est": 690
+  },
+  "300": {
+   "chars": 6588,
+   "tokens_est": 2115
+  },
+  "600": {
+   "chars": 15533,
+   "tokens_est": 4802
+  },
+  "1000": {
+   "chars": 25974,
+   "tokens_est": 8012
+  }
+ },
+ "tool_schemas": {
+  "5": {
+   "tokens_est": 4609,
+   "bytes": 18434
+  },
+  "11": {
+   "tokens_est": 7181,
+   "bytes": 28724
+  },
+  "20": {
+   "tokens_est": 11953,
+   "bytes": 47812
+  },
+  "40": {
+   "tokens_est": 19721,
+   "bytes": 78884
+  },
+  "61": {
+   "tokens_est": 30031,
+   "bytes": 120121
+  }
+ },
+ "tool_counts": 61,
+ "lease_core": {
+  "n": 10,
+  "tokens_est": 2784
+ },
+ "lease_engineering": {
+  "n": 17,
+  "tokens_est": 8095
+ }
+}

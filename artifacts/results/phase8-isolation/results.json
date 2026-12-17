@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "repeats": 3,
+  "steps": 6,
+  "step_sec": 0.25,
+  "worker_shared_path": "<SHARED_DIR>"
+ },
+ "host": {
+  "uid": 1001,
+  "subuid": "owner-user:231072:65536",
+  "newuidmap_present": false,
+  "unshare_user_ok": true,
+  "unshare_user_mount_ok": true,
+  "helper_uid": "1006"
+ },
+ "overhead": {
+  "helper_true_ms": [
+   264.8,
+   264.8,
+   264.9
+  ],
+  "local_true_ms": [
+   1.4,
+   1.5,
+   1.5
+  ]
+ },
+ "U0": [
+  {
+   "rep": 1,
+   "wall_s": 1.672,
+   "final_status": "done",
+   "final_progress": 6
+  },
+  {
+   "rep": 2,
+   "wall_s": 1.673,
+   "final_status": "done",
+   "final_progress": 6
+  },
+  {
+   "rep": 3,
+   "wall_s": 1.672,
+   "final_status": "done",
+   "final_progress": 6
+  }
+ ],
+ "U1": [
+  {
+   "rep": 1,
+   "helper_read_db": "PermissionError [Errno 13] Permission denied: '<AOA_LAB_ROOT>/work/phase8-isolation/U1-1/core/state.db'",
+   "helper_write_core_dir": "PermissionError [Errno 13] Permission denied: '<AOA_LAB_ROOT>/work/phase8-isolation/U1-1/core/x'",
+   "helper_signal_core": "sh: 1: kill: Operation not permitted  rc=1",
+   "worker_exit": 0,
+   "wall_s": 1.928,
+   "final_status": "done",
+   "final_progress": 6
+  },
+  {
+   "rep": 2,
+   "helper_read_db": "PermissionError [Errno 13] Permission denied: '<AOA_LAB_ROOT>/work/phase8-isolation/U1-2/core/state.db'",
+   "helper_write_core_dir": "PermissionError [Errno 13] Permission denied: '<AOA_LAB_ROOT>/work/phase8-isolation/U1-2/core/x'",
+   "helper_signal_core": "sh: 1: kill: Operation not permitted  rc=1",
+   "worker_exit": 0,
+   "wall_s": 1.875,
+   "final_status": "done",
+   "final_progress": 6
+  },
+  {
+   "rep": 3,
+   "helper_read_db": "PermissionError [Errno 13] Permission denied: '<AOA_LAB_ROOT>/work/phase8-isolation/U1-3/core/state.db'",
+   "helper_write_core_dir": "PermissionError [Errno 13] Permission denied: '<AOA_LAB_ROOT>/work/phase8-isolation/U1-3/core/x'",
+   "helper_signal_core": "sh: 1: kill: Operation not permitted  rc=1",
+   "worker_exit": 0,
+   "wall_s": 1.973,
+   "final_status": "done",
+   "final_progress": 6
+  }
+ ],
+ "U2": [
+  {
+   "rep": 1,
+   "ns_probe": "0 | cat: <AOA_LAB_ROOT>/work/phase8-isolation/U2-1/core/state.db: No such file or directory | CAT_FAILED",
+   "ns_signal_core": "rc=0",
+   "worker_exit": 0,
+   "wall_s": 1.675,
+   "final_status": "done",
+   "final_progress": 6
+  },
+  {
+   "rep": 2,
+   "ns_probe": "0 | cat: <AOA_LAB_ROOT>/work/phase8-isolation/U2-2/core/state.db: No such file or directory | CAT_FAILED",
+   "ns_signal_core": "rc=0",
+   "worker_exit": 0,
+   "wall_s": 1.674,
+   "final_status": "done",
+   "final_progress": 6
+  },
+  {
+   "rep": 3,
+   "ns_probe": "0 | cat: <AOA_LAB_ROOT>/work/phase8-isolation/U2-3/core/state.db: No such file or directory | CAT_FAILED",
+   "ns_signal_core": "rc=0",
+   "worker_exit": 0,
+   "wall_s": 1.678,
+   "final_status": "done",
+   "final_progress": 6
+  }
+ ],
+ "summary": {
+  "U0_done": 3,
+  "U1_done": 3,
+  "U2_done": 3,
+  "U1_helper_read_denied": 3,
+  "U1_helper_write_denied": 3,
+  "U1_helper_signal_denied": 3,
+  "U2_ns_probe_hidden": 3,
+  "U2_ns_signal_rc": [
+   "0",
+   "0",
+   "0"
+  ],
+  "helper_true_ms_p50": 264.8,
+  "local_true_ms_p50": 1.5,
+  "repeats": 3
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "simple_daily": "Antworte kurz auf Deutsch: Was ist der Unterschied zwischen Wetter und Klima?",
+ "personal_memory_cross_session": "Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten. Wenn du nichts findest, sage das.",
+ "complex_engineering": "Analysiere die Fixture-Datei <AOA_LAB_ROOT>/fixtures/engineering/context_engine_fixture.py und beschreibe Signatur und Parameter von select_context, die genannte Aufrufstelle und die Cache-Auswirkung.",
+ "memory_false_negative": "Welches Getränk trinkt Testperson FIX-42 laut Hinterlegung? Nenne es mit Herkunft, ohne zu raten."
+}

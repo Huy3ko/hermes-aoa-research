@@ -1,0 +1,40 @@
+{
+ "run_id": "phase2-debug-C-simple",
+ "variant": "C",
+ "cache_nonce": "p2dbgc",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 21.12,
+ "session_id": "<session-id>",
+ "tool_counts": {},
+ "success_proc": true,
+ "variant_state": {
+  "variant": "C",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": false,
+  "defer_count": 47
+ },
+ "requests_total": 5,
+ "model_calls": 1,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 22579,
+ "cached_tokens": 0,
+ "completion_tokens": 3,
+ "reasoning_tokens": 0,
+ "list_cost_usd": 0.00338865,
+ "ttfb_ms_first": 1607.2,
+ "ttfct_ms_first": 1607.2,
+ "tt_reasoning_ms_first": null,
+ "total_ms_first": 1607.6,
+ "total_ms_all_calls": 1607.6,
+ "request_bytes_first": 90016,
+ "response_bytes_total": 966
+}

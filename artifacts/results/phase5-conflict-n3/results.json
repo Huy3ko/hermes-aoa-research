@@ -1,0 +1,228 @@
+[
+ {
+  "order": 1,
+  "task": "p5_conflict_provenance",
+  "arm": "delegated_aoa",
+  "repeat": 3,
+  "run_id": "phase5-conflict-n3-delegated_aoa-p5_conflict_provenance-r3",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 6
+  },
+  "wall_s": 70.45,
+  "timeout": false,
+  "model_calls": 8,
+  "prompt_tokens": 104016,
+  "cached_tokens": 73856,
+  "list_cost_usd": 0.00682038,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 85796,
+  "parent_cached_tokens": 63104,
+  "parent_list_cost_usd": 0.00495572,
+  "child_model_calls": 4,
+  "child_prompt_tokens": 18220,
+  "child_cached_tokens": 10752,
+  "child_list_cost_usd": 0.00186466,
+  "agent_role_counts": {
+   "probe": 7,
+   "parent": 4,
+   "child": 4
+  },
+  "task_ttfct_ms": 29927.7,
+  "tool_counts": {
+   "read_file": 1
+  },
+  "max_spawn_depth": 1
+ },
+ {
+  "order": 2,
+  "task": "p5_conflict_provenance",
+  "arm": "delegated_aoa",
+  "repeat": 2,
+  "run_id": "phase5-conflict-n3-delegated_aoa-p5_conflict_provenance-r2",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 6
+  },
+  "wall_s": 60.12,
+  "timeout": false,
+  "model_calls": 8,
+  "prompt_tokens": 158529,
+  "cached_tokens": 110848,
+  "list_cost_usd": 0.00965668,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 140939,
+  "parent_cached_tokens": 100352,
+  "parent_list_cost_usd": 0.0079221,
+  "child_model_calls": 4,
+  "child_prompt_tokens": 17590,
+  "child_cached_tokens": 10496,
+  "child_list_cost_usd": 0.00173458,
+  "agent_role_counts": {
+   "probe": 7,
+   "parent": 4,
+   "child": 4
+  },
+  "task_ttfct_ms": 19806.2,
+  "tool_counts": {
+   "read_file": 1
+  },
+  "max_spawn_depth": 1
+ },
+ {
+  "order": 3,
+  "task": "p5_conflict_provenance",
+  "arm": "direct",
+  "repeat": 3,
+  "run_id": "phase5-conflict-n3-direct-p5_conflict_provenance-r3",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 6
+  },
+  "wall_s": 64.7,
+  "timeout": false,
+  "model_calls": 4,
+  "prompt_tokens": 82786,
+  "cached_tokens": 60928,
+  "list_cost_usd": 0.00477668,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 82786,
+  "parent_cached_tokens": 60928,
+  "parent_list_cost_usd": 0.00477668,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_cached_tokens": 0,
+  "child_list_cost_usd": 0,
+  "agent_role_counts": {
+   "probe": 4,
+   "parent": 4
+  },
+  "task_ttfct_ms": 31413.8,
+  "tool_counts": {
+   "search_files": 2,
+   "skill_view": 1,
+   "read_file": 2,
+   "tool_search": 1
+  },
+  "max_spawn_depth": 1
+ },
+ {
+  "order": 4,
+  "task": "p5_conflict_provenance",
+  "arm": "direct",
+  "repeat": 2,
+  "run_id": "phase5-conflict-n3-direct-p5_conflict_provenance-r2",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 6
+  },
+  "wall_s": 57.45,
+  "timeout": false,
+  "model_calls": 4,
+  "prompt_tokens": 81356,
+  "cached_tokens": 60416,
+  "list_cost_usd": 0.00535024,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 81356,
+  "parent_cached_tokens": 60416,
+  "parent_list_cost_usd": 0.00535024,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_cached_tokens": 0,
+  "child_list_cost_usd": 0,
+  "agent_role_counts": {
+   "probe": 4,
+   "parent": 4
+  },
+  "task_ttfct_ms": 37580.8,
+  "tool_counts": {
+   "read_file": 3,
+   "skill_view": 1,
+   "search_files": 1
+  },
+  "max_spawn_depth": 1
+ },
+ {
+  "order": 5,
+  "task": "p5_conflict_provenance",
+  "arm": "delegated_aoa",
+  "repeat": 1,
+  "run_id": "phase5-conflict-n3-delegated_aoa-p5_conflict_provenance-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 6
+  },
+  "wall_s": 80.53,
+  "timeout": false,
+  "model_calls": 10,
+  "prompt_tokens": 153167,
+  "cached_tokens": 118656,
+  "list_cost_usd": 0.00763023,
+  "parent_model_calls": 6,
+  "parent_prompt_tokens": 135921,
+  "parent_cached_tokens": 110464,
+  "parent_list_cost_usd": 0.00597335,
+  "child_model_calls": 4,
+  "child_prompt_tokens": 17246,
+  "child_cached_tokens": 8192,
+  "child_list_cost_usd": 0.00165688,
+  "agent_role_counts": {
+   "probe": 7,
+   "parent": 6,
+   "child": 4
+  },
+  "task_ttfct_ms": 51176.1,
+  "tool_counts": {
+   "read_file": 1
+  },
+  "max_spawn_depth": 1
+ },
+ {
+  "order": 6,
+  "task": "p5_conflict_provenance",
+  "arm": "direct",
+  "repeat": 1,
+  "run_id": "phase5-conflict-n3-direct-p5_conflict_provenance-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 6
+  },
+  "wall_s": 47.47,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 60821,
+  "cached_tokens": 40192,
+  "list_cost_usd": 0.00408973,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 60821,
+  "parent_cached_tokens": 40192,
+  "parent_list_cost_usd": 0.00408973,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_cached_tokens": 0,
+  "child_list_cost_usd": 0,
+  "agent_role_counts": {
+   "probe": 4,
+   "parent": 3
+  },
+  "task_ttfct_ms": 18379.7,
+  "tool_counts": {
+   "skill_view": 1,
+   "read_file": 3,
+   "tool_search": 1
+  },
+  "max_spawn_depth": 1
+ }
+]

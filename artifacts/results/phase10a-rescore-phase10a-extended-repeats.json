@@ -1,0 +1,164 @@
+[
+ {
+  "run_id": "phase10a-extended-repeats-C_full-p5_engineering_rootcause-r1",
+  "arm": "C_full",
+  "task": "p5_engineering_rootcause",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-C_full-recovery_final_report-r2",
+  "arm": "C_full",
+  "task": "recovery_final_report",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-A_ref-unseen_conflict_recommendation-r2",
+  "arm": "A_ref",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-C_full-unseen_conflict_recommendation-r2",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-D_full-recovery_final_report-r1",
+  "arm": "D_full",
+  "task": "recovery_final_report",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-A_ref-p5_engineering_rootcause-r2",
+  "arm": "A_ref",
+  "task": "p5_engineering_rootcause",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-D_full-p5_engineering_rootcause-r2",
+  "arm": "D_full",
+  "task": "p5_engineering_rootcause",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-C_full-p5_engineering_rootcause-r2",
+  "arm": "C_full",
+  "task": "p5_engineering_rootcause",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-D_full-unseen_conflict_recommendation-r2",
+  "arm": "D_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-A_ref-recovery_final_report-r2",
+  "arm": "A_ref",
+  "task": "recovery_final_report",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-D_full-recovery_final_report-r2",
+  "arm": "D_full",
+  "task": "recovery_final_report",
+  "repeat": 2,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-A_ref-p5_engineering_rootcause-r1",
+  "arm": "A_ref",
+  "task": "p5_engineering_rootcause",
+  "repeat": 1,
+  "old_quality_ok": false,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-D_full-unseen_conflict_recommendation-r1",
+  "arm": "D_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-A_ref-unseen_conflict_recommendation-r1",
+  "arm": "A_ref",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-C_full-recovery_final_report-r1",
+  "arm": "C_full",
+  "task": "recovery_final_report",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-A_ref-recovery_final_report-r1",
+  "arm": "A_ref",
+  "task": "recovery_final_report",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-D_full-p5_engineering_rootcause-r1",
+  "arm": "D_full",
+  "task": "p5_engineering_rootcause",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ },
+ {
+  "run_id": "phase10a-extended-repeats-C_full-unseen_conflict_recommendation-r1",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "old_quality_ok": true,
+  "new_quality_ok": true,
+  "missing_new": []
+ }
+]

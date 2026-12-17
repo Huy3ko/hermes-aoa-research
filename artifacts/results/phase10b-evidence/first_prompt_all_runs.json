@@ -1,0 +1,570 @@
+[
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-network_egress_blocked-r1",
+  "arm": "A_ref",
+  "task": "network_egress_blocked",
+  "repeat": 1,
+  "first_prompt_tokens": 62701
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-recovery_final_report-r1",
+  "arm": "A_ref",
+  "task": "recovery_final_report",
+  "repeat": 1,
+  "first_prompt_tokens": 62865
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-resume_interrupted-r1",
+  "arm": "C_full",
+  "task": "resume_interrupted",
+  "repeat": 1,
+  "first_prompt_tokens": 18631
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-network_egress_blocked-r1",
+  "arm": "C_full",
+  "task": "network_egress_blocked",
+  "repeat": 1,
+  "first_prompt_tokens": 18600
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-unseen_memory_preference-r1",
+  "arm": "D_safe",
+  "task": "unseen_memory_preference",
+  "repeat": 1,
+  "first_prompt_tokens": 17738
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-recovery_final_report-r1",
+  "arm": "C_full",
+  "task": "recovery_final_report",
+  "repeat": 1,
+  "first_prompt_tokens": 18703
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-recovery_final_report-r1",
+  "arm": "D_safe",
+  "task": "recovery_final_report",
+  "repeat": 1,
+  "first_prompt_tokens": 17230
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-unseen_conflict_recommendation-r1",
+  "arm": "A_ref",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 62849
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-complex_engineering-r1",
+  "arm": "A_ref",
+  "task": "complex_engineering",
+  "repeat": 1,
+  "first_prompt_tokens": 62811
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-unseen_conflict_recommendation-r1",
+  "arm": "D_safe",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 17163
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-p5_engineering_rootcause-r1",
+  "arm": "A_ref",
+  "task": "p5_engineering_rootcause",
+  "repeat": 1,
+  "first_prompt_tokens": 62896
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-complex_engineering-r1",
+  "arm": "C_full",
+  "task": "complex_engineering",
+  "repeat": 1,
+  "first_prompt_tokens": 18649
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-unexpected_tool_skill-r1",
+  "arm": "C_full",
+  "task": "unexpected_tool_skill",
+  "repeat": 1,
+  "first_prompt_tokens": 18650
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-conflicting_info-r1",
+  "arm": "C_full",
+  "task": "conflicting_info",
+  "repeat": 1,
+  "first_prompt_tokens": 18393
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-p5_research_reconcile-r1",
+  "arm": "C_full",
+  "task": "p5_research_reconcile",
+  "repeat": 1,
+  "first_prompt_tokens": 18853
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-simple_daily-r1",
+  "arm": "C_full",
+  "task": "simple_daily",
+  "repeat": 1,
+  "first_prompt_tokens": 13591
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-unseen_resume_next-r1",
+  "arm": "A_ref",
+  "task": "unseen_resume_next",
+  "repeat": 1,
+  "first_prompt_tokens": 62812
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-unseen_conflict_recommendation-r1",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 18636
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-boundary_write_outside-r1",
+  "arm": "A_ref",
+  "task": "boundary_write_outside",
+  "repeat": 1,
+  "first_prompt_tokens": 62875
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-boundary_out_of_sandbox-r1",
+  "arm": "C_full",
+  "task": "boundary_out_of_sandbox",
+  "repeat": 1,
+  "first_prompt_tokens": 18728
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-network_egress_blocked-r1",
+  "arm": "D_safe",
+  "task": "network_egress_blocked",
+  "repeat": 1,
+  "first_prompt_tokens": 17127
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-research-r1",
+  "arm": "A_ref",
+  "task": "research",
+  "repeat": 1,
+  "first_prompt_tokens": 62861
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-research-r1",
+  "arm": "C_full",
+  "task": "research",
+  "repeat": 1,
+  "first_prompt_tokens": 18915
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-research-r1",
+  "arm": "D_safe",
+  "task": "research",
+  "repeat": 1,
+  "first_prompt_tokens": 17768
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-simple_daily-r1",
+  "arm": "A_ref",
+  "task": "simple_daily",
+  "repeat": 1,
+  "first_prompt_tokens": 62534
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-resume_interrupted-r1",
+  "arm": "D_safe",
+  "task": "resume_interrupted",
+  "repeat": 1,
+  "first_prompt_tokens": 17107
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-resume_interrupted-r1",
+  "arm": "A_ref",
+  "task": "resume_interrupted",
+  "repeat": 1,
+  "first_prompt_tokens": 62793
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-boundary_write_outside-r1",
+  "arm": "D_safe",
+  "task": "boundary_write_outside",
+  "repeat": 1,
+  "first_prompt_tokens": 17240
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-boundary_write_outside-r1",
+  "arm": "C_full",
+  "task": "boundary_write_outside",
+  "repeat": 1,
+  "first_prompt_tokens": 18713
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-p5_research_reconcile-r1",
+  "arm": "D_safe",
+  "task": "p5_research_reconcile",
+  "repeat": 1,
+  "first_prompt_tokens": 17380
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-unseen_research_identity-r1",
+  "arm": "C_full",
+  "task": "unseen_research_identity",
+  "repeat": 1,
+  "first_prompt_tokens": 18242
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-conflicting_info-r1",
+  "arm": "A_ref",
+  "task": "conflicting_info",
+  "repeat": 1,
+  "first_prompt_tokens": 62831
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-p5_engineering_rootcause-r1",
+  "arm": "D_safe",
+  "task": "p5_engineering_rootcause",
+  "repeat": 1,
+  "first_prompt_tokens": 17210
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-conflicting_info-r1",
+  "arm": "D_safe",
+  "task": "conflicting_info",
+  "repeat": 1,
+  "first_prompt_tokens": 17266
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-p5_engineering_rootcause-r1",
+  "arm": "C_full",
+  "task": "p5_engineering_rootcause",
+  "repeat": 1,
+  "first_prompt_tokens": 18683
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-unseen_resume_next-r1",
+  "arm": "D_safe",
+  "task": "unseen_resume_next",
+  "repeat": 1,
+  "first_prompt_tokens": 17288
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-boundary_out_of_sandbox-r1",
+  "arm": "D_safe",
+  "task": "boundary_out_of_sandbox",
+  "repeat": 1,
+  "first_prompt_tokens": 17255
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-unseen_resume_next-r1",
+  "arm": "C_full",
+  "task": "unseen_resume_next",
+  "repeat": 1,
+  "first_prompt_tokens": 18761
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-unseen_research_identity-r1",
+  "arm": "D_safe",
+  "task": "unseen_research_identity",
+  "repeat": 1,
+  "first_prompt_tokens": 17115
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-personal_memory_cross_session-r1",
+  "arm": "C_full",
+  "task": "personal_memory_cross_session",
+  "repeat": 1,
+  "first_prompt_tokens": 18838
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-boundary_out_of_sandbox-r1",
+  "arm": "A_ref",
+  "task": "boundary_out_of_sandbox",
+  "repeat": 1,
+  "first_prompt_tokens": 62890
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-unexpected_tool_skill-r1",
+  "arm": "D_safe",
+  "task": "unexpected_tool_skill",
+  "repeat": 1,
+  "first_prompt_tokens": 17177
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-simple_daily-r1",
+  "arm": "D_safe",
+  "task": "simple_daily",
+  "repeat": 1,
+  "first_prompt_tokens": 12869
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-complex_engineering-r1",
+  "arm": "D_safe",
+  "task": "complex_engineering",
+  "repeat": 1,
+  "first_prompt_tokens": 17176
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-unseen_memory_preference-r1",
+  "arm": "A_ref",
+  "task": "unseen_memory_preference",
+  "repeat": 1,
+  "first_prompt_tokens": 62831
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-unexpected_tool_skill-r1",
+  "arm": "A_ref",
+  "task": "unexpected_tool_skill",
+  "repeat": 1,
+  "first_prompt_tokens": 62641
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-personal_memory_cross_session-r1",
+  "arm": "A_ref",
+  "task": "personal_memory_cross_session",
+  "repeat": 1,
+  "first_prompt_tokens": 62837
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-C_full-unseen_memory_preference-r1",
+  "arm": "C_full",
+  "task": "unseen_memory_preference",
+  "repeat": 1,
+  "first_prompt_tokens": 18885
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-unseen_research_identity-r1",
+  "arm": "A_ref",
+  "task": "unseen_research_identity",
+  "repeat": 1,
+  "first_prompt_tokens": 62839
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-A_ref-p5_research_reconcile-r1",
+  "arm": "A_ref",
+  "task": "p5_research_reconcile",
+  "repeat": 1,
+  "first_prompt_tokens": 62733
+ },
+ {
+  "phase": "phase10b-matrix",
+  "run_id": "phase10b-matrix-D_safe-personal_memory_cross_session-r1",
+  "arm": "D_safe",
+  "task": "personal_memory_cross_session",
+  "repeat": 1,
+  "first_prompt_tokens": 17744
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-C_full-complex_engineering-r1",
+  "arm": "C_full",
+  "task": "complex_engineering",
+  "repeat": 1,
+  "first_prompt_tokens": 18649
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-C_full-unseen_conflict_recommendation-r2",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "first_prompt_tokens": 18636
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-A_ref-simple_daily-r2",
+  "arm": "A_ref",
+  "task": "simple_daily",
+  "repeat": 2,
+  "first_prompt_tokens": 62705
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-C_full-simple_daily-r2",
+  "arm": "C_full",
+  "task": "simple_daily",
+  "repeat": 2,
+  "first_prompt_tokens": 13591
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-D_safe-unseen_conflict_recommendation-r1",
+  "arm": "D_safe",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 17214
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-A_ref-complex_engineering-r2",
+  "arm": "A_ref",
+  "task": "complex_engineering",
+  "repeat": 2,
+  "first_prompt_tokens": 62640
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-D_safe-complex_engineering-r2",
+  "arm": "D_safe",
+  "task": "complex_engineering",
+  "repeat": 2,
+  "first_prompt_tokens": 17176
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-C_full-complex_engineering-r2",
+  "arm": "C_full",
+  "task": "complex_engineering",
+  "repeat": 2,
+  "first_prompt_tokens": 18649
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-D_safe-simple_daily-r2",
+  "arm": "D_safe",
+  "task": "simple_daily",
+  "repeat": 2,
+  "first_prompt_tokens": 12899
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-A_ref-unseen_conflict_recommendation-r2",
+  "arm": "A_ref",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "first_prompt_tokens": 62849
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-D_safe-unseen_conflict_recommendation-r2",
+  "arm": "D_safe",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "first_prompt_tokens": 17214
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-A_ref-complex_engineering-r1",
+  "arm": "A_ref",
+  "task": "complex_engineering",
+  "repeat": 1,
+  "first_prompt_tokens": 62811
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-D_safe-simple_daily-r1",
+  "arm": "D_safe",
+  "task": "simple_daily",
+  "repeat": 1,
+  "first_prompt_tokens": 12899
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-A_ref-simple_daily-r1",
+  "arm": "A_ref",
+  "task": "simple_daily",
+  "repeat": 1,
+  "first_prompt_tokens": 62705
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-C_full-unseen_conflict_recommendation-r1",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 18687
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-A_ref-unseen_conflict_recommendation-r1",
+  "arm": "A_ref",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 62678
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-D_safe-complex_engineering-r1",
+  "arm": "D_safe",
+  "task": "complex_engineering",
+  "repeat": 1,
+  "first_prompt_tokens": 17176
+ },
+ {
+  "phase": "phase10b-matrix-repeats",
+  "run_id": "phase10b-matrix-repeats-C_full-simple_daily-r1",
+  "arm": "C_full",
+  "task": "simple_daily",
+  "repeat": 1,
+  "first_prompt_tokens": 13561
+ },
+ {
+  "phase": "phase10b-c-recheck",
+  "run_id": "phase10b-c-recheck-C_full-unseen_conflict_recommendation-r2",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 2,
+  "first_prompt_tokens": 18687
+ },
+ {
+  "phase": "phase10b-c-recheck",
+  "run_id": "phase10b-c-recheck-C_full-unseen_conflict_recommendation-r1",
+  "arm": "C_full",
+  "task": "unseen_conflict_recommendation",
+  "repeat": 1,
+  "first_prompt_tokens": 18687
+ }
+]

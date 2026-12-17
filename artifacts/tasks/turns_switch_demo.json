@@ -1,0 +1,4 @@
+[
+ "Analysiere die Fixture-Datei <AOA_LAB_ROOT>/fixtures/engineering/context_engine_fixture.py und beschreibe Signatur und Parameter von select_context, die genannte Aufrufstelle und die Cache-Auswirkung.",
+ "Neue Aufgabe: Recherchiere in den Fixture-Quellen, welche Issue-Nummer und welcher Titel in fixtures/research/issue_notes.md stehen."
+]

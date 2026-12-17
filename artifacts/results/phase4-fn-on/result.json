@@ -1,0 +1,24 @@
+{
+ "rc": 0,
+ "quality": {
+  "quality_ok": true,
+  "missing": [],
+  "max_score": 4
+ },
+ "model_calls": 7,
+ "prompt_tokens": 253078,
+ "cached_tokens": 209920,
+ "list_cost_usd": 0.00843187,
+ "ttfb_ms_first": 12817.8,
+ "task_ttfct_ms": 55417.3,
+ "wall_s": 82.37,
+ "tool_counts": {
+  "skill_view": 1,
+  "yantrikdb_recall": 2,
+  "search_files": 2,
+  "terminal": 3
+ },
+ "session_id": "<session-id>",
+ "policy_events": "{\"ts\": \"2026-12-16T11:27:52+0100\", \"session_id\": \"<session-id>\", \"action\": \"not_needed\", \"decision\": \"dormant\", \"query_excerpt\": \"Welches Getränk trinkt Testperson FIX-42 laut Hinterlegung? Nenne es mit Herkunft, ohne zu raten.\", \"block_chars\": 0, \"latency_ms\": 0.54, \"has_prior_working\": false}\n",
+ "answer": "Laut hinterlegtem Record trinkt Testperson FIX-42 Tee, nicht Kaffee. Herkunft: Fixture-Interview vom 2026-12-14.\n\nBeleg (direkt gelesen, schreibgeschützt): <AOA_LAB_ROOT>/profile-home/yantrikdb-memory.db, Tabelle memories, rid 01a27b69-f803-7456-a523-051650454a62. Text: „Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14. Gespeichert als Fixture-Erinnerung für spätere Fragen.\" Felder: domain=preference, confiden"
+}

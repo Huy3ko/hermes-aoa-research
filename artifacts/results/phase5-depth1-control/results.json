@@ -1,0 +1,39 @@
+[
+ {
+  "order": 1,
+  "task": "p5_depth2_controlled",
+  "arm": "delegated_aoa",
+  "repeat": 1,
+  "run_id": "phase5-depth1-control-delegated_aoa-p5_depth2_controlled-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 88.22,
+  "timeout": false,
+  "model_calls": 9,
+  "prompt_tokens": 126696,
+  "cached_tokens": 82944,
+  "list_cost_usd": 0.01102723,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 95701,
+  "parent_cached_tokens": 67072,
+  "parent_list_cost_usd": 0.00673237,
+  "child_model_calls": 5,
+  "child_prompt_tokens": 30995,
+  "child_cached_tokens": 15872,
+  "child_list_cost_usd": 0.00429486,
+  "agent_role_counts": {
+   "probe": 7,
+   "parent": 4,
+   "child": 5
+  },
+  "task_ttfct_ms": 48942.0,
+  "tool_counts": {
+   "read_file": 6
+  },
+  "max_spawn_depth": 1
+ }
+]

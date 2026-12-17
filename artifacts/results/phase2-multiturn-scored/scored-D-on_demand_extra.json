@@ -1,0 +1,48 @@
+{
+ "variant": "D",
+ "scenario": "on_demand_extra",
+ "turns": [
+  {
+   "turn": 1,
+   "run_id": "phase2-multiturn-scored-D-on_demand_extra-t1",
+   "rc": 0,
+   "wall_s": 61.54,
+   "model_calls": 6,
+   "prompt_tokens": 123337,
+   "cached_tokens": 101504,
+   "list_cost_usd": 0.00880172,
+   "tools_this_turn": {
+    "read_file": 2,
+    "search_files": 1,
+    "terminal": 1,
+    "yantrikdb_tasks": 3
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  },
+  {
+   "turn": 2,
+   "run_id": "phase2-multiturn-scored-D-on_demand_extra-t2",
+   "rc": 0,
+   "wall_s": 28.12,
+   "model_calls": 2,
+   "prompt_tokens": 44090,
+   "cached_tokens": 43136,
+   "list_cost_usd": 0.00072142,
+   "tools_this_turn": {
+    "yantrikdb_tasks": 1
+   },
+   "quality_ok": true,
+   "missing": [],
+   "session_id": "<session-id>"
+  }
+ ],
+ "all_quality_ok": true,
+ "total_cost_usd": 0.00952314,
+ "total_wall_s": 89.66,
+ "lease_events_file": "phase2-multiturn-scored-D-on_demand_extra-t2/lease-events.jsonl",
+ "session_ids": [
+  "<session-id>"
+ ]
+}

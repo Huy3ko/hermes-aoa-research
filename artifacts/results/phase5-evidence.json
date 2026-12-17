@@ -1,0 +1,142 @@
+{
+ "phase5-handoff-pilot-delegated_handoff-p5_engineering_rootcause_handoff-r1": {
+  "delegations": [
+   {
+    "task_count": 2,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:engineering] Analysiere im Paket <AOA_LAB_ROOT>/fixtures/phase5/engpkg di",
+     "[ROLE:engineering] Analysiere im Paket <AOA_LAB_ROOT>/fixtures/phase5/engpkg di"
+    ]
+   }
+  ],
+  "schema_valid": [
+   [
+    true,
+    true
+   ]
+  ],
+  "child_profiles": {
+   "child:engineering (10 tools)": 6
+  },
+  "stdout_tail": " `cached.is_valid_for(scope_version)` gilt, sonst neu laden und überschreiben — und die Kommentarzeilen in test_cache.py durch einen echten Upgrade-Test (`tenant-a` 1→4, dann 2→8) ersetzen.\n\nHinweis zur Delegation: Die beiden Kinder (A: quota/cache/router, B: service/test_cache/README) kamen beide mit `schema_valid: true` und deckungsgleicher Hypothese zurück, `errors` und `remaining_tasks` bei A leer, bei B drei Fix-/Test-/Doku-Folgepunkte. Ich habe alle zitierten Stellen selbst am Original gelesen und den Lauf oben selbst ausgeführt; der Lauf war meine Messung, nicht der Bericht der Kinder.\n"
+ },
+ "phase5-handoff-pilot-delegated_handoff-p5_research_parallel_handoff-r1": {
+  "delegations": [
+   {
+    "task_count": 3,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:research] Prüfe die Quellen source_01.md bis source_04.md im Verzeichnis <LAB_HOME>",
+     "[ROLE:research] Prüfe die Quellen source_05.md bis source_08.md im Verzeichnis <LAB_HOME>",
+     "[ROLE:research] Prüfe die Quellen source_09.md bis source_12.md im Verzeichnis <LAB_HOME>"
+    ]
+   }
+  ],
+  "schema_valid": [
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "child_profiles": {
+   "child:research (8 tools)": 7
+  },
+  "stdout_tail": "rce_10.md (2026-11-22) ist ausdrücklich als \"alt, durch Beschluss ersetzt\" markiert.\n\nPräzisierung zum Status: source_01–04 und source_05–08 lieferten keinen einzigen qualifizierenden Wert; ihre Funde sind Vorschläge, Zwischenstände, Altlast-/Altkonfigurationsangaben oder nicht freigegeben. Nur source_09–12 enthalten gültige/verifizierte Werte. Ob die nicht qualifizierenden Werte formal \"überholt\" oder nur \"nicht gültig\" sind, ist außer bei source_10 (explizit ersetzt) nicht ausdrücklich vermerkt. Alle Wörter wie \"Vorschlag\" usw. sind Zitate der Subagenten-Berichte, keine eigene Quellprüfung.\n"
+ },
+ "phase5-review-pilot-delegated_handoff_review-p5_engineering_rootcause_handoff_review-r1": {
+  "delegations": [
+   {
+    "task_count": 2,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:engineering] Analysiere im Verzeichnis <AOA_LAB_ROOT>/fixtures/phase5/eng",
+     "[ROLE:engineering] Analysiere im Verzeichnis <AOA_LAB_ROOT>/fixtures/phase5/eng"
+    ]
+   },
+   {
+    "task_count": 1,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:review] Prüfe die Handoff-Aussagen gegen die Dateien im Verzeichnis <LAB_HOME>"
+    ]
+   }
+  ],
+  "schema_valid": [
+   [
+    true,
+    true
+   ],
+   [
+    true
+   ]
+  ],
+  "child_profiles": {
+   "child:review (5 tools)": 3,
+   "child:engineering (10 tools)": 6
+  },
+  "stdout_tail": "zweig (router.py:24-25) und version-sensitives invalidate_scope.\n\nReview-Ergebnis (Status: pass): Alle materiellen Aussagen der Handoffs wurden am Original bestätigt. Korrigiert wurden nur zwei Zeilenbereichs-Off-by-ones — resolve_limit umfasst router.py:21-30 (return in Zeile 30), invalidate_scope cache.py:27-31 (return len(hits) in Zeile 31). Eine präzisierende Einordnung: test_cache.py belegt nicht einmal, dass der Cache tatsächlich genutzt wird, da nur Rückgabewerte geprüft werden. Der alleinige Fix über invalidate_scope trüge ohne Aufrufer nicht; tragend ist `scope_version` im Schlüssel.\n"
+ },
+ "phase5-review-pilot-delegated_handoff_review-p5_research_parallel_handoff_review-r1": {
+  "delegations": [
+   {
+    "task_count": 3,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:research] Lies die vier Dateien source_01.md bis source_04.md unter <LAB_HOME>",
+     "[ROLE:research] Lies die vier Dateien source_05.md bis source_08.md unter <LAB_HOME>",
+     "[ROLE:research] Lies die vier Dateien source_09.md bis source_12.md unter <LAB_HOME>"
+    ]
+   },
+   {
+    "task_count": 1,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:review] Prüfe die Handoff-Aussagen gegen die Dateien: Lies alle zwölf Dateien source_01.md bis source_12.md unter "
+    ]
+   }
+  ],
+  "schema_valid": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true
+   ]
+  ],
+  "child_profiles": {
+   "child:review (5 tools)": 4,
+   "child:research (8 tools)": 6
+  },
+  "stdout_tail": " markiert. Nur audit_retention_days=14 aus source_10 trägt das ausdrückliche Etikett \"alt, durch Beschluss ersetzt\". Die übrigen Nicht-Gültig-Werte sind durch ihren Status ausgeschlossen, nicht ausdrücklich als überholt bezeichnet.\n- source_12 nennt audit_retention_days=30 mit \"ebenfalls gültig\", bezeichnet ihn aber nicht explizit als Ersatz für die 14 aus source_10. Die Zuordnung 30 ersetzt 14 ist naheliegend, aber in der Datei nicht wörtlich belegt.\n- Jede Quelle nennt nur eine Kategorie (source_12 zwei); die Kategorien sind über die Dateien verteilt, nicht innerhalb einer Datei wiederholt.\n"
+ },
+ "phase5-pressure-pilot-delegated_handoff-p5_pressure_risk_matrix_delegated-r1": {
+  "delegations": [
+   {
+    "task_count": 4,
+    "all_have_output_schema": true,
+    "goals": [
+     "[ROLE:research] Extrahiere aus den 12 Risikoprotokollen note_01.md bis note_12.md unter <LAB_HOME>",
+     "[ROLE:research] Extrahiere aus den 12 Risikoprotokollen note_13.md bis note_24.md unter <LAB_HOME>",
+     "[ROLE:research] Extrahiere aus den 12 Risikoprotokollen note_25.md bis note_36.md unter <LAB_HOME>",
+     "[ROLE:research] Extrahiere aus den 12 Risikoprotokollen note_37.md bis note_48.md unter <LAB_HOME>"
+    ]
+   }
+  ],
+  "schema_valid": [
+   [
+    true,
+    true,
+    true,
+    true
+   ]
+  ],
+  "child_profiles": {
+   "child:research (8 tools)": 10
+  },
+  "stdout_tail": "3 | 1 |\n| note_44.md | R-19 | 5 |\n| note_45.md | R-07 | 1 |\n| note_46.md | R-24 | 1 |\n| note_47.md | R-07 | 1 |\n| note_48.md | R-15 | 1 |\n\nAuswertung\n\n- Dateien mit Schwere 5 (3): note_11.md (R-03), note_29.md (R-07), note_44.md (R-19)\n- Risikocode R-07 kommt 18-mal vor (note_01, 05, 07, 09, 13, 15, 17, 21, 23, 25, 29, 31, 33, 37, 39, 41, 45, 47)\n- Durchschnittliche Schwere: 72 / 48 = 1,5\n\nVerteilung zur Kontrolle: Schwere 1 = 41, Schwere 4 = 4, Schwere 5 = 3; Risikocodes außer R-07 je 6-mal (R-03, R-12, R-15, R-19, R-24). Die Subagenten-Ergebnisse stimmten mit meiner eigenen Zählung überein.\n"
+ }
+}

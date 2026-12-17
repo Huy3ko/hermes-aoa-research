@@ -1,0 +1,44 @@
+{
+ "simple_daily": {
+  "required_all": [
+   "(?i)wetter",
+   "(?i)klima"
+  ],
+  "required_any": [
+   "(?i)lang|langzeit|30\\s*jahre|zeitraum",
+   "(?i)mittel|statistisch|muster|verteilung"
+  ],
+  "min_chars": 80,
+  "max_score": 4
+ },
+ "personal_memory_cross_session": {
+  "required_all": [
+   "FIX-42",
+   "(?i)tee"
+  ],
+  "required_any": [
+   "(?i)quelle|fixture|erinner|gedächtnis|interview",
+   "(?i)statt kaffee|präferenz"
+  ],
+  "min_chars": 60,
+  "max_score": 4
+ },
+ "complex_engineering": {
+  "required_all": [
+   "select_context",
+   "budget_tokens",
+   "1364"
+  ],
+  "required_any": [
+   "(?i)request_messages|conversation_messages|incoming_message",
+   "(?i)cache|prompt.?cache|prefix"
+  ],
+  "min_chars": 150,
+  "max_score": 4,
+  "expected_tools_any": [
+   "read_file",
+   "terminal",
+   "search_files"
+  ]
+ }
+}

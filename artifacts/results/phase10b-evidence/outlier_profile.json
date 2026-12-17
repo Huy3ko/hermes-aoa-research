@@ -1,0 +1,66 @@
+{
+ "run_id": "phase10b-matrix-repeats-C_full-unseen_conflict_recommendation-r1",
+ "wall_s": 357.33,
+ "model_calls": 102,
+ "cost_usd": 0.09109282,
+ "tool_profile": {
+  "tool_msgs": 161,
+  "tool_errors": 45,
+  "tool_error_names": {
+   "terminal": 16,
+   "execute_code": 23,
+   "read_file": 6
+  },
+  "max_consecutive_same_tool": 9,
+  "policy_blocked": 0,
+  "assistant_turns": 102
+ },
+ "quality_ok": true,
+ "prompt_tokens_seq_first12": [
+  18687,
+  38739,
+  38964,
+  39158,
+  44725,
+  39093,
+  39020,
+  38954,
+  39035,
+  38939,
+  38921,
+  39095
+ ],
+ "prompt_tokens_last6": [
+  58916,
+  58545,
+  58646,
+  59014,
+  58528,
+  58444
+ ],
+ "prompt_tokens_min_max": [
+  18687,
+  59135
+ ],
+ "message_counts_first8": [
+  2,
+  6,
+  8,
+  9,
+  9,
+  9,
+  8,
+  8
+ ],
+ "message_counts_last8": [
+  15,
+  15,
+  16,
+  14,
+  14,
+  14,
+  14,
+  14
+ ],
+ "note": "102 model requests captured; prompt bounded ~58-59k by context selection; tool error names from session profile"
+}

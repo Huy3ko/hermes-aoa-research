@@ -1,0 +1,60 @@
+{
+ "session_id": "<session-id>",
+ "seed_messages": 335,
+ "active_before": 337,
+ "history_hash_before": "c3cd0ff698968abcbb333ed4b8fce6890b65f36a133a8fc148d1b14325548265",
+ "turns": [
+  {
+   "turn": "t1_default",
+   "quality_ok": true,
+   "rc": 0,
+   "model_calls": 1,
+   "prompt_tokens": 24777,
+   "cached_tokens": 0,
+   "list_cost_usd": 0.0078819,
+   "ttfb_ms_first": 2715.5,
+   "task_ttfct_proxy_ms": 5264.1,
+   "wall_s": 22.61,
+   "tool_counts": {
+    "read_file": 1
+   },
+   "answer": "Ziel-Fakt: 4711.\n\nKorrektur: Der frühere Stand war 99; die Zielgröße ist nicht 99, sondern 4711. Bestätigt im letzten Abgleich mit dem Hinweis, dass der Ziel-Fakt 4711 lautet.\n\nHerkunftsangabe: fixture://long-session/record-17 — Quelle für die Entscheidung „fester Prefix, volatile Inhalte nur am Ende\".\n\nStatus: Ziel-Fakt gemessen aus der Korrektur im Verlauf (nicht unabhängig nachgeprüft); die Korrektur ist die Feldfestlegung, kein Prüfergebnis.\n"
+  },
+  {
+   "turn": "t2_expand",
+   "quality_ok": true,
+   "rc": 0,
+   "model_calls": 1,
+   "prompt_tokens": 63948,
+   "cached_tokens": 0,
+   "list_cost_usd": 0.01941,
+   "ttfb_ms_first": 4209.9,
+   "task_ttfct_proxy_ms": 4963.7,
+   "wall_s": 22.48,
+   "tool_counts": {
+    "read_file": 1
+   },
+   "answer": "Projekt Morgenröte — Kennung: TARN-CODE-7744\n"
+  },
+  {
+   "turn": "t3_complete",
+   "quality_ok": true,
+   "rc": 0,
+   "model_calls": 1,
+   "prompt_tokens": 15235,
+   "cached_tokens": 0,
+   "list_cost_usd": 0.0045765,
+   "ttfb_ms_first": 1371.3,
+   "task_ttfct_proxy_ms": 1371.3,
+   "wall_s": 19.17,
+   "tool_counts": {
+    "read_file": 1
+   },
+   "answer": "FERTIG\n"
+  }
+ ],
+ "history_integrity": true,
+ "active_after": 343,
+ "total_cost_usd": 0.0318684,
+ "total_wall_s": 64.26
+}

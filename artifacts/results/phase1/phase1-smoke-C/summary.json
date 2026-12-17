@@ -1,0 +1,39 @@
+{
+ "run_id": "phase1-smoke-C",
+ "variant": "C",
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 34.56,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "skills_list": 1,
+  "skill_view": 1
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "C",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true
+ },
+ "requests_total": 7,
+ "model_calls": 3,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 138591,
+ "cached_tokens": 87552,
+ "completion_tokens": 646,
+ "reasoning_tokens": 458,
+ "list_cost_usd": 0.00830611,
+ "ttfb_ms_first": 3990.2,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 3990.2,
+ "total_ms_first": 5208.2,
+ "total_ms_all_calls": 11114.2,
+ "request_bytes_first": 149635,
+ "response_bytes_total": 40874
+}

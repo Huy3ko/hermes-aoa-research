@@ -1,0 +1,43 @@
+{
+ "run_id": "phase2-multiturn-D-switch-eng-research-t1",
+ "variant": "D",
+ "cache_nonce": "switch-demo-2",
+ "sandbox": true,
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 34.27,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "read_file": 1,
+  "search_files": 3
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "D",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true,
+  "capability_lease": true,
+  "defer_count": 47
+ },
+ "requests_total": 7,
+ "model_calls": 3,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 58268,
+ "cached_tokens": 37120,
+ "completion_tokens": 1185,
+ "reasoning_tokens": 280,
+ "list_cost_usd": 0.00399456,
+ "ttfb_ms_first": 3969.5,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 3969.5,
+ "total_ms_first": 3970.0,
+ "total_ms_all_calls": 13919.4,
+ "request_bytes_first": 68926,
+ "response_bytes_total": 18257
+}

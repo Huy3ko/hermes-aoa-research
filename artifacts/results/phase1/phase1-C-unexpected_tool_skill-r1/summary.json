@@ -1,0 +1,38 @@
+{
+ "run_id": "phase1-C-unexpected_tool_skill-r1",
+ "variant": "C",
+ "rc": 0,
+ "timeout": false,
+ "wall_s": 36.25,
+ "session_id": "<session-id>",
+ "tool_counts": {
+  "skills_list": 1
+ },
+ "success_proc": true,
+ "variant_state": {
+  "variant": "C",
+  "router_sha256": "2a2013db5bf3a53354e855b50274a6961b0ed3f7aef32378918a62c267c8ab00",
+  "router_bytes": 3809,
+  "hide_skill_index": true
+ },
+ "requests_total": 6,
+ "model_calls": 2,
+ "statuses": [
+  200,
+  405
+ ],
+ "errors": [],
+ "model": "deepseek-v4.1-flash",
+ "prompt_tokens": 87656,
+ "cached_tokens": 37376,
+ "completion_tokens": 964,
+ "reasoning_tokens": 705,
+ "list_cost_usd": 0.00823253,
+ "ttfb_ms_first": 6185.3,
+ "ttfct_ms_first": null,
+ "tt_reasoning_ms_first": 6185.3,
+ "total_ms_first": 6688.7,
+ "total_ms_all_calls": 16093.6,
+ "request_bytes_first": 149633,
+ "response_bytes_total": 59264
+}

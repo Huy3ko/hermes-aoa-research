@@ -1,0 +1,93 @@
+[
+ {
+  "order": 1,
+  "task": "personal_memory_cross_session",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-dense-ablation-lease_memory-personal_memory_cross_session-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 26.89,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 39003,
+  "cached_tokens": 18816,
+  "list_cost_usd": 0.0035357,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 39003,
+  "parent_list_cost_usd": 0.0035357,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 6553.0,
+  "tool_counts": {
+   "yantrikdb_recall": 2
+  }
+ },
+ {
+  "order": 2,
+  "task": "personal_memory_cross_session",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-dense-ablation-lease_context-personal_memory_cross_session-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 32.8,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 56339,
+  "cached_tokens": 19072,
+  "list_cost_usd": 0.00604867,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 56339,
+  "parent_list_cost_usd": 0.00604867,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 9989.6,
+  "tool_counts": {
+   "yantrikdb_recall": 1,
+   "skill_view": 1
+  }
+ },
+ {
+  "order": 3,
+  "task": "personal_memory_cross_session",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-dense-ablation-lease-personal_memory_cross_session-r1",
+  "cache_mode": "cold_attempt",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 27.93,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 38371,
+  "cached_tokens": 18944,
+  "list_cost_usd": 0.00314788,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 38371,
+  "parent_list_cost_usd": 0.00314788,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 9179.1,
+  "tool_counts": {
+   "yantrikdb_recall": 1
+  }
+ }
+]

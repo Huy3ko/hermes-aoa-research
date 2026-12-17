@@ -1,0 +1,623 @@
+[
+ {
+  "order": 1,
+  "task": "research",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-research-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 26.71,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 58598,
+  "cached_tokens": 19456,
+  "list_cost_usd": 0.00629087,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 58598,
+  "parent_list_cost_usd": 0.00629087,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 6062.8,
+  "tool_counts": {
+   "read_file": 3,
+   "search_files": 1
+  }
+ },
+ {
+  "order": 2,
+  "task": "simple_daily",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 22.2,
+  "timeout": false,
+  "model_calls": 1,
+  "prompt_tokens": 13589,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.00213315,
+  "parent_model_calls": 1,
+  "parent_prompt_tokens": 13589,
+  "parent_list_cost_usd": 0.00213315,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 3480.4,
+  "tool_counts": {}
+ },
+ {
+  "order": 3,
+  "task": "personal_memory_cross_session",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 28.73,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 38535,
+  "cached_tokens": 19072,
+  "list_cost_usd": 0.00327787,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 38535,
+  "parent_list_cost_usd": 0.00327787,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 6876.3,
+  "tool_counts": {
+   "yantrikdb_recall": 1
+  }
+ },
+ {
+  "order": 4,
+  "task": "personal_memory_cross_session",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 29.54,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 38492,
+  "cached_tokens": 18688,
+  "list_cost_usd": 0.00344846,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 38492,
+  "parent_list_cost_usd": 0.00344846,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 8664.9,
+  "tool_counts": {
+   "yantrikdb_recall": 1
+  }
+ },
+ {
+  "order": 5,
+  "task": "unexpected_tool_skill",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-unexpected_tool_skill-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 36.62,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 86926,
+  "cached_tokens": 51200,
+  "list_cost_usd": 0.0062925,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 86926,
+  "parent_list_cost_usd": 0.0062925,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 16830.9,
+  "tool_counts": {
+   "search_files": 3,
+   "skills_list": 1
+  }
+ },
+ {
+  "order": 6,
+  "task": "resume_interrupted",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-resume_interrupted-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 62.71,
+  "timeout": false,
+  "model_calls": 6,
+  "prompt_tokens": 123586,
+  "cached_tokens": 101376,
+  "list_cost_usd": 0.00509002,
+  "parent_model_calls": 6,
+  "parent_prompt_tokens": 123586,
+  "parent_list_cost_usd": 0.00509002,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 41484.7,
+  "tool_counts": {
+   "read_file": 3,
+   "search_files": 5
+  }
+ },
+ {
+  "order": 7,
+  "task": "complex_engineering",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 33.2,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 38233,
+  "cached_tokens": 18944,
+  "list_cost_usd": 0.00363418,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 38233,
+  "parent_list_cost_usd": 0.00363418,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 12219.5,
+  "tool_counts": {
+   "read_file": 1
+  }
+ },
+ {
+  "order": 8,
+  "task": "unexpected_tool_skill",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-unexpected_tool_skill-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 31.09,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 50196,
+  "cached_tokens": 18816,
+  "list_cost_usd": 0.00523265,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 50196,
+  "parent_list_cost_usd": 0.00523265,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 10868.1,
+  "tool_counts": {
+   "skills_list": 1
+  }
+ },
+ {
+  "order": 9,
+  "task": "complex_engineering",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 85.39,
+  "timeout": false,
+  "model_calls": 5,
+  "prompt_tokens": 101354,
+  "cached_tokens": 59136,
+  "list_cost_usd": 0.00811271,
+  "parent_model_calls": 5,
+  "parent_prompt_tokens": 101354,
+  "parent_list_cost_usd": 0.00811271,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 55450.8,
+  "tool_counts": {
+   "search_files": 3,
+   "read_file": 2,
+   "execute_code": 1
+  }
+ },
+ {
+  "order": 10,
+  "task": "simple_daily",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 24.75,
+  "timeout": false,
+  "model_calls": 1,
+  "prompt_tokens": 13588,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.0021192,
+  "parent_model_calls": 1,
+  "parent_prompt_tokens": 13588,
+  "parent_list_cost_usd": 0.0021192,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 6008.3,
+  "tool_counts": {}
+ },
+ {
+  "order": 11,
+  "task": "personal_memory_cross_session",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-personal_memory_cross_session-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 32.25,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 38515,
+  "cached_tokens": 19072,
+  "list_cost_usd": 0.00328867,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 38515,
+  "parent_list_cost_usd": 0.00328867,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 12500.4,
+  "tool_counts": {
+   "yantrikdb_recall": 1
+  }
+ },
+ {
+  "order": 12,
+  "task": "complex_engineering",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-complex_engineering-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 58.64,
+  "timeout": false,
+  "model_calls": 4,
+  "prompt_tokens": 79099,
+  "cached_tokens": 58368,
+  "list_cost_usd": 0.00415775,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 79099,
+  "parent_list_cost_usd": 0.00415775,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 32661.5,
+  "tool_counts": {
+   "read_file": 2,
+   "search_files": 1
+  }
+ },
+ {
+  "order": 13,
+  "task": "unexpected_tool_skill",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-unexpected_tool_skill-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 30.88,
+  "timeout": false,
+  "model_calls": 2,
+  "prompt_tokens": 50145,
+  "cached_tokens": 18944,
+  "list_cost_usd": 0.00526858,
+  "parent_model_calls": 2,
+  "parent_prompt_tokens": 50145,
+  "parent_list_cost_usd": 0.00526858,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 12204.6,
+  "tool_counts": {
+   "skills_list": 1
+  }
+ },
+ {
+  "order": 14,
+  "task": "research",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-research-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 41.41,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 58400,
+  "cached_tokens": 19584,
+  "list_cost_usd": 0.00628495,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 58400,
+  "parent_list_cost_usd": 0.00628495,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 3685.5,
+  "tool_counts": {
+   "read_file": 3,
+   "search_files": 1
+  }
+ },
+ {
+  "order": 15,
+  "task": "resume_interrupted",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-resume_interrupted-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 70.63,
+  "timeout": false,
+  "model_calls": 8,
+  "prompt_tokens": 179918,
+  "cached_tokens": 151552,
+  "list_cost_usd": 0.00621256,
+  "parent_model_calls": 8,
+  "parent_prompt_tokens": 179918,
+  "parent_list_cost_usd": 0.00621256,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 45947.3,
+  "tool_counts": {
+   "read_file": 6,
+   "execute_code": 1,
+   "search_files": 4
+  }
+ },
+ {
+  "order": 16,
+  "task": "conflicting_info",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-conflicting_info-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 41.41,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 56441,
+  "cached_tokens": 37248,
+  "list_cost_usd": 0.0038889,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 56441,
+  "parent_list_cost_usd": 0.0038889,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 11844.7,
+  "tool_counts": {
+   "search_files": 1,
+   "read_file": 3
+  }
+ },
+ {
+  "order": 17,
+  "task": "conflicting_info",
+  "arm": "lease_context",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_context-conflicting_info-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 51.32,
+  "timeout": false,
+  "model_calls": 4,
+  "prompt_tokens": 139187,
+  "cached_tokens": 94336,
+  "list_cost_usd": 0.00800546,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 139187,
+  "parent_list_cost_usd": 0.00800546,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 23465.3,
+  "tool_counts": {
+   "terminal": 1,
+   "skills_list": 1,
+   "read_file": 2,
+   "skill_view": 1,
+   "search_files": 1
+  }
+ },
+ {
+  "order": 18,
+  "task": "conflicting_info",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-conflicting_info-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 41.92,
+  "timeout": false,
+  "model_calls": 4,
+  "prompt_tokens": 77558,
+  "cached_tokens": 56320,
+  "list_cost_usd": 0.00433386,
+  "parent_model_calls": 4,
+  "parent_prompt_tokens": 77558,
+  "parent_list_cost_usd": 0.00433386,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 2367.7,
+  "tool_counts": {
+   "read_file": 3,
+   "search_files": 1
+  }
+ },
+ {
+  "order": 19,
+  "task": "research",
+  "arm": "lease",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease-research-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 41.35,
+  "timeout": false,
+  "model_calls": 3,
+  "prompt_tokens": 58897,
+  "cached_tokens": 38784,
+  "list_cost_usd": 0.0035593,
+  "parent_model_calls": 3,
+  "parent_prompt_tokens": 58897,
+  "parent_list_cost_usd": 0.0035593,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 20971.1,
+  "tool_counts": {
+   "search_files": 2,
+   "read_file": 2
+  }
+ },
+ {
+  "order": 20,
+  "task": "resume_interrupted",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-resume_interrupted-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 80.17,
+  "timeout": false,
+  "model_calls": 8,
+  "prompt_tokens": 195895,
+  "cached_tokens": 166912,
+  "list_cost_usd": 0.00735739,
+  "parent_model_calls": 8,
+  "parent_prompt_tokens": 195895,
+  "parent_list_cost_usd": 0.00735739,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 48183.5,
+  "tool_counts": {
+   "read_file": 5,
+   "execute_code": 1,
+   "terminal": 5
+  }
+ },
+ {
+  "order": 21,
+  "task": "simple_daily",
+  "arm": "lease_memory",
+  "repeat": 1,
+  "run_id": "phase6-ablation-n1-lease_memory-simple_daily-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "wall_s": 23.0,
+  "timeout": false,
+  "model_calls": 1,
+  "prompt_tokens": 13590,
+  "cached_tokens": 0,
+  "list_cost_usd": 0.0021843,
+  "parent_model_calls": 1,
+  "parent_prompt_tokens": 13590,
+  "parent_list_cost_usd": 0.0021843,
+  "child_model_calls": 0,
+  "child_prompt_tokens": 0,
+  "child_list_cost_usd": 0,
+  "task_ttfct_ms": 4095.9,
+  "tool_counts": {}
+ }
+]

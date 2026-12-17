@@ -1,0 +1,17 @@
+{
+ "file": "<AOA_LAB_ROOT>/results/phase0/phase0-baseline-20261215/request-0007.json",
+ "model": "deepseek-v4.1-flash",
+ "messages": 2,
+ "system_chars": 110687,
+ "system_tokens_est": 28166,
+ "skills_index_chars": 8477,
+ "skills_index_tokens_est": 2122,
+ "router_auto_block_chars": 84908,
+ "router_auto_block_tokens_est": 21678,
+ "tools_count": 62,
+ "tools_json_bytes": 126837,
+ "tools_tokens_est": 31710,
+ "conversation_tokens_est": 1977,
+ "total_est": 61853,
+ "stream": true
+}

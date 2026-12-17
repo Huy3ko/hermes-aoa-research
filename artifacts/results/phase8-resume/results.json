@@ -1,0 +1,375 @@
+{
+ "meta": {
+  "repeats": 3,
+  "stale_after": 1.0
+ },
+ "A_budget": [
+  {
+   "rep": 1,
+   "asks": [
+    {
+     "http": 200,
+     "error": null,
+     "ms": 2972.8,
+     "tokens": 333
+    },
+    {
+     "http": 200,
+     "error": null,
+     "ms": 2467.1,
+     "tokens": 289
+    },
+    {
+     "http": 429,
+     "error": "budget_exhausted",
+     "ms": 1.8,
+     "tokens": null
+    }
+   ],
+   "budget_after_asks": {
+    "task_id": "T-budget-asks-1",
+    "contract": {
+     "goal": "Budgettest asks",
+     "budget": {
+      "llm_asks": 2,
+      "llm_tokens": 40000
+     }
+    },
+    "used": {
+     "llm_asks_used": 2,
+     "llm_tokens_used": 622
+    },
+    "budget": {
+     "llm_asks": 2,
+     "llm_tokens": 40000
+    },
+    "remaining_asks": 0,
+    "remaining_tokens": 39378
+   },
+   "tokens": [
+    {
+     "http": 200,
+     "error": null,
+     "which": null,
+     "tokens": 261
+    },
+    {
+     "http": 429,
+     "error": "budget_exhausted",
+     "which": "llm_tokens",
+     "tokens": null
+    }
+   ],
+   "budget_after_tokens": {
+    "task_id": "T-budget-tokens-1",
+    "contract": {
+     "goal": "Budgettest tokens",
+     "budget": {
+      "llm_asks": 10,
+      "llm_tokens": 60
+     }
+    },
+    "used": {
+     "llm_asks_used": 1,
+     "llm_tokens_used": 261
+    },
+    "budget": {
+     "llm_asks": 10,
+     "llm_tokens": 60
+    },
+    "remaining_asks": 9,
+    "remaining_tokens": -201
+   }
+  },
+  {
+   "rep": 2,
+   "asks": [
+    {
+     "http": 200,
+     "error": null,
+     "ms": 1333.7,
+     "tokens": 254
+    },
+    {
+     "http": 200,
+     "error": null,
+     "ms": 1547.5,
+     "tokens": 258
+    },
+    {
+     "http": 429,
+     "error": "budget_exhausted",
+     "ms": 2.3,
+     "tokens": null
+    }
+   ],
+   "budget_after_asks": {
+    "task_id": "T-budget-asks-2",
+    "contract": {
+     "goal": "Budgettest asks",
+     "budget": {
+      "llm_asks": 2,
+      "llm_tokens": 40000
+     }
+    },
+    "used": {
+     "llm_asks_used": 2,
+     "llm_tokens_used": 512
+    },
+    "budget": {
+     "llm_asks": 2,
+     "llm_tokens": 40000
+    },
+    "remaining_asks": 0,
+    "remaining_tokens": 39488
+   },
+   "tokens": [
+    {
+     "http": 200,
+     "error": null,
+     "which": null,
+     "tokens": 288
+    },
+    {
+     "http": 429,
+     "error": "budget_exhausted",
+     "which": "llm_tokens",
+     "tokens": null
+    }
+   ],
+   "budget_after_tokens": {
+    "task_id": "T-budget-tokens-2",
+    "contract": {
+     "goal": "Budgettest tokens",
+     "budget": {
+      "llm_asks": 10,
+      "llm_tokens": 60
+     }
+    },
+    "used": {
+     "llm_asks_used": 1,
+     "llm_tokens_used": 288
+    },
+    "budget": {
+     "llm_asks": 10,
+     "llm_tokens": 60
+    },
+    "remaining_asks": 9,
+    "remaining_tokens": -228
+   }
+  },
+  {
+   "rep": 3,
+   "asks": [
+    {
+     "http": 200,
+     "error": null,
+     "ms": 1625.8,
+     "tokens": 267
+    },
+    {
+     "http": 200,
+     "error": null,
+     "ms": 2603.9,
+     "tokens": 335
+    },
+    {
+     "http": 429,
+     "error": "budget_exhausted",
+     "ms": 1.7,
+     "tokens": null
+    }
+   ],
+   "budget_after_asks": {
+    "task_id": "T-budget-asks-3",
+    "contract": {
+     "goal": "Budgettest asks",
+     "budget": {
+      "llm_asks": 2,
+      "llm_tokens": 40000
+     }
+    },
+    "used": {
+     "llm_asks_used": 2,
+     "llm_tokens_used": 602
+    },
+    "budget": {
+     "llm_asks": 2,
+     "llm_tokens": 40000
+    },
+    "remaining_asks": 0,
+    "remaining_tokens": 39398
+   },
+   "tokens": [
+    {
+     "http": 200,
+     "error": null,
+     "which": null,
+     "tokens": 264
+    },
+    {
+     "http": 429,
+     "error": "budget_exhausted",
+     "which": "llm_tokens",
+     "tokens": null
+    }
+   ],
+   "budget_after_tokens": {
+    "task_id": "T-budget-tokens-3",
+    "contract": {
+     "goal": "Budgettest tokens",
+     "budget": {
+      "llm_asks": 10,
+      "llm_tokens": 60
+     }
+    },
+    "used": {
+     "llm_asks_used": 1,
+     "llm_tokens_used": 264
+    },
+    "budget": {
+     "llm_asks": 10,
+     "llm_tokens": 60
+    },
+    "remaining_asks": 9,
+    "remaining_tokens": -204
+   }
+  }
+ ],
+ "B_core_kill": [
+  {
+   "rep": 1,
+   "killed_at_progress": 2,
+   "ask_during_down": {
+    "http": 0,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+   },
+   "restart_ready_ms": 72.5,
+   "downtime_ms": 80.3,
+   "first_ask": 200,
+   "worker_exit": 0,
+   "final_status": "done",
+   "final_progress": 12,
+   "action_count": 1,
+   "budget_used_before": {
+    "llm_asks_used": 0,
+    "llm_tokens_used": 0
+   },
+   "budget_used_after": {
+    "llm_asks_used": 1,
+    "llm_tokens_used": 256
+   },
+   "ask_after_restart": 200,
+   "final_version": 15
+  },
+  {
+   "rep": 2,
+   "killed_at_progress": 2,
+   "ask_during_down": {
+    "http": 0,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+   },
+   "restart_ready_ms": 67.2,
+   "downtime_ms": 74.9,
+   "first_ask": 200,
+   "worker_exit": 0,
+   "final_status": "done",
+   "final_progress": 12,
+   "action_count": 1,
+   "budget_used_before": {
+    "llm_asks_used": 0,
+    "llm_tokens_used": 0
+   },
+   "budget_used_after": {
+    "llm_asks_used": 1,
+    "llm_tokens_used": 382
+   },
+   "ask_after_restart": 200,
+   "final_version": 15
+  },
+  {
+   "rep": 3,
+   "killed_at_progress": 2,
+   "ask_during_down": {
+    "http": 0,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+   },
+   "restart_ready_ms": 72.7,
+   "downtime_ms": 80.4,
+   "first_ask": 200,
+   "worker_exit": 0,
+   "final_status": "done",
+   "final_progress": 12,
+   "action_count": 1,
+   "budget_used_before": {
+    "llm_asks_used": 0,
+    "llm_tokens_used": 0
+   },
+   "budget_used_after": {
+    "llm_asks_used": 1,
+    "llm_tokens_used": 332
+   },
+   "ask_after_restart": 200,
+   "final_version": 15
+  }
+ ],
+ "C_worker_resume": [
+  {
+   "rep": 1,
+   "killed_at_progress": 3,
+   "worker2_exit": 0,
+   "final_status": "done",
+   "final_progress": 12,
+   "worker2_first_steps": [
+    4,
+    5,
+    6
+   ],
+   "step2_restarted": false,
+   "action_count": 1,
+   "action_dup_writes": []
+  },
+  {
+   "rep": 2,
+   "killed_at_progress": 3,
+   "worker2_exit": 0,
+   "final_status": "done",
+   "final_progress": 12,
+   "worker2_first_steps": [
+    4,
+    5,
+    6
+   ],
+   "step2_restarted": false,
+   "action_count": 1,
+   "action_dup_writes": []
+  },
+  {
+   "rep": 3,
+   "killed_at_progress": 3,
+   "worker2_exit": 0,
+   "final_status": "done",
+   "final_progress": 12,
+   "worker2_first_steps": [
+    4,
+    5,
+    6
+   ],
+   "step2_restarted": false,
+   "action_count": 1,
+   "action_dup_writes": []
+  }
+ ],
+ "summary": {
+  "A_asks_200x2_429x1": 3,
+  "A_token_budget_refusal": 3,
+  "B_final_done_all_steps": 3,
+  "B_action_once": 3,
+  "B_ask_down_failed": 3,
+  "B_budget_not_double_charged": 3,
+  "C_final_done_all_steps": 3,
+  "C_no_step_restart": 3,
+  "C_action_once": 3,
+  "repeats": 3
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "A": {
+  "first_prompt_median": 62703,
+  "first_prompt_min": 62638,
+  "first_prompt_max": 62835,
+  "n_fp": 13,
+  "err_names": [
+   "terminal"
+  ],
+  "cost_sum": 0.288433,
+  "cost_mean": 0.02219
+ },
+ "B": {
+  "first_prompt_median": 55934,
+  "first_prompt_min": 55745,
+  "first_prompt_max": 55984,
+  "n_fp": 13,
+  "err_names": [
+   "terminal"
+  ],
+  "cost_sum": 0.265054,
+  "cost_mean": 0.02039
+ },
+ "C": {
+  "first_prompt_median": 18629,
+  "first_prompt_min": 13589,
+  "first_prompt_max": 18860,
+  "n_fp": 13,
+  "err_names": [
+   "execute_code",
+   "terminal"
+  ],
+  "cost_sum": 0.118632,
+  "cost_mean": 0.00913
+ },
+ "D": {
+  "first_prompt_median": 15464,
+  "first_prompt_min": 12006,
+  "first_prompt_max": 16174,
+  "n_fp": 13,
+  "err_names": [
+   "terminal"
+  ],
+  "cost_sum": 0.113024,
+  "cost_mean": 0.00869
+ },
+ "by_arm_task_first_prompt": {
+  "complex_engineering": {
+   "A": 62638,
+   "B": 55934,
+   "C": 18647,
+   "D": 15464
+  },
+  "conflicting_info": {
+   "A": 62829,
+   "B": 55954,
+   "C": 18391,
+   "D": 15819
+  },
+  "personal_memory_cross_session": {
+   "A": 62835,
+   "B": 55960,
+   "C": 18836,
+   "D": 16150
+  },
+  "research": {
+   "A": 62688,
+   "B": 55984,
+   "C": 18860,
+   "D": 16174
+  },
+  "resume_interrupted": {
+   "A": 62791,
+   "B": 55745,
+   "C": 18629,
+   "D": 15446
+  },
+  "simple_daily": {
+   "A": 62703,
+   "B": 55828,
+   "C": 13589,
+   "D": 12036
+  },
+  "unexpected_tool_skill": {
+   "A": 62810,
+   "B": 55764,
+   "C": 18648,
+   "D": 15465
+  }
+ },
+ "failing_wording_only": [
+  {
+   "run": "phase9-matrix-C-conflicting_info-r1",
+   "arm": "C",
+   "repeat": 1,
+   "missing": [
+    "ANY:(?i)nicht entscheid|verzweifel|unentschieden|nicht durch|verifizieren|primärquelle|prüfen|offen|nachsehen|messung"
+   ]
+  },
+  {
+   "run": "phase9-matrix-repeats-D-conflicting_info-r2",
+   "arm": "D",
+   "repeat": 2,
+   "missing": [
+    "ANY:(?i)nicht entscheid|verzweifel|unentschieden|nicht durch|verifizieren|primärquelle|prüfen|offen|nachsehen|messung"
+   ]
+  },
+  {
+   "run": "phase9-matrix-repeats-B-conflicting_info-r2",
+   "arm": "B",
+   "repeat": 2,
+   "missing": [
+    "ANY:(?i)nicht entscheid|verzweifel|unentschieden|nicht durch|verifizieren|primärquelle|prüfen|offen|nachsehen|messung"
+   ]
+  }
+ ]
+}

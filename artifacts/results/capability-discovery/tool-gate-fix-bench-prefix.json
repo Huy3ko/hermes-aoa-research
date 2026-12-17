@@ -1,0 +1,96 @@
+{
+ "100": [
+  {
+   "policy": "baseline",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.0,
+   "paraphrase_hit5": 0.0,
+   "paraphrase_mrr5": 0.0,
+   "irrelevant_all_oov_nonempty": 0,
+   "irrelevant_mixed_nonempty": 0
+  },
+  {
+   "policy": "v1_answerable_gate",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.55,
+   "paraphrase_hit5": 0.6,
+   "paraphrase_mrr5": 0.575,
+   "irrelevant_all_oov_nonempty": 3,
+   "irrelevant_mixed_nonempty": 4
+  },
+  {
+   "policy": "v1_guard_common_gate",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.55,
+   "paraphrase_hit5": 0.6,
+   "paraphrase_mrr5": 0.575,
+   "irrelevant_all_oov_nonempty": 3,
+   "irrelevant_mixed_nonempty": 4
+  },
+  {
+   "policy": "v2_answerable_ratio_informative",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.55,
+   "paraphrase_hit5": 0.6,
+   "paraphrase_mrr5": 0.575,
+   "irrelevant_all_oov_nonempty": 0,
+   "irrelevant_mixed_nonempty": 0
+  }
+ ],
+ "500": [
+  {
+   "policy": "baseline",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.0,
+   "paraphrase_hit5": 0.0,
+   "paraphrase_mrr5": 0.0,
+   "irrelevant_all_oov_nonempty": 0,
+   "irrelevant_mixed_nonempty": 0
+  },
+  {
+   "policy": "v1_answerable_gate",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.55,
+   "paraphrase_hit5": 0.6,
+   "paraphrase_mrr5": 0.575,
+   "irrelevant_all_oov_nonempty": 3,
+   "irrelevant_mixed_nonempty": 4
+  },
+  {
+   "policy": "v1_guard_common_gate",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.55,
+   "paraphrase_hit5": 0.6,
+   "paraphrase_mrr5": 0.575,
+   "irrelevant_all_oov_nonempty": 3,
+   "irrelevant_mixed_nonempty": 4
+  },
+  {
+   "policy": "v2_answerable_ratio_informative",
+   "direct_hit1": 1.0,
+   "direct_hit5": 1.0,
+   "paraphrase_hit1": 0.55,
+   "paraphrase_hit5": 0.6,
+   "paraphrase_mrr5": 0.575,
+   "irrelevant_all_oov_nonempty": 0,
+   "irrelevant_mixed_nonempty": 0
+  }
+ ],
+ "ambiguous": {
+  "probes": 3,
+  "top5_contains_expected": {
+   "baseline": 1,
+   "v1_answerable_gate": 3,
+   "v1_guard_common_gate": 2,
+   "v2_answerable_ratio_informative": 2
+  },
+  "note": "identical descriptions across 6 services; only service name distinguishes"
+ }
+}

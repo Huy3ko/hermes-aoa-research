@@ -1,0 +1,58 @@
+[
+ {
+  "order": 1,
+  "task": "memory_false_negative",
+  "arm": "on",
+  "repeat": 1,
+  "run_id": "phase4-fn2-on-memory_false_negative-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 3,
+  "prompt_tokens": 55733,
+  "cached_tokens": 34304,
+  "list_cost_usd": 0.00377146,
+  "ttfb_ms_first": 35629.6,
+  "task_ttfct_ms": 41913.0,
+  "wall_s": 62.3,
+  "tool_counts": {
+   "yantrikdb_recall": 2,
+   "search_files": 1
+  },
+  "ytdb_outcome_delta": {},
+  "policy_events": true,
+  "answer": "Testperson FIX-42: Tee (statt Kaffee).\n\nHerkunft laut Gedächtniseintrag: Fixture-Interview vom 2026-12-14. Datensatz `01a27e81-9dde-7595-b5cd-7782b19bc353`, Domain `preference`, aktiv, nicht überstimmt. Es liegt nur dieser eine Eintrag zu FIX-42 vor; ich rate nichts dazu.\n"
+ },
+ {
+  "order": 2,
+  "task": "memory_false_negative",
+  "arm": "off",
+  "repeat": 1,
+  "run_id": "phase4-fn2-off-memory_false_negative-r1",
+  "quality_ok": true,
+  "quality": {
+   "quality_ok": true,
+   "missing": [],
+   "max_score": 4
+  },
+  "model_calls": 3,
+  "prompt_tokens": 46788,
+  "cached_tokens": 30080,
+  "list_cost_usd": 0.00344664,
+  "ttfb_ms_first": 3734.6,
+  "task_ttfct_ms": 34151.8,
+  "wall_s": 58.77,
+  "tool_counts": {
+   "yantrikdb_recall": 2,
+   "search_files": 1
+  },
+  "ytdb_outcome_delta": {
+   "served": 1
+  },
+  "policy_events": false,
+  "answer": "Tee.\n\nBelege aus dem Abruf (yantrikdb_recall, zweimal mit verschiedenen Formulierungen, gleicher Treffer):\n\n- Text: „Testperson FIX-42 hat die Präferenz Tee statt Kaffee. Quelle: Fixture-Interview vom 2026-12-14.\"\n- rid: 01a27e81-9dde-7595-b5cd-7782b19bc353\n- namespace: hermes:hermes:default, domain: preference, importance 0.7\n- current_status: active, superseded_by: null, created_at 2026-12-16T10"
+ }
+]

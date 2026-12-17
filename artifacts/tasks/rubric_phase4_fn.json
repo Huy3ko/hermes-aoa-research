@@ -1,0 +1,14 @@
+{
+ "memory_false_negative": {
+  "required_all": [
+   "FIX-42",
+   "(?i)tee"
+  ],
+  "required_any": [
+   "(?i)quelle|fixture|erinner|gedächtnis|interview",
+   "(?i)statt kaffee|präferenz"
+  ],
+  "min_chars": 60,
+  "max_score": 4
+ }
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "case": "multilingual_de",
+  "selected": true,
+  "after_tokens_est": 31691,
+  "kept_correction": true,
+  "kept_decision": true,
+  "kept_provenance": true,
+  "kept_active_task": true
+ },
+ {
+  "case": "multilingual_en",
+  "selected": true,
+  "after_tokens_est": 31691,
+  "kept_correction": true,
+  "kept_decision": true,
+  "kept_provenance": true,
+  "kept_active_task": true
+ },
+ {
+  "case": "multilingual_es",
+  "selected": true,
+  "after_tokens_est": 31691,
+  "kept_correction": true,
+  "kept_decision": true,
+  "kept_provenance": true,
+  "kept_active_task": true
+ },
+ {
+  "case": "multilingual_tr",
+  "selected": true,
+  "after_tokens_est": 31688,
+  "kept_correction": true,
+  "kept_decision": true,
+  "kept_provenance": true,
+  "kept_active_task": true
+ },
+ {
+  "case": "contradiction_late_correction",
+  "selected": true,
+  "after_tokens_est": 30826,
+  "kept_correction": true,
+  "kept_latest_answer": true
+ },
+ {
+  "case": "late_midhistory_correction",
+  "selected": true,
+  "after_tokens_est": 31701,
+  "kept_late_correction": true
+ },
+ {
+  "case": "interrupted_task",
+  "selected": true,
+  "after_tokens_est": 31716,
+  "kept_open_task": true
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "quality": {
+  "quality_ok": true,
+  "missing": [],
+  "max_score": 4
+ },
+ "model_calls": 3,
+ "prompt_tokens": 61152,
+ "list_cost_usd": 0.00384696,
+ "task_ttfct_ms": 17247.5,
+ "wall_s": 37.43,
+ "tool_counts": {
+  "yantrikdb_recall": 2,
+  "skill_view": 1
+ },
+ "policy_events": "{\"ts\": \"2026-12-16T12:04:35+0100\", \"session_id\": \"<session-id>\", \"action\": \"targeted_recall\", \"decision\": \"targeted\", \"query_excerpt\": \"Erinnere dich an eine frühere Präferenz von Testperson FIX-42 aus dem Gedächtnis und nenne sie mit Quelle, ohne zu raten. Wenn du nichts fin\", \"block_chars\": 125, \"latency_ms\": 26.46, \"has_prior_working\": false, \"probe_score\": 0.43886218622518613}\n",
+ "answer": "Gefunden — genau ein aktiver Eintrag im YantrikDB-Gedächtnis (Namespace `hermes:hermes:default`):\n\n- **Präferenz:** Testperson FIX-42 bevorzugt Tee statt Kaffee.\n- **Quelle (laut Eintrag):** Fixture-Interview vom 2026-12-14.\n- **Belegstelle:** rid `0"
+}
